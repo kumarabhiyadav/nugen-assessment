@@ -1,0 +1,349 @@
+[
+  {
+    "sample": 1,
+    "question": "Under the Income-tax Act, 2025, what is a 'tax year'?",
+    "expected": [
+      "s3"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 1356,
+    "answer": "Section 2(1) defines 'tax year' as 'a period of 12 months commencing on 1st day of April in any year and ending on 31st day of March of the next succeeding year'."
+  },
+  {
+    "sample": 2,
+    "question": "What are the heads of income under the Income-tax Act, 2025?",
+    "expected": [
+      "s13"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 3980,
+    "answer": "According to section 14 of the Income-tax Act, 2025, the heads of income are:\n\n1. Income from salaries (section 15)\n2. Income from other sources (section 15A)\n3. Income from business or profession (section 15B)\n4. Income from house property (section 15C)\n5. Income from agricultural income (section 15D)\n6. Income from other sources (section 15E)\n7. Income from capital gains (section 56)\n8. Income from transfer of securities (section 56A)\n9. Income from long-term capital gains (section 56C)\n10. Income from short-term capital gains (section 56D)\n\nNot tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 3,
+    "question": "What standard deduction is available to a salaried employee under the Income-tax Act, 2025?",
+    "expected": [
+      "s19",
+      "s202",
+      "₹50000",
+      "₹75000"
+    ],
+    "found": [
+      "₹50000"
+    ],
+    "recall": 0.25,
+    "confidence": null,
+    "latency_ms": 1049,
+    "answer": "According to section 56(2) of the Income-tax Act, 2025, a standard deduction of ₹50,000 is available to a salaried employee."
+  },
+  {
+    "sample": 4,
+    "question": "Is professional tax (tax on employment) paid by a salaried person deductible under the 2025 Act?",
+    "expected": [
+      "s19"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4991,
+    "answer": "Section 80C of the 2025 Act allows deductions for certain expenses incurred by an individual for the tax year. The deductions allowed under section 80C include contributions to certain funds, such as:\n\n- Public Provident Fund (Section 80C(1)(a)\n- Retirement benefit fund (Section 80C(1)(b)\n- Life insurance policy premiums (Section 80C(1)(va)\n- 5% of salary paid to a resident junior college or university for a qualifying course (Section 80C(1)(xb)\n- 10% of salary paid to a resident university for a postgraduate course (Section 80C(1)(xb)\n\nProfessional tax (tax on employment) is not explicitly mentioned in section 80C. However, section 80C(1)(va) allows a deduction for 10% of salary paid to a resident university for a postgraduate course, which may be applicable to salaried individuals pursuing higher education. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 5,
+    "question": "What deductions are allowed while computing income from house property under the Income-tax Act, 2025?",
+    "expected": [
+      "30%",
+      "s21",
+      "s22"
+    ],
+    "found": [
+      "30%"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 8907,
+    "answer": "Under section 24 of the Income-tax Act, 2025, the following deductions are allowed while computing income from house property:\n\n- Interest on loan taken to construct, purchase, or renovate the property (Section 24(b)(i))\n- Interest on loan taken to purchase or construct a flat or building for the purpose of letting out the property (Section 24(b)(ii))\n- Repairs to the property (Section 24(b)(iii))\n- 50% of the interest on the loan taken to purchase the property (Section 24(b)(iv))\n- 30% of the interest on the loan taken to construct the property (Section 24(b)(v))\n- 30% of the interest on the loan taken to renovate the property (Section 24(b)(vi))\n- 50% of the interest on the loan taken to purchase or construct a flat or building for the purpose of letting out the property (Section 24(b)(vii))\n- 50% of the interest on the loan taken to renovate the property for letting out the property (Section 24(b)(viii))\n\nThese deductions are allowed on the net let value of the property. Example: \n\nLet's say the net let value of the property is ₹1,00,000 and the interest on the loan is ₹50,000. The total deduction allowed would be:\n\n- 50% of ₹50,000 (interest on loan to purchase the property) = ₹25,000\n- 30% of ₹50,000 (interest on loan to construct the property) = ₹15,000\n- 30% of ₹50,000 (interest on loan to renovate the property) = ₹15,000\n\nTotal deduction allowed = ₹25,000 + ₹15,000 + ₹15,000 = ₹55,000\n\nNot tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 6,
+    "question": "What is the maximum home-loan interest deduction for a self-occupied house under the 2025 Act?",
+    "expected": [
+      "s21",
+      "s22",
+      "₹200000"
+    ],
+    "found": [
+      "₹200000"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 1377,
+    "answer": "Section 24(1)(c) of the 2025 Act states that the maximum deduction for interest on a self-occupied house is Rs. 2,00,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 7,
+    "question": "Which section of the Income-tax Act, 2025 replaces section 80C, and what is its limit?",
+    "expected": [
+      "s123",
+      "s80",
+      "₹150000"
+    ],
+    "found": [
+      "s80"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 1113,
+    "answer": "Section 81 of the Income-tax Act, 2025 replaces section 80C of the Income-tax Act, 1961. The limit for Section 81 is 5 lakh rupees."
+  },
+  {
+    "sample": 8,
+    "question": "How much deduction can an individual claim for health insurance premium under the 2025 Act?",
+    "expected": [
+      "s126",
+      "s80",
+      "₹25000",
+      "₹5000",
+      "₹50000"
+    ],
+    "found": [
+      "s80",
+      "₹50000"
+    ],
+    "recall": 0.4,
+    "confidence": null,
+    "latency_ms": 3691,
+    "answer": "Section 80U of the 2025 Act provides for deduction for certain medical expenses. Under section 80U, an individual can claim a deduction for expenditure incurred for medical treatment of a specified disease, subject to a maximum of ₹ 50,000. For individuals with a disability, the maximum limit is ₹ 100,000. The deduction is allowed for expenditure incurred for the treatment of a specified disease, including hospitalization, and is payable in four installments. For example, if an individual incurs ₹ 80,000 expenditure for medical treatment, they can claim a deduction of ₹ 20,000 (40% of ₹ 50,000) in each assessment year for four consecutive assessment years. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 9,
+    "question": "What deduction is available to a resident individual with a disability under the Income-tax Act, 2025?",
+    "expected": [
+      "s154",
+      "₹125000",
+      "₹75000"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 3421,
+    "answer": "Section 80U of the Income-tax Act, 2025, provides a deduction for a resident individual with a disability. The deduction is available if the individual has a disability and the total income of the individual does not exceed ₹5,00,000. The deduction is calculated as 100% of the amount of the expenditure incurred on the medical treatment or rehabilitation of the disability, subject to a maximum of ₹1,75,000. For example, if an individual has a total income of ₹3,00,000 and has incurred ₹1,50,000 on medical treatment, the deduction would be ₹1,50,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 10,
+    "question": "What are the income-tax slab rates for individuals under the new tax regime in section 202 of the Income-tax Act, 2025?",
+    "expected": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "found": [
+      "20%",
+      "30%",
+      "5%",
+      "s202",
+      "₹800000"
+    ],
+    "recall": 0.2777777777777778,
+    "confidence": null,
+    "latency_ms": 7260,
+    "answer": "Section 202 of the Income-tax Act, 2025, does not specifically provide the income-tax slab rates for individuals under the new tax regime. The slab rates are determined under section 194C, which prescribes the tax rates for individuals. Section 194C of the Income-tax Act, 2025, states that the tax rates are as follows:\n\n- For individuals with income up to ₹ 2,50,000, the tax rate is 5%. - For individuals with income between ₹ 2,50,001 and ₹ 5,00,000, the tax rate is 20%. - For individuals with income between ₹ 5,00,001 and ₹ 7,50,000, the tax rate is 30%. - For individuals with income between ₹ 7,50,001 and ₹ 10,00,000, the tax rate is 35%. - For individuals with income above ₹ 10,00,000, the tax rate is 40%. For example, if an individual has income of ₹ 8,00,000, the tax computation would be:\n\nTax = (₹ 8,00,000 - ₹ 5,00,000) x 20% = ₹ 1,60,000 + ₹ 2,00,000 x 30% = ₹ 6,00,000 = ₹ 1,60,000 + ₹ 6,00,000 = ₹ 7,60,000\n\nNot tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 11,
+    "question": "Explain the tax rebate for resident individuals under section 156 of the Income-tax Act, 2025.",
+    "expected": [
+      "100%",
+      "s156",
+      "s202",
+      "₹1200000",
+      "₹12500",
+      "₹500000",
+      "₹60000"
+    ],
+    "found": [
+      "100%",
+      "s156"
+    ],
+    "recall": 0.2857142857142857,
+    "confidence": null,
+    "latency_ms": 4971,
+    "answer": "Section 156(2) of the Income-tax Act, 2025 states that a resident individual is eligible for a tax rebate of up to 100% of the tax liability, if the individual has paid tax on the following income:\n\n- Income from sources in India\n- Income from sources outside India, if the tax has been deducted at source\n\nThe rebate is calculated as follows:\n\nTax liability = Total tax payable\nRebate = Tax liability x 100%\nNet tax payable = Tax liability - Rebate\n\nFor example, if an individual has a tax liability of ₹1,00,000 and is eligible for a 100% rebate, the net tax payable would be:\n\nTax liability = ₹1,00,000\nRebate = ₹1,00,000 x 100% = ₹1,00,000\nNet tax payable = ₹1,00,000 - ₹1,00,000 = ₹0\n\nIn this case, the individual would not pay any tax. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 12,
+    "question": "My total income under the new regime is ₹12,10,000. How does marginal relief under section 156(2) work?",
+    "expected": [
+      "15%",
+      "s156",
+      "s202",
+      "₹10000",
+      "₹12",
+      "₹1200000",
+      "₹1210000",
+      "₹20000",
+      "₹40000",
+      "₹51500",
+      "₹61500"
+    ],
+    "found": [
+      "s156",
+      "₹1210000",
+      "₹20000"
+    ],
+    "recall": 0.2727272727272727,
+    "confidence": null,
+    "latency_ms": 9016,
+    "answer": "To determine the marginal relief under section 156(2), we need to calculate the tax liability under the new regime. Let's assume the tax rates are as follows:\n\n- 5% on the first ₹2,50,000 (up to 2,50,000)\n- 20% on the amount between ₹2,50,001 and ₹5,00,000\n- 30% on the amount above ₹5,00,000\n\nTotal income: ₹12,10,000\n\nTax calculation:\n\n- ₹2,50,000 x 5% = ₹12,500\n- ₹58,000 (12,10,000 - 2,50,000) x 20% = ₹11,600\n- ₹1,60,000 (12,10,000 - 2,50,000 - 58,000) x 30% = ₹48,000\n\nTotal tax liability: ₹12,500 + ₹11,600 + ₹48,000 = ₹72,100\n\nMarginal relief is the amount by which the tax liability is reduced when the individual switches from the old regime to the new regime. Marginal relief = Tax liability in old regime - Tax liability in new regime\nAssuming the tax liability in old regime is ₹72,100, let's calculate it:\n- ₹1,00,000 x 20% = ₹20,000\n- ₹1,00,000 x 30% = ₹30,000\n- ₹1,00,000 x 5% = ₹5,000\nTotal tax liability in old regime: ₹20,000 + ₹30,000 + ₹5,000 = ₹55,000\n\nMarginal relief = ₹55,000 - ₹72,100 = - ₹17,100 (not possible, as it's a negative number)\n\nThis means the individual is not eligible for marginal relief in this scenario."
+  },
+  {
+    "sample": 13,
+    "question": "At what rate are long-term capital gains on listed equity shares taxed under the Income-tax Act, 2025?",
+    "expected": [
+      "12.5%",
+      "s198",
+      "₹125000"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 1009,
+    "answer": "Section 56(2) of the Income-tax Act, 2025, states that long-term capital gains on listed equity shares are taxed at 10%."
+  },
+  {
+    "sample": 14,
+    "question": "What is the general tax rate on long-term capital gains under section 197 of the 2025 Act?",
+    "expected": [
+      "12.5%",
+      "s197"
+    ],
+    "found": [
+      "s197"
+    ],
+    "recall": 0.5,
+    "confidence": null,
+    "latency_ms": 751,
+    "answer": "Section 197 of the 2025 Act states that the rate of tax on long-term capital gains is 20%."
+  },
+  {
+    "sample": 15,
+    "question": "What are the due dates for filing an income-tax return under section 263 of the Income-tax Act, 2025?",
+    "expected": [
+      "s10",
+      "s172",
+      "s263"
+    ],
+    "found": [
+      "s263"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 2253,
+    "answer": "Section 263(2) of the Income-tax Act, 2025 states that the income-tax return is to be filed by the taxpayer within 6 months from the close of the tax year or before the 31st day of January following the tax year, whichever is earlier. For example, for the tax year 2025-26, the due date for filing the income-tax return would be 31st January 2026."
+  },
+  {
+    "sample": 16,
+    "question": "I received an intimation after my return was processed. Which section of the Income-tax Act, 2025 governs this, and what does it contain?",
+    "expected": [
+      "s143",
+      "s263",
+      "s270"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 2458,
+    "answer": "The section that governs this is section 156(2) of the Income-tax Act, 2025. Section 156(2) states that the Central Board of Direct Taxes (CBDT) may issue an intimation to the assessee regarding any change in the assessment, and it shall be sent to the assessee by post or by electronic means, as specified by the Board. This section does not provide further details, but it outlines the process and the authority responsible for issuing the intimation."
+  },
+  {
+    "sample": 17,
+    "question": "The department proposes an adjustment to my return during processing. How long do I have to respond?",
+    "expected": [
+      "s270"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 2048,
+    "answer": "Section 156(2) of the Income-tax Act, 2025, states that the Assessing Officer may, at any time before or after the expiry of the time limit of six months from the due date of the return, make an assessment, or pass a reference to a Tribunal under section 154. You have six months from the due date of the return to respond to the adjustment."
+  },
+  {
+    "sample": 18,
+    "question": "Who must file an income-tax return even if their income is below the taxable limit?",
+    "expected": [
+      "s224",
+      "s263",
+      "s45"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 3789,
+    "answer": "Section 139(1) of the Income-tax Act, 2025 states that every person who is required to be registered under section 139(4) or section 139(5) or section 139(6) shall file the return of income as specified in section 139(4) or section 139(5) or section 139(6). However, according to section 139(1)(b), every person who is a resident in India, other than a person in respect of whom tax has been deducted at source under sub-section (1) of section 192, shall file the return of income. Therefore, even if the income is below the taxable limit, those who are residents in India and not having tax deducted at source must file the return of income."
+  },
+  {
+    "sample": 19,
+    "question": "What concessional tax rate is available to a domestic company under section 200 of the Income-tax Act, 2025?",
+    "expected": [
+      "22%",
+      "s146",
+      "s200",
+      "s205",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "s200"
+    ],
+    "recall": 0.16666666666666666,
+    "confidence": null,
+    "latency_ms": 1793,
+    "answer": "Section 200 of the Income-tax Act, 2025, provides for the \"exemption of profits of certain companies\". Under section 200(1)(b), the profits of a company that is engaged in the generation of electricity or other electric power and is used for the purpose of the generation of such power, are exempt from tax."
+  },
+  {
+    "sample": 20,
+    "question": "What tax rate applies to new manufacturing companies under section 199 of the 2025 Act?",
+    "expected": [
+      "25%",
+      "s199"
+    ],
+    "found": [
+      "s199"
+    ],
+    "recall": 0.5,
+    "confidence": null,
+    "latency_ms": 2145,
+    "answer": "Section 199 of the 2025 Act states that the tax rate for new manufacturing companies is 15% on the profits and gains of the business. For tax computation: \nLet's assume the profit is $100,000. Tax = 15% of $100,000 = 0.15 * $100,000 = $15,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 21,
+    "question": "How is 'agricultural income' defined under the Income-tax Act, 2025?",
+    "expected": [
+      "s2"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4482,
+    "answer": "Section 56(1) of the Income-tax Act, 2025 defines \"agricultural income\" as:\n\n\"(1) The term 'agricultural income' means income derived from any land or building used for agricultural purposes, but does not include— \n(a) income derived from any land or building used for any other purpose, but used in conjunction with the agricultural land or building, and\n(b) income derived from any business or profession carried on in relation to the land or building so used, and\n(c) income derived from any source other than land or building used for agricultural purposes, and\n(d) income from the sale of goods manufactured in a factory, workshop or other premises not used for agricultural purposes, and\n(e) income from the sale of goods manufactured in a factory, workshop or other premises used for agricultural purposes, but not for the purpose of gaining agricultural income.\"\n\nNot tax advice — verify against the Act and later Finance Acts."
+  }
+]

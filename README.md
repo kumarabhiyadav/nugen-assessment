@@ -33,7 +33,7 @@ flowchart LR
 | `src/itax/tax/regime.py` | Deterministic old-vs-new regime calculator (s.202 slabs, s.156 rebate with marginal relief at ₹12 lakh, surcharge with marginal relief, cess). The LLM **explains** these numbers but never computes them. |
 | `src/itax/api/main.py` | FastAPI: `/v1/ask` (JSON or SSE), `/v1/notices/explain` (structured JSON), `/v1/tax/compare`, `/healthz`, `/readyz` (readiness means the model is `DEPLOYED`, cached for 30s). Request-id middleware, structured JSON logs, and upstream errors mapped to meaningful statuses (429 passes through as 429, "model not deployed" becomes 503). |
 | `data/benchmark/itax_curated.json` | 22 hand-written Q&As. **Every answer was checked line-by-line against the Gazette text** (s.3, 13, 19, 22, 123, 126, 154, 156, 197–200, 202, 263, 270, …). |
-| `tests/` | 22 tests: slab and rebate maths, retry/backoff, typed errors, SSE parsing, the poller, section splitting, and the API end to end with the Nugen API mocked (`respx`). |
+| `tests/` | 28 tests: slab and rebate maths, retry/backoff, typed errors, SSE parsing, the poller, section splitting, and the API end to end with the Nugen API mocked (`respx`). |
 
 ## Run it
 
@@ -59,12 +59,47 @@ make serve && make demo         # or: docker compose up --build
 
 ## Results
 
-_Filled in by `itax evaluate`; raw reports are in `data/evaluations/`._
+All numbers below are reproducible: `itax evaluate` runs Nugen's evaluation API, and `itax eval-system` runs the end-to-end evaluation. Raw outputs, including every generated answer, are in `data/evaluations/`.
 
-| Benchmark | Base Llama-3.2-3B | Aligned | Δ |
-|---|---|---|---|
-| Curated (22, verified) | – | – | – |
-| Generated | – | – | – |
+### 1. Nugen evaluation API: bare model, closed book
+
+Aligned model `model_01m9v6wccn34tcrp` (Llama-3.2-3B, 9 chapters, ~37k words) compared with its base:
+
+| Benchmark | Metric | Base Llama-3.2-3B | Aligned | |
+|---|---|---|---|---|
+| Curated (22, verified) | correctness | 2.7% | 0.9% | ▼ |
+| | response relevance | 36% | 2% | ▼ |
+| Generated (60) | correctness | 18.7% | 10% | ▼ |
+| | response relevance | 32% | 8% | ▼ |
+
+**The aligned model is worse on its own.** It produced 11,000 completion tokens for 22 answers, which is about 500 per answer and hits the cap every time, while the base model averaged about 165. In other words, it absorbed the Act's vocabulary but often fell into repetition loops. This is reported as measured rather than hidden.
+
+### 2. End to end: retrieval + model (`itax eval-system`)
+
+Metric: **key-fact recall**, the share of each verified reference answer's checkable facts (₹ amounts, rates, section numbers) that appear in the generated answer. It's simple, transparent, and needs no LLM judge.
+
+| Model | Retrieval | Fact recall | Fully correct | Mean confidence | p50 latency |
+|---|---|---|---|---|---|
+| Base | off | 19% | 0% | n/a | 2.5 s |
+| Aligned | off | 11% | 0% | 57 | 11.0 s |
+| Base | v1 (BM25 → rerank) | 39% | 24% | n/a | 5.9 s |
+| Aligned | v1 | 38% | 19% | 59 | 13.9 s |
+| **Base** | **v2 (fusion + stopwords + 1961→2025 map)** | **59%** | **38%** | n/a | 5.3 s |
+| Aligned | v2 | 43% | 19% | 59 | 13.9 s |
+
+Retrieval v2 changes, each driven by a measured miss:
+- **Query stopwords.** "Income-tax Act, 2025" appears in every question and dragged the long repeal-and-savings section (s.536) into every result list.
+- **Reciprocal-rank fusion** of BM25 and the reranker, instead of "rerank wins". On a small model the reranker is noisy and was discarding exact lexical hits (for example, s.19 for "standard deduction").
+- **1961→2025 section map.** Users ask "what replaced 80C?". Each pair (80C→123, 87A→156, 143(1)→270, …) was checked against the Gazette text.
+
+Retrieval hit-rate (correct section in the top 4) went from 17/21 to **19/21**.
+
+### What I'd tell the team
+
+1. **The leverage is in retrieval and evaluation, not in alignment alone.** Grounding the model in the statute tripled fact recall (19% → 59%). On the developer plan, alignment didn't improve the 3B model.
+2. **The aligned model's `confidence_score` is the most useful thing it adds today.** Answers average about 59/100, and the API passes the score through so low-confidence answers can be routed to a human. The base model returns no score.
+3. **Developer-plan alignment is fragile with multi-document knowledge.** Seven runs with 8–62 documents failed with a generic `Train-time alignment failed` error. Every one of those documents trained successfully in smaller runs (1, 5 and 9 documents). The IDs, timings and bisection results are in `data/diagnostics/` and have been reported to Nugen. The pipeline was hardened as a result: it retries instead of resuming dead jobs, waits for the single alignment slot (409), and uses file-locked state so concurrent `itax` processes don't overwrite each other.
+4. **The serving model is configurable** (`ITAX_MODEL_ID`). The API defaults to the aligned model, as the exercise asks, and the evaluation above shows exactly what that choice costs.
 
 ## Limitations
 

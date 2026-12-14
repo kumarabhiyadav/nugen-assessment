@@ -1,0 +1,378 @@
+[
+  {
+    "sample": 1,
+    "question": "Under the Income-tax Act, 2025, what is a 'tax year'?",
+    "expected": [
+      "s3"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": 60.49,
+    "latency_ms": 13846,
+    "answer": "Section 6(2) of the Income-tax Act, 2025 defines the \"tax year\" as: \"The term “tax year” — (— (a) is the period of— (— (i) the 12— (A) B— (1) 2— (B) 2— (1) 2— (B) 2— (1) 2— (B) 2— (1) (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1"
+  },
+  {
+    "sample": 2,
+    "question": "What are the heads of income under the Income-tax Act, 2025?",
+    "expected": [
+      "s13"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": 51.31,
+    "latency_ms": 13865,
+    "answer": "The heads of income under the Income-Tax Act, 2025 are as per Section 52(3), which is not mentioned in the provided extracts. However, Section 60(3) provides that “The “Income”— (a)— (i) is? The “Income”? (b) is? (c) is? (d) is? (e) is? (f) is? (g) is? (h) is? (i) is? (j) is? (k) is? (l) is? (m) is? (n) is? (o) is? (p) is? (q) is? (r) is? (s) is? (t) is? (u) is? (v) is? (w) is? (x) is? (y) is? (z)??” and (2) “The “Income”— (a) is?"
+  },
+  {
+    "sample": 3,
+    "question": "What standard deduction is available to a salaried employee under the Income-tax Act, 2025?",
+    "expected": [
+      "s19",
+      "s202",
+      "₹50000",
+      "₹75000"
+    ],
+    "found": [
+      "s19",
+      "₹50000"
+    ],
+    "recall": 0.5,
+    "confidence": 64.3,
+    "latency_ms": 13843,
+    "answer": "Section 19(1)(b) of the Income-tax Act, 2025: The standard deduction is Rs 50,000 or the salary, whichever is less, in any other case.— (b)— In the first of the— (a)——— (b)—— (c— (d— (— (— (—— (—— (—— (— (— (— (—— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (—— (— (— (—— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (—— (—— (— (— (— (— (— (— (— (— (— (— (—— (—— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (——— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (—— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— ("
+  },
+  {
+    "sample": 4,
+    "question": "Is professional tax (tax on employment) paid by a salaried person deductible under the 2025 Act?",
+    "expected": [
+      "s19"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": 56.7,
+    "latency_ms": 13807,
+    "answer": "Section 56(2) is not provided in the extracts— The deduction of “Profits and Gains of the— (D)— (D) any—— (1) is not provided— The profits and Gains of a— (D)— (D)— is not provided— The section for the— (D)— (D) is not provided— (D) is not the— (D) is not the— (D) is not the—— is not the— (D) is not the— (D) is not— (D) is— (1— (D) is not the— (D) is not the— is not the— (D) is not the— (D) is not the— (D) is not the— (D) is— (D) is not the— is not the— (D) is not the— is not the— (D) is not the— is— is— is— is— is— is— is— is— is— is— is— is— is— (D) is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the— is not the"
+  },
+  {
+    "sample": 5,
+    "question": "What deductions are allowed while computing income from house property under the Income-tax Act, 2025?",
+    "expected": [
+      "30%",
+      "s21",
+      "s22"
+    ],
+    "found": [
+      "30%",
+      "s22"
+    ],
+    "recall": 0.6666666666666666,
+    "confidence": 64.07,
+    "latency_ms": 13955,
+    "answer": "Section 22(1) of the Income-tax Act, 2025 allows the deduction of the following from the income from house property: (a) 30% of the annual value; (b) where the property has been acquired, constructed, repaired, or renewed with borrowed capital, the amount of any interest payable on such capital; (c) where the capital is borrowed before the tax year in which the property is acquired or constructed, the amount of any interest for the prior period in 5 equal instalments for the tax year and for each of the 4 immediately succeeding tax years. The aggregate of the deductions under section (2) in the case of the? “? “— (a) the property has been acquired or? “— (a) The— (a) The— (a) The?— (a) “— (b) “— (b) “— (b) “— (6) The?— (6) “— (b) “— (b) “— (6) “— (b) “— (6) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “— (b) “—"
+  },
+  {
+    "sample": 6,
+    "question": "What is the maximum home-loan interest deduction for a self-occupied house under the 2025 Act?",
+    "expected": [
+      "s21",
+      "s22",
+      "₹200000"
+    ],
+    "found": [
+      "s22"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": 57.35,
+    "latency_ms": 13760,
+    "answer": "The deduction for the interest on a loan taken for the purpose of acquiring a self-occupied house is not under the 22(1) and is not clearly mentioned. The 22(1) is for the deduction of the \"annual value of the— (a) 30% of the— (b) where the— (b) (b— (c) The deduction under section 22(1) is for the— (D) The Deduction in respect of— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D—"
+  },
+  {
+    "sample": 7,
+    "question": "Which section of the Income-tax Act, 2025 replaces section 80C, and what is its limit?",
+    "expected": [
+      "s123",
+      "s80",
+      "₹150000"
+    ],
+    "found": [
+      "s80"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": 48.5,
+    "latency_ms": 13804,
+    "answer": "Section 80C is replaced by section 56(2) is not the correct section, under the section 80C is not the section that is replaced by section 56(2) of the 2025 Act, the section that is replaced is section 80C is— section 80C is not the section that is replaced is section  — 80C is the section that is— — (1) — 80C is not the section that is— 80C is— — (1) — (1———— —  80 is not the section that is— — — (— (— — — — —— — — — — — ——— — — —— — — — — — — — — — — — — —— — — — — — — — — — — — — — — —— — — — — — — — — — — — — — —— — — — — — — — — — — — — — — —— — — — — — — ———— (— — — —— — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — —— — — — — — — — — — — — — — — — — — —— — — — — — — — — — — — — — — — — — —"
+  },
+  {
+    "sample": 8,
+    "question": "How much deduction can an individual claim for health insurance premium under the 2025 Act?",
+    "expected": [
+      "s126",
+      "s80",
+      "₹25000",
+      "₹5000",
+      "₹50000"
+    ],
+    "found": [
+      "s126",
+      "₹25000",
+      "₹50000"
+    ],
+    "recall": 0.6,
+    "confidence": 54.22,
+    "latency_ms": 13821,
+    "answer": "Under section 56(2)(f)(ii) of the 2025 Act, the deduction is not specified for the health insurance of the employee or the employee’s family. It is under section 126 of the 2025 Act. Under section 126(8), where the sum is paid to effect or keep in force the health insurance of any person, and that person is a senior citizen, the amount of sum is ₹50,000 if the amount is not more than ₹25,000. The deduction is allowed for each of the relevant tax year equal to the appropriate fraction of such amount. The “appropriate fraction” is the fraction where the numerator is one, and the denominator is the total number of relevant tax years. Assuming the person is a senior citizen and the sum is not more than ₹25,000, the deduction is the total of the amount paid in the tax year and the previous years, but not exceeding the sum of the amount and the previous year’s deduction. The deduction is not specified for the health insurance of the employee or the employee’s family."
+  },
+  {
+    "sample": 9,
+    "question": "What deduction is available to a resident individual with a disability under the Income-tax Act, 2025?",
+    "expected": [
+      "s154",
+      "₹125000",
+      "₹75000"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": 59.67,
+    "latency_ms": 13916,
+    "answer": "The deduction under section 127(1) is— “- An assessee being an— (a)— (1) An— (a)— (1)— (a)— (1)— (a)— (1) is— (a)— is—  (1— (1)— (1— is— (1)— (1)— is— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (1— (— (1— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (— (—"
+  },
+  {
+    "sample": 10,
+    "question": "What are the income-tax slab rates for individuals under the new tax regime in section 202 of the Income-tax Act, 2025?",
+    "expected": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "found": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "recall": 1.0,
+    "confidence": 73.66,
+    "latency_ms": 6777,
+    "answer": "The income-tax slab rates for individuals under the new tax regime in section 202 of the Income-tax Act, 2025 are as follows:—\n\n* Upto ₹400000: No tax (0)\n* From ₹400001 to ₹800000: 5%\n* From ₹800001 to ₹1,200,000: 10%\n* From ₹1,200,001 to ₹1,600,000: 15%\n* From ₹1,600,001 to ₹2,000,000: 20%\n* From ₹2,000,001 to ₹2,400,000: 25%\n* Above ₹2,400,000: 30%— (Section 202(1)(c) (7))"
+  },
+  {
+    "sample": 11,
+    "question": "Explain the tax rebate for resident individuals under section 156 of the Income-tax Act, 2025.",
+    "expected": [
+      "100%",
+      "s156",
+      "s202",
+      "₹1200000",
+      "₹12500",
+      "₹500000",
+      "₹60000"
+    ],
+    "found": [
+      "100%",
+      "s156",
+      "₹12500",
+      "₹500000"
+    ],
+    "recall": 0.5714285714285714,
+    "confidence": 46.58,
+    "latency_ms": 13816,
+    "answer": "Under section 156(1) of the Income-tax Act, 2025, a resident individual is entitled to a deduction of 100% of the income-tax payable or Rs 12,500, whichever is less, from the income-tax (computed before allowing the deduction under section 156) chargeable on the total income for any tax year if the total income does not exceed Rs 5,00,000 (section 156(2)(a)) is not the correct threshold, it is  5 laks is not? The correct is  5 laks is not the correct threshold, the correct is 500000. and the correct is  500000 and the correct is  500000, the correct is  The total is  5 laks is not the correct threshold, the correct is  500000, the correct is  500000 and the correct is  The total is  5 laks is not the correct threshold, the correct is  500000, and the correct is  500000 and the correct is  The total is  5 laks is not the correct threshold, the correct is  500000 and the correct is  500, the correct is  500 and the correct is  The total is  5 laks is not the correct threshold, the correct is  500 and the correct is  5 and the correct is  500 and the correct is  500 and the correct is  The total is  5 laks is not the? and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the? is the correct and the correct is  500 and the correct is  500 and the correct is  500 and the correct is  500 and the? is the correct and the?"
+  },
+  {
+    "sample": 12,
+    "question": "My total income under the new regime is ₹12,10,000. How does marginal relief under section 156(2) work?",
+    "expected": [
+      "15%",
+      "s156",
+      "s202",
+      "₹10000",
+      "₹12",
+      "₹1200000",
+      "₹1210000",
+      "₹20000",
+      "₹40000",
+      "₹51500",
+      "₹61500"
+    ],
+    "found": [
+      "s156",
+      "₹1210000"
+    ],
+    "recall": 0.18181818181818182,
+    "confidence": 56.43,
+    "latency_ms": 13908,
+    "answer": "Under section 156(2), the total amount of the deduction is the amount of the threshold and the total amount of the deduction, and the total is the total of the threshold and the total of the deduction. This is given by the formula: Total = Threshold + Deduction. The threshold is 1,00,000 and the total is 12,10,000. So, Deduction = Total - Threshold = 12,10,000 - 1,00,000 = 1,10,000. The total is the threshold and the deduction, and the total is the total of the threshold and the deduction."
+  },
+  {
+    "sample": 13,
+    "question": "At what rate are long-term capital gains on listed equity shares taxed under the Income-tax Act, 2025?",
+    "expected": [
+      "12.5%",
+      "s198",
+      "₹125000"
+    ],
+    "found": [
+      "s198"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": 64.78,
+    "latency_ms": 14037,
+    "answer": "Section 198(2) of the Income-tax Act, 2025 states that the tax on the total income of the asses— (a) where the total income includes any income by— (i) the long-term capital— (A) is in the nature of— (1) is in the— (B) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (4) is in the— (1) is in the— (2) is in the— (3) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (5) is in the— (6) is in the— (7) is in the— (8) is in the— (8) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (5) is in the— (6) is in the— (7) is in the— (8) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (5) is in the— (6) is in the— (7) is in the— (8) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (5) is in the— (6) is in the— (7) is in the— (8) is in the— (1) is in the— (2) is in the— (3) is in the— (4) is in the— (5) is in the— (6) is in the— (7) is in the— (8) is in the— (1) is in the— (2"
+  },
+  {
+    "sample": 14,
+    "question": "What is the general tax rate on long-term capital gains under section 197 of the 2025 Act?",
+    "expected": [
+      "12.5%",
+      "s197"
+    ],
+    "found": [
+      "12.5%",
+      "s197"
+    ],
+    "recall": 1.0,
+    "confidence": 53.89,
+    "latency_ms": 13926,
+    "answer": "Section 197(1) of the Income-tax Act, 2025— (a) In the case of an individual or a Hindu undiv— (b) No— (b) The general tax rate on long-term capital gains is 12.5%— (1) is below the maximum amount which is not charge— (3— (1) (c) 7— (1?— (1 (3— (a) 12.5— (a) 12.5— (1— (1— (3— (2— (3— (1— (2— (2?— (4— (1— (2— (3— (2— (2— (3— (2— (2— (1— (2— (2— (2— (1— (2— (2— (2— (1— (3— (2— (1— (3— (2— (2— (3— (1— (3— (3— (2— (3— (1— (3— (1— (3— (1— (3— (3— (3— (3— (1— (3— (1— (3— (1— (3— (1— (3— (3— (3— (3— (1— (3— (2— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3— (3"
+  },
+  {
+    "sample": 15,
+    "question": "What are the due dates for filing an income-tax return under section 263 of the Income-tax Act, 2025?",
+    "expected": [
+      "s10",
+      "s172",
+      "s263"
+    ],
+    "found": [
+      "s263"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": 62.72,
+    "latency_ms": 13928,
+    "answer": "Section 263 of the Income-tax Act, 2025, as shown in the extracted sections, does not provide a single date for filing the income-tax return. The section is not a “return of income” but a section that “— (a) Every person—” and the “Due date” is defined as “– The date of the financial year— “ in the “Table—” which is a part of section 263(1) and (2) of the Act. The “Table—” is for “The persons” and “The persons—” are in “Chapter— “ “Chapter X— “ and “Chapter X— “ are in “Chapter— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the “Chapter— “ is “CHAPTER— “ and the"
+  },
+  {
+    "sample": 16,
+    "question": "I received an intimation after my return was processed. Which section of the Income-tax Act, 2025 governs this, and what does it contain?",
+    "expected": [
+      "s143",
+      "s263",
+      "s270"
+    ],
+    "found": [
+      "s270"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": 58.15,
+    "latency_ms": 13916,
+    "answer": "Section 270(2)(d) of the Income-tax Act, 2025 is the section that governs the intimation under section 270(1) after the return is processed. The section (2)(d) of section 270(2) of the Act is as under: (d) the amount of refund due to the Assesse in? (— (i) the amount of the refund is to be? (— (A) if, the return is? (— (A) is correct; and (— (B) is the?— (— (A) is? (— (B) is?— (— (B) is the?—?) is? (— (A) is? (— (B) is? (— (B) is?— (— (B) is the?—? is? (— (A)? is the?—?"
+  },
+  {
+    "sample": 17,
+    "question": "The department proposes an adjustment to my return during processing. How long do I have to respond?",
+    "expected": [
+      "s270"
+    ],
+    "found": [
+      "s270"
+    ],
+    "recall": 1.0,
+    "confidence": 67.29,
+    "latency_ms": 13855,
+    "answer": "The Department is required to give the Assessee a “communication” in “writing or in” “electronic” “mode” (Section 270(2)(2) (part A) – “before” the “Assessing” “Officer” “makes” the “adjustment” (Section 270(1) (part A) – “The “return” “— (2) “Before” “making” “any” “adjustment” (Section 270(2) (part B) – “the “Ass” “?— (a) “The “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “ “"
+  },
+  {
+    "sample": 18,
+    "question": "Who must file an income-tax return even if their income is below the taxable limit?",
+    "expected": [
+      "s224",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "s224",
+      "s263",
+      "s45"
+    ],
+    "recall": 1.0,
+    "confidence": 62.34,
+    "latency_ms": 13930,
+    "answer": "Section 263(3)(b) is the relevant section, it states that the persons referred in clause (a)(i), (a)(ii), (a)(v), (a)(vi), (a)(vii) and (a)(ix) (i.e.— a company; a firm; a University, college or other institution as referred to in section 45(3)(a); a business trust; an investment fund as referred to in section 224; and a person who is a resident, other than not ordinary resident, and who at any time during the tax year— (A) holds, as a beneficial owner or otherwise, any asset (including any financial interest in an entity) located outside India, or has signing authority in any account located outside India; or (B) is a beneficiary of any asset (including any financial interest in an entity) located outside India, except where any income arising from such asset is includible in the income of person referred to in (A)—) must file a return of income on or before the due date, “regardless of income or loss— “ “— (— the “due date” is 31st July for the “person”—— “— is the “Assessee, including the partners of the firm or the spouse of such partner (if section 10 applies to such spouse),”— “— “— The “Asses— “— “— (— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “— “—"
+  },
+  {
+    "sample": 19,
+    "question": "What concessional tax rate is available to a domestic company under section 200 of the Income-tax Act, 2025?",
+    "expected": [
+      "22%",
+      "s146",
+      "s200",
+      "s205",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "22%",
+      "s200"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": 66.23,
+    "latency_ms": 13990,
+    "answer": "Under section 200(1) of the Income-tax Act, 2025, a domestic company can choose to be taxed at the rate of 22% on its total income, subject to the conditions in section 200(1) and (D) of the Table in that section. The Table has a condition that the company must be engaged in the business of manufacture or production of any article or thing, and it must have been set-up and registered on or after 1st October 2019 and commenced on or before 31st March 2024, and the total income of which is computed as per the provisions of sub-section (3). In this case, all the conditions are met, so the company is eligible for the 22% tax rate. No other section of the Act is relevant for this computation. 22%.—  Not tax advice — verify against the Act and later Finance Acts.?—  No??—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—  Not?—"
+  },
+  {
+    "sample": 20,
+    "question": "What tax rate applies to new manufacturing companies under section 199 of the 2025 Act?",
+    "expected": [
+      "25%",
+      "s199"
+    ],
+    "found": [
+      "s199"
+    ],
+    "recall": 0.5,
+    "confidence": 61.55,
+    "latency_ms": 14044,
+    "answer": "For a new manufacturing company that has set-up and is registered on or after the 1st October, 2019, and is engaged in the business of manufacture or production of any article or thing, and has not commenced manufacturing or production on or before the 31st March, 2024, the option is to be exercised under section 199 of the 2025 Act and the total income is to be— (a) 15% on the total income other than the income mentioned in clauses (b), (c) and (d); (b) 22% on such income, (i) which has— (A)— (A) is not— (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)— (A) (A) (A)— (A) (A) (A)— (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)— (A) (A) (A)— (A) (A) (A)— (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)"
+  },
+  {
+    "sample": 21,
+    "question": "How is 'agricultural income' defined under the Income-tax Act, 2025?",
+    "expected": [
+      "s2"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": 57.26,
+    "latency_ms": 13927,
+    "answer": "Section 56(2) of the Income-tax Act, 2025 (replacing section 56(2) of the Income-tax Act, 1961) does not define 'agricultural income', but section 30(1) defines \"income from— (a)— (i)— (A)— (A)— (A)— (D)— (D— (D)— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— is not contained in the text and— (B)— (B— (B— (B— (B— (B— (B— (B— (B— (B— (B— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— (D— ("
+  }
+]

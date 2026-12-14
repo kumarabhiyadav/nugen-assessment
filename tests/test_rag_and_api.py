@@ -116,3 +116,9 @@ def test_trim_repetition_cuts_loops() -> None:
     looped = "Rebate is ₹60,000. The answer is A. The answer is A. The answer is A."
     assert trim_repetition(looped) == "Rebate is ₹60,000. The answer is A."
     assert trim_repetition("One. Two. Three.") == "One. Two. Three."
+
+
+def test_old_1961_section_numbers_map_to_2025_sections(corpus: Path) -> None:
+    ix = ActIndex.from_dir(corpus)
+    assert [p.section for p in ix.pinned("Is the 87A rebate still available?")] == ["156"]
+    assert ix.pinned("what about section 157?")[0].section == "157"

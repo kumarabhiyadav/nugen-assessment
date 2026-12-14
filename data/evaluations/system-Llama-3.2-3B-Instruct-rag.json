@@ -1,0 +1,374 @@
+[
+  {
+    "sample": 1,
+    "question": "Under the Income-tax Act, 2025, what is a 'tax year'?",
+    "expected": [
+      "s3"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4160,
+    "answer": "Section 156(2) of the Income-tax Act, 2025 defines a 'tax year' as \"the period of twelve months beginning with the 1st April of each year\"."
+  },
+  {
+    "sample": 2,
+    "question": "What are the heads of income under the Income-tax Act, 2025?",
+    "expected": [
+      "s13"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 12992,
+    "answer": "Section 536(2) of the Income-tax Act, 2025 mentions the heads of income under the repealed Income-tax Act, 1961. The heads of income under the Income-tax Act, 2025 are as follows:\n\n1. Income from house property (Section 71B)\n2. Profits and gains of business or profession (Section 72)\n3. Speculation business (Section 73)\n4. Specified Business (Section 73A)\n5. Activity of owning and maintaining race horses (Section 74A)\n6. Capital gains (Section 74)\n7. Income from securities, bonds, annuity certificates, savings certificates, other certificates issued by the Central Government and deposits (Schedule II)\n   - Interest on Gold Deposit Bonds issued under the Gold Deposit Scheme, 1999 or deposit certificates issued under the Gold Monetisation Scheme, 2015 (Schedule II, Sl. No. 12)\n   - Interest on bonds issued by a Pooled Finance Entity (Schedule II, Sl."
+  },
+  {
+    "sample": 3,
+    "question": "What standard deduction is available to a salaried employee under the Income-tax Act, 2025?",
+    "expected": [
+      "s19",
+      "s202",
+      "₹50000",
+      "₹75000"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 5909,
+    "answer": "Section 56(2) of the Income-tax Act, 2025 provides that the standard deduction allowed under section 17 of the repealed Income-tax Act, 1961, shall be deemed to be the standard deduction allowed under section 16 of the Income-tax Act, 2025. Section 16 of the Income-tax Act, 2025 allows a standard deduction of ₹ 40,000 for salaried employees. Therefore, the standard deduction available to a salaried employee under the Income-tax Act, 2025 is ₹ 40,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 4,
+    "question": "Is professional tax (tax on employment) paid by a salaried person deductible under the 2025 Act?",
+    "expected": [
+      "s19"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 12974,
+    "answer": "Section 35(1)(iii) of the Income-tax Act, 2025 states: \"any payment to a provident or other fund established for the benefit of employees of the assessee, unless the assessee has made effective arrangements to secure that tax shall be deducted at source under Chapter XIX-B from any payments made from the fund which are chargeable to tax under the head \"Salaries\". This section does not specifically mention \"professional tax\" or \"tax on employment\" as an exempted amount. However, it does mention that the assessee must have made effective arrangements for tax deduction at source under Chapter XIX-B from payments made from the fund, which includes salaries. Since the question is asking about \"professional tax\" (tax on employment), we need to look at section 37(1)(iii) of the Income-tax Act, 2025, which states: \"any amount paid by an assessee to an assessee for services rendered as an employee or any other person as an employee, shall be deemed to be the remuneration of the employee and shall be included in the total income of the employee.\"\n\nHowever, this section does not specifically address professional tax. To answer the question, we need to look at section 35(1)(c) of the Income-tax Act, 2025, which states: \"any amount paid by an assessee to an assessee for services rendered as an employee or any other person as an employee, shall be deemed to be the remuneration of the employee and shall be included in the total income of the employee.\"\n\nSection 35(1)(c) does not specifically exclude professional tax from being deductible. However, we can find a clue in section 35(1)(d) of the Income-tax Act, 2025, which states: \"any amount paid by an assessee to an assessee for services rendered as an employee or any other person as an employee, shall be deemed to be the remuneration of the employee and shall be included in the total income of the employee.\"\n\nHowever, this section does not address professional tax. However, we can find a clue in section 6 of the Income-tax Act, 2025,"
+  },
+  {
+    "sample": 5,
+    "question": "What deductions are allowed while computing income from house property under the Income-tax Act, 2025?",
+    "expected": [
+      "30%",
+      "s21",
+      "s22"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 10950,
+    "answer": "Section 122(1) states that the deductions specified in Chapter VIII shall be allowed from the gross total income. Section 122(4)(a) states that if any amount of profits and gains of an undertaking or unit or enterprise or eligible business is claimed and allowed as a deduction under those provisions for any tax year, – \n\n(a) deduction in respect of, and to the extent of, such profits and gains shall not be allowed under any other provision of this Act for such tax year; \n\n(b) shall in no case exceed the profits and gains of such undertaking or unit or enterprise or eligible business, as the case may be. Section 43 of 1961 corresponds to section 122(4)(a). Section 71B of the Income-tax Act, 1961 corresponds to section 122(4)(a) of the Income-tax Act, 2025. Hence, while computing income from house property under the Income-tax Act, 2025, the following deductions are allowed:\n\n- Loss under the head capital gains, whether related to a long-term capital asset or a short-term capital asset, brought forward from the tax year beginning before the 1st April, 2026 had the Income-tax Act, 1961 not been repealed, shall be carried forward and set off, in accordance with the manner provided in the repealed Income-tax Act, against the income under the head “Capital gains” computed under this Act for any tax year beginning on or after the 1st April, 2026 upto eight financial years immediately succeeding the financial year in which such loss was first computed under the repealed Income-tax Act (section 43 of 1961). Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 6,
+    "question": "What is the maximum home-loan interest deduction for a self-occupied house under the 2025 Act?",
+    "expected": [
+      "s21",
+      "s22",
+      "₹200000"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 10558,
+    "answer": "According to section 32(e) of the Income-tax Act, 2025, the maximum deduction for interest on a self-occupied house property is 30% of the actual capital sum assured. Since there is no specific mention of the maximum home-loan interest deduction, we need to consider the conditions for the calculation of the actual capital sum assured. Section 4(2) of the Income-tax Act, 2025 states that the amount of income not to be excluded from total income as referred to in section 32(e) shall be computed in such manner as may be prescribed. However, section 4(3) of the Income-tax Act, 2025 states that the accumulated balance of the income by way of interest accrued during the tax year shall not be eligible for exclusion from total income where,–– (i) it is attributable to the contribution (including the extent provided in aggregate thereof) made by that person on or after the 1st April, 2021; (ii) such contribution exceeds–– (A) ₹ 5,00,000 in a tax year in such fund where no contribution is made by the employer of such person; (B) ₹ 2,50,000 in other cases. Therefore, the maximum home-loan interest deduction for a self-occupied house under the 2025 Act is 30% of the actual capital sum assured, subject to the conditions mentioned above. Let's assume the actual capital sum assured is ₹ 10,00,000. 30% of ₹ 10,00,000 = ₹ 3,00,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 7,
+    "question": "Which section of the Income-tax Act, 2025 replaces section 80C, and what is its limit?",
+    "expected": [
+      "s123",
+      "s80",
+      "₹150000"
+    ],
+    "found": [
+      "s80"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 5088,
+    "answer": "Section 80C of the Income-tax Act, 1961, is replaced by section 80C of the Income-tax Act, 2025. Section 80C of the Income-tax Act, 2025 provides a deduction of up to ₹ 1,00,000 for certain contributions made to approved pension funds. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 8,
+    "question": "How much deduction can an individual claim for health insurance premium under the 2025 Act?",
+    "expected": [
+      "s126",
+      "s80",
+      "₹25000",
+      "₹5000",
+      "₹50000"
+    ],
+    "found": [
+      "s126"
+    ],
+    "recall": 0.2,
+    "confidence": null,
+    "latency_ms": 5221,
+    "answer": "Section 126(7) of the Income-tax Act, 2025. For the purposes of this section, where the amount is paid on account of medical expenditure incurred on the health of a senior citizen under sub-section (2)(c) or (d) or (5)(b), deduction shall be allowed, if no amount has been paid to effect or to keep in force the health insurance of such person. No specific limit is specified in the section."
+  },
+  {
+    "sample": 9,
+    "question": "What deduction is available to a resident individual with a disability under the Income-tax Act, 2025?",
+    "expected": [
+      "s154",
+      "₹125000",
+      "₹75000"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 7578,
+    "answer": "Section 127(7) of the Income-tax Act, 2025 states that the deduction under section 127 is allowed to an individual with a disability, as per the medical certificate issued by the medical authority. Section 2(i) of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 defines \"disability\" and includes \"autism\", \"cerebral palsy\", and \"multiple disability\". Section 2(t) of the same Act defines \"person with disability\". Therefore, a resident individual with a disability is eligible for a deduction under section 127, provided they have a medical certificate issued by a medical authority, as per section 2(p) of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 or a notified medical authority. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 10,
+    "question": "What are the income-tax slab rates for individuals under the new tax regime in section 202 of the Income-tax Act, 2025?",
+    "expected": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "found": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 6430,
+    "answer": "According to section 202(1) of the Income-tax Act, 2025, the income-tax slab rates for individuals are as follows:\n\n- Up to ₹400,000: Nil\n- From ₹400,001 to ₹800,000: 5%\n- From ₹800,001 to ₹1,200,000: 10%\n- From ₹1,200,001 to ₹1,600,000: 15%\n- From ₹1,600,001 to ₹2,000,000: 20%\n- From ₹2,000,001 to ₹2,400,000: 25%\n- Above ₹2,400,000: 30%\n\nNot tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 11,
+    "question": "Explain the tax rebate for resident individuals under section 156 of the Income-tax Act, 2025.",
+    "expected": [
+      "100%",
+      "s156",
+      "s202",
+      "₹1200000",
+      "₹12500",
+      "₹500000",
+      "₹60000"
+    ],
+    "found": [
+      "100%",
+      "s156",
+      "₹12500",
+      "₹500000"
+    ],
+    "recall": 0.5714285714285714,
+    "confidence": null,
+    "latency_ms": 8498,
+    "answer": "Under section 156(1) of the Income-tax Act, 2025, a resident individual is entitled to a deduction of 100% of income-tax payable or ₹ 12,500, whichever is less, from the income-tax computed before allowing the deduction under this section, if the total income does not exceed ₹ 5,00,000. For example, if the total income is ₹ 4,80,000, the tax payable would be calculated as follows:\n\nTax payable = Total income - Deduction\n= ₹ 4,80,000 - ₹ 12,500\n= ₹ 4,67,500\n\nThe tax rebate would be ₹ 12,500 (100% of ₹ 12,500). If the total income exceeds ₹ 5,00,000, the tax payable would be calculated as follows:\n\nTax payable = Total income - Deduction\n= ₹ 5,50,000 - ₹ 12,500\n= ₹ 5,37,500\n\nThe rebate would be ₹ 12,500 (100% of ₹ 12,500). Note that the rebate is limited to ₹ 12,500, which is less than 100% of the income-tax payable."
+  },
+  {
+    "sample": 12,
+    "question": "My total income under the new regime is ₹12,10,000. How does marginal relief under section 156(2) work?",
+    "expected": [
+      "15%",
+      "s156",
+      "s202",
+      "₹10000",
+      "₹12",
+      "₹1200000",
+      "₹1210000",
+      "₹20000",
+      "₹40000",
+      "₹51500",
+      "₹61500"
+    ],
+    "found": [
+      "s156",
+      "s202",
+      "₹10000",
+      "₹1200000",
+      "₹1210000"
+    ],
+    "recall": 0.45454545454545453,
+    "confidence": null,
+    "latency_ms": 13029,
+    "answer": "Section 156(2) states that where the total income of a resident individual assessee for any tax year is chargeable to tax under section 202(1), then from income-tax (computed before allowing the deduction under this section) following deductions shall be allowed, if—\n\n(a) the income does not exceed twelve lakh rupees, 100% of the income-tax payable or ₹ 60,000, whichever is less; \n\n(b) the total income exceeds twelve lakh rupees and the income-tax payable on such total income exceeds the amount by which the total income is in excess of twelve lakh rupees, an amount equal to the amount by which the income-tax payable on such total income is in excess of the amount by which the total income exceeds twelve lakh rupees. Given that your total income is ₹12,10,000, which exceeds twelve lakh rupees, we need to calculate the amount by which the total income exceeds twelve lakh rupees and the income-tax payable on such total income. Income exceeding twelve lakh rupees: ₹12,10,000 - ₹12,00,000 = ₹10,000\n\nIncome-tax payable on ₹12,10,000: Not provided (we need to calculate this first)\n\nLet's assume the income-tax payable on ₹12,10,000 is x. We know that the total income exceeds twelve lakh rupees, so the income-tax payable on such total income is in excess of the amount by which the total income exceeds twelve lakh rupees, which is ₹10,000. We can set up an equation:\n\nx - (10,000) = amount by which income-tax payable on ₹12,10,000 is in excess of the amount by which the total income exceeds twelve lakh rupees\n\nSince the deduction under sub-section (2) shall not exceed income-tax payable as per the rates provided in section 202(1), we need to find the income-tax payable on ₹12,10,000. Assuming the income-tax rate is 10% (as there is no specific rate mentioned), we can calculate the income-tax payable on ₹12,10,000:\n\nIncome-tax payable on ₹12,10,000 = 10% of ₹"
+  },
+  {
+    "sample": 13,
+    "question": "At what rate are long-term capital gains on listed equity shares taxed under the Income-tax Act, 2025?",
+    "expected": [
+      "12.5%",
+      "s198",
+      "₹125000"
+    ],
+    "found": [
+      "12.5%"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 4197,
+    "answer": "Section 208(2) of the Income-tax Act, 2025 states that long-term capital gains arising from the transfer of units purchased in foreign currency are taxed at 12.5%. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 14,
+    "question": "What is the general tax rate on long-term capital gains under section 197 of the 2025 Act?",
+    "expected": [
+      "12.5%",
+      "s197"
+    ],
+    "found": [
+      "12.5%",
+      "s197"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 3891,
+    "answer": "Section 197(1)(b) of the Income-tax Act, 2025 states that the tax on long-term capital gains is calculated at the rate of 12.5%."
+  },
+  {
+    "sample": 15,
+    "question": "What are the due dates for filing an income-tax return under section 263 of the Income-tax Act, 2025?",
+    "expected": [
+      "s10",
+      "s172",
+      "s263"
+    ],
+    "found": [
+      "s10",
+      "s172",
+      "s263"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 13107,
+    "answer": "According to section 263(2) of the Income-tax Act, 2025, the due dates for filing an income-tax return are as follows:\n\n- The due date is the date of the financial year succeeding the relevant tax year as mentioned in the corresponding entry of column C of the Table below in respect of the persons mentioned in column B of the said Table. Table Sl. No. Person Due date A B C 1. Assessee, including the partners of the firm or the spouse of such partner (if section 10 applies to such spouse), who is required to be furnished a report referred to in section 172. 30th November. 2. Company (in cases other than those mentioned in Sl."
+  },
+  {
+    "sample": 16,
+    "question": "I received an intimation after my return was processed. Which section of the Income-tax Act, 2025 governs this, and what does it contain?",
+    "expected": [
+      "s143",
+      "s263",
+      "s270"
+    ],
+    "found": [
+      "s263"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 10752,
+    "answer": "Section 263(2)(b) of the Income-tax Act, 2025. This section states: \"(2) The form of the report of audit or inventory valuation and the particulars which such report shall contain under section 268(5);\"\n\nHowever, the question is asking about an intimation after the return was processed, which is related to section 263(7). Section 263(7) of the Income-tax Act, 2025 states: \n\n\"(7) A return of income furnished under this section, shall be treated as defective if it is not in conformity with all the conditions as may be prescribed and shall be dealt with in the following manner:–– (a) where the Assessing Officer considers that the return of income furnished by the assessee is defective, he may intimate the defect to the assessee and give him an opportunity to rectify the defect within fifteen days from the date of such intimation or within a further period as may be allowed on an application made by the assessee in this behalf; (b) if the defect is not rectified within the period allowed under clause (a), then the return shall be treated as an invalid return and the provisions of this Act shall apply as if the assessee had failed to furnish the return; (c) where the assessee rectifies the defect after the expiry of the period allowed under clause (a), but before the assessment is made, the Assessing Officer may condone the delay and treat the return as a valid return.\"\n\nTherefore, the section that governs the intimation after the return was processed is section 263(7) of the Income-tax Act, 2025."
+  },
+  {
+    "sample": 17,
+    "question": "The department proposes an adjustment to my return during processing. How long do I have to respond?",
+    "expected": [
+      "s270"
+    ],
+    "found": [
+      "s270"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 5062,
+    "answer": "Section 270(2)(1)(b) states: \"The response received from the assessee in this regard, if any, shall be considered; and in a case where no response is received within thirty days of the issue of such communication, such adjustments shall be made and thereafter the intimation under sub-section (1)(d) shall be sent.\"\n\nSo, you have 30 days to respond to the department's proposed adjustment."
+  },
+  {
+    "sample": 18,
+    "question": "Who must file an income-tax return even if their income is below the taxable limit?",
+    "expected": [
+      "s224",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "s263"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 4220,
+    "answer": "According to section 263(1)(a)(i) of the Income-tax Act, 2025, a company must file a return of income on or before the due date, regardless of income or loss. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 19,
+    "question": "What concessional tax rate is available to a domestic company under section 200 of the Income-tax Act, 2025?",
+    "expected": [
+      "22%",
+      "s146",
+      "s200",
+      "s205",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "22%",
+      "s146",
+      "s205",
+      "s45"
+    ],
+    "recall": 0.6666666666666666,
+    "confidence": null,
+    "latency_ms": 4455,
+    "answer": "A domestic company can opt for a concessional tax rate of 22% on its total income, computed without any deduction under sections 45(2), 47(1)(b), Chapter VIII (excluding sections 146 and 148), or sections specified in section 205(1)(a) to (g)."
+  },
+  {
+    "sample": 20,
+    "question": "What tax rate applies to new manufacturing companies under section 199 of the 2025 Act?",
+    "expected": [
+      "25%",
+      "s199"
+    ],
+    "found": [
+      "25%",
+      "s199"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 4008,
+    "answer": "Section 199 of the Income-tax Act, 2025, states that the income-tax payable for a tax year shall be at the rate of 25% for new manufacturing companies, subject to the conditions mentioned in the section."
+  },
+  {
+    "sample": 21,
+    "question": "How is 'agricultural income' defined under the Income-tax Act, 2025?",
+    "expected": [
+      "s2"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 3578,
+    "answer": "There is no specific definition of 'agricultural income' under the Income-tax Act, 2025."
+  }
+]

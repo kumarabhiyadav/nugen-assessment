@@ -502,6 +502,46 @@ async def ask(question: str, tag: TagOpt = "llama3b", rag: bool = True) -> None:
     )
 
 
+@app.command("eval-system")
+@async_command
+async def eval_system(
+    models: Annotated[list[str], typer.Option("--model", help="Model ids to compare")],
+    benchmark: Path = Path("data/benchmark/itax_curated.json"),
+    rag_only: bool = False,
+    tag: str = "",
+) -> None:
+    """Score retrieval + model on the curated benchmark by key-fact recall."""
+    from itax.pipeline import evaluate_local as ev
+    from itax.rag.index import ActIndex
+
+    s = get_settings()
+    index = ActIndex.from_dir(s.corpus_dir)
+    table = Table("model", "retrieval", "n", "fact recall", "fully correct", "confidence", "p50 ms")
+    summary: dict[str, Any] = {}
+    async with _client(s) as c:
+        for model in models:
+            for rag in (True,) if rag_only else (False, True):
+                rows = await ev.run(c, index, model, benchmark, use_retrieval=rag)
+                label = f"{model.split('/')[-1]}-{'rag' if rag else 'closed'}{tag}"
+                ev.save(rows, s.data_dir / "evaluations" / f"system-{label}.json")
+                m = ev.summarise(rows)
+                summary[label] = m
+                table.add_row(
+                    model,
+                    "on" if rag else "off",
+                    str(m["n"]),
+                    f"{m['fact_recall']:.0%}",
+                    f"{m['fully_correct']:.0%}",
+                    str(m["mean_confidence"]),
+                    str(m["p50_latency_ms"]),
+                )
+                console.print(f"  done {label}: {m}")
+    out = s.data_dir / "evaluations" / "system-summary.json"
+    previous = json.loads(out.read_text()) if out.exists() else {}
+    out.write_text(json.dumps({**previous, **summary}, indent=2))
+    console.print(table)
+
+
 @app.command("base-models")
 @async_command
 async def base_models() -> None:

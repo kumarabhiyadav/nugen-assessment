@@ -32,8 +32,50 @@ class Passage:
         return f"Income-tax Act, 2025{sec} ({self.location})"
 
 
+# Words in nearly every question ("under the Income-tax Act, 2025 ...") that otherwise drag
+# the long repeal-and-savings section (s.536) to the top of every result list.
+QUERY_STOPWORDS = frozenset(
+    {
+        "the",
+        "a",
+        "an",
+        "of",
+        "to",
+        "in",
+        "on",
+        "for",
+        "under",
+        "is",
+        "are",
+        "what",
+        "which",
+        "how",
+        "does",
+        "do",
+        "my",
+        "i",
+        "and",
+        "or",
+        "as",
+        "by",
+        "with",
+        "income",
+        "tax",
+        "act",
+        "2025",
+        "1961",
+        "section",
+        "sections",
+    }
+)
+
+
 def tokenize(text: str) -> list[str]:
     return _TOKEN.findall(text.lower().replace("₹", " rs "))
+
+
+def query_tokens(text: str) -> list[str]:
+    return [t for t in tokenize(text) if t not in QUERY_STOPWORDS] or tokenize(text)
 
 
 def _windows(words: list[str]) -> list[str]:
@@ -44,6 +86,22 @@ def _windows(words: list[str]) -> list[str]:
 
 
 _MAX_SECTION_GAP = 15
+
+# 1961 Act -> 2025 Act, for the provisions individuals ask about most. Each pair was checked
+# against the Gazette text (subject matter and limits), not copied from a secondary table.
+OLD_TO_NEW: dict[str, str] = {
+    "80C": "123",  # Schedule XV savings, ₹1.5 lakh
+    "80D": "126",  # health insurance
+    "80U": "154",  # disability
+    "87A": "156",  # rebate
+    "143(1)": "270",  # processing of return / intimation
+    "139": "263",  # return of income
+    "16": "19",  # deductions from salary (standard deduction)
+    "24": "22",  # deductions from house property
+    "112A": "198",  # LTCG on listed equity
+    "112": "197",  # LTCG
+    "115BAC": "202",  # new tax regime
+}
 
 
 def split_file(path: Path, after: int = 0) -> list[Passage]:
@@ -99,12 +157,17 @@ class ActIndex:
         return cls(passages)
 
     def pinned(self, query: str) -> list[Passage]:
-        """Passages for sections the query names explicitly ("section 156", "s. 123")."""
-        found = re.findall(r"\b(?:section|sec\.?|s\.)\s*(\d{1,3})\b", query, re.I)
+        """Passages for sections the query names: "section 156", "s. 123", or a 1961 number."""
+        found = [
+            new
+            for old, new in OLD_TO_NEW.items()
+            if re.search(rf"(?<![\w(]){re.escape(old)}(?![\w])", query, re.I)
+        ]
+        found += re.findall(r"\b(?:section|sec\.?|s\.)\s*(\d{1,3})\b(?![A-Z(])", query)
         return list(dict.fromkeys(p for n in found for p in self._by_section.get(n, [])[:2]))
 
     def search(self, query: str, k: int = 20) -> list[Passage]:
-        scores = self._bm25.get_scores(tokenize(query))
+        scores = self._bm25.get_scores(query_tokens(query))
         pinned = self.pinned(query)
         ranked = sorted(range(len(scores)), key=scores.__getitem__, reverse=True)
         out = list(dict.fromkeys(pinned))

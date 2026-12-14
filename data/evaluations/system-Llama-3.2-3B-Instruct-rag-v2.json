@@ -1,0 +1,389 @@
+[
+  {
+    "sample": 1,
+    "question": "Under the Income-tax Act, 2025, what is a 'tax year'?",
+    "expected": [
+      "s3"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4464,
+    "answer": "According to section 156(2) of the Income-tax Act, 2025, a 'tax year' is the period of twelve months beginning on April 1 and ending on March 31 of the following year. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 2,
+    "question": "What are the heads of income under the Income-tax Act, 2025?",
+    "expected": [
+      "s13"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4053,
+    "answer": "Section 156(2) of the Income-tax Act, 2025 mentions the heads of income. The heads of income under the Income-tax Act, 2025 are:\n\n1. Income from house property\n2. Income from other sources"
+  },
+  {
+    "sample": 3,
+    "question": "What standard deduction is available to a salaried employee under the Income-tax Act, 2025?",
+    "expected": [
+      "s19",
+      "s202",
+      "₹50000",
+      "₹75000"
+    ],
+    "found": [
+      "s19",
+      "s202",
+      "₹50000",
+      "₹75000"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 5165,
+    "answer": "Section 19(2) states that the standard deduction is ₹ 75000 or the salary, whichever is less, where income-tax is computed under section 202(1); and ₹ 50000 or the salary, whichever is less, in any other case. Let's assume the salary is ₹ 100000. Standard deduction = ₹ 50000 (less than ₹ 75000)\n\nSo, the standard deduction available to the salaried employee is ₹ 50000."
+  },
+  {
+    "sample": 4,
+    "question": "Is professional tax (tax on employment) paid by a salaried person deductible under the 2025 Act?",
+    "expected": [
+      "s19"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4743,
+    "answer": "Section 35(1)(a) of the Income-tax Act, 2025 mentions that any sum paid by way of fees for professional services is deductible. Therefore, professional tax (tax on employment) paid by a salaried person is deductible under the 2025 Act. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 5,
+    "question": "What deductions are allowed while computing income from house property under the Income-tax Act, 2025?",
+    "expected": [
+      "30%",
+      "s21",
+      "s22"
+    ],
+    "found": [
+      "30%",
+      "s21",
+      "s22"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 9242,
+    "answer": "Section 22(1) of the Income-tax Act, 2025 states that the income under the head \"Income from house property\" shall be computed after making the following deductions:\n\n- 30% of the annual value as determined under section 21;\n- where the property has been acquired, constructed, repaired, renewed or reconstructed with borrowed capital, the amount of any interest payable on such capital;\n- where the capital referred to in clause (b) is borrowed during any period prior to the tax year in which the property has been acquired or constructed, the amount of any interest payable for the said prior period in five equal instalments for the said tax year and for each of the four immediately succeeding tax years. These deductions are subject to certain conditions, such as the aggregate amount of deduction under sub-section (2) not exceeding ₹ 200,000 for properties referred to in section 21(6), and the deduction under section 22(1)(c) being computed after reducing the interest referred to in the said section by any amount already allowed as a deduction under any other provisions of this Act. Additionally, section 22(3) states that the aggregate of the amounts of deduction under sub-section (2) in respect of properties of the nature referred to in section 21(6) shall not exceed ₹ 200,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 6,
+    "question": "What is the maximum home-loan interest deduction for a self-occupied house under the 2025 Act?",
+    "expected": [
+      "s21",
+      "s22",
+      "₹200000"
+    ],
+    "found": [
+      "s21",
+      "s22",
+      "₹200000"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 5677,
+    "answer": "Section 22(2) states that the aggregate amount of deduction under sub-section (2) in respect of properties of the nature referred to in section 21(6) shall not exceed ₹ 200,000. However, section 22(2) also states that in any other case, the deduction for the annual value of the house property shall be ₹ 30,000. Therefore, the maximum home-loan interest deduction for a self-occupied house under the 2025 Act is ₹ 30,000. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 7,
+    "question": "Which section of the Income-tax Act, 2025 replaces section 80C, and what is its limit?",
+    "expected": [
+      "s123",
+      "s80",
+      "₹150000"
+    ],
+    "found": [
+      "s80",
+      "₹150000"
+    ],
+    "recall": 0.6666666666666666,
+    "confidence": null,
+    "latency_ms": 4659,
+    "answer": "Section 80C of the Income-tax Act, 1961 is replaced by section 80C of the Income-tax Act, 2025. Section 80C of the Income-tax Act, 2025 allows a deduction of ₹ 1,50,000 (instead of ₹ 1,00,000) for certain contributions to approved pension funds."
+  },
+  {
+    "sample": 8,
+    "question": "How much deduction can an individual claim for health insurance premium under the 2025 Act?",
+    "expected": [
+      "s126",
+      "s80",
+      "₹25000",
+      "₹5000",
+      "₹50000"
+    ],
+    "found": [
+      "s126",
+      "₹25000"
+    ],
+    "recall": 0.4,
+    "confidence": null,
+    "latency_ms": 3775,
+    "answer": "Section 126(1) states that an individual can claim a deduction of up to ₹25,000 for health insurance premiums paid. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 9,
+    "question": "What deduction is available to a resident individual with a disability under the Income-tax Act, 2025?",
+    "expected": [
+      "s154",
+      "₹125000",
+      "₹75000"
+    ],
+    "found": [
+      "₹125000",
+      "₹75000"
+    ],
+    "recall": 0.6666666666666666,
+    "confidence": null,
+    "latency_ms": 9686,
+    "answer": "Under section 127(1), a resident individual with a disability is allowed a deduction of up to ₹ 75,000 from his gross total income of a tax year, if during that year he has incurred expenditure for the medical treatment, training, and rehabilitation of a dependant, being a person with disability. However, if the dependant is a person with severe disability, the amount of deduction is substituted with ₹ 1,25,000. To be eligible for this deduction, the following conditions must be fulfilled:\n\n- The scheme referred to in sub-section (1)(b) provides for payment of an annuity or lump sum amount for the benefit of a dependant, being a person with disability, on the death of the individual or the member of the Hindu undivided family, in whose name the scheme was subscribed, or on attaining the age of sixty years or more by such individual or the member of the Hindu undivided family, and the payment or deposit to such scheme has been discontinued. - The assessee nominates the dependant, being a person with disability or any other person or a trust to receive the payments on behalf of and for the benefit of such dependant. A copy of the medical certificate issued by the medical authority in such form and manner as may be prescribed, along with the return of income under section 263 for the tax year in which the deduction is claimed, must be furnished. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 10,
+    "question": "What are the income-tax slab rates for individuals under the new tax regime in section 202 of the Income-tax Act, 2025?",
+    "expected": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "found": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "5%",
+      "s202",
+      "₹1200000",
+      "₹1200001",
+      "₹1600000",
+      "₹1600001",
+      "₹2000000",
+      "₹2000001",
+      "₹2400000",
+      "₹400000",
+      "₹400001",
+      "₹800000",
+      "₹800001"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 6558,
+    "answer": "According to section 202(1) of the Income-tax Act, 2025, the income-tax slab rates for individuals under the new tax regime are as follows:\n\n- Upto ₹400,000: Nil\n- From ₹400,001 to ₹800,000: 5%\n- From ₹800,001 to ₹1,200,000: 10%\n- From ₹1,200,001 to ₹1,600,000: 15%\n- From ₹1,600,001 to ₹2,000,000: 20%\n- From ₹2,000,001 to ₹2,400,000: 25%\n- Above ₹2,400,000: 30%\n\nNot tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 11,
+    "question": "Explain the tax rebate for resident individuals under section 156 of the Income-tax Act, 2025.",
+    "expected": [
+      "100%",
+      "s156",
+      "s202",
+      "₹1200000",
+      "₹12500",
+      "₹500000",
+      "₹60000"
+    ],
+    "found": [
+      "100%",
+      "s156",
+      "₹12500",
+      "₹500000"
+    ],
+    "recall": 0.5714285714285714,
+    "confidence": null,
+    "latency_ms": 5017,
+    "answer": "Section 156(1) of the Income-tax Act, 2025, provides a tax rebate for resident individuals. The rebate is:\n\n- 100% of the income-tax payable, or\n- ₹ 12,500, whichever is less\n\nThis rebate is available if the total income does not exceed ₹ 5,00,000. Note: The rebate under section 156 is in addition to the deductions allowed under Chapter VIII."
+  },
+  {
+    "sample": 12,
+    "question": "My total income under the new regime is ₹12,10,000. How does marginal relief under section 156(2) work?",
+    "expected": [
+      "15%",
+      "s156",
+      "s202",
+      "₹10000",
+      "₹12",
+      "₹1200000",
+      "₹1210000",
+      "₹20000",
+      "₹40000",
+      "₹51500",
+      "₹61500"
+    ],
+    "found": [
+      "s156",
+      "₹1210000"
+    ],
+    "recall": 0.18181818181818182,
+    "confidence": null,
+    "latency_ms": 8863,
+    "answer": "To determine the marginal relief under section 156(2), we need to calculate the total income under the new regime and the total income under the old regime. Since the new regime is introduced from 1st April 2026, we need to calculate the total income under the old regime for the period 1st April 2026 to 31st March 2026. Income under the old regime for the period 1st April 2026 to 31st March 2026 = Total income under the new regime - Threshold limit\n= ₹12,10,000 - ₹1,00,000\n= ₹11,10,000\n\nNow, we need to calculate the tax payable on the income under the old regime for the period 1st April 2026 to 31st March 2026. Tax payable = 10% of ₹11,10,000\n= ₹1,110,000\n\nNow, we need to calculate the marginal relief under section 156(2). Marginal relief = Total income under the old regime - Tax payable\n= ₹11,10,000 - ₹1,110,000\n= ₹99,000\n\nTherefore, the marginal relief under section 156(2) is ₹99,000."
+  },
+  {
+    "sample": 13,
+    "question": "At what rate are long-term capital gains on listed equity shares taxed under the Income-tax Act, 2025?",
+    "expected": [
+      "12.5%",
+      "s198",
+      "₹125000"
+    ],
+    "found": [
+      "12.5%"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 4847,
+    "answer": "According to section 197(1) of the Income-tax Act, 2025, the tax payable by an assessee on the total income includes income-tax payable on long-term capital gains arising from the transfer of a long-term capital asset chargeable under the head \"Capital gains\". For listed equity shares, the rate of tax on long-term capital gains is 12.5%."
+  },
+  {
+    "sample": 14,
+    "question": "What is the general tax rate on long-term capital gains under section 197 of the 2025 Act?",
+    "expected": [
+      "12.5%",
+      "s197"
+    ],
+    "found": [
+      "12.5%",
+      "s197"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 5950,
+    "answer": "Section 197(1)(b) of the Income-tax Act, 2025 states that the tax payable by the assessee on the total income, subject to sub-sections (2), (3) and (4), shall be the aggregate of—\n\n(a) income-tax payable on the total income as reduced by such long-term capital gains, had the total income, as so reduced, been his total income;\n(b) income-tax calculated on such long-term capital gains at the rate of 12.5%. Therefore, the general tax rate on long-term capital gains under section 197 of the 2025 Act is 12.5%."
+  },
+  {
+    "sample": 15,
+    "question": "What are the due dates for filing an income-tax return under section 263 of the Income-tax Act, 2025?",
+    "expected": [
+      "s10",
+      "s172",
+      "s263"
+    ],
+    "found": [
+      "s10",
+      "s263"
+    ],
+    "recall": 0.6666666666666666,
+    "confidence": null,
+    "latency_ms": 10753,
+    "answer": "According to section 263 of the Income-tax Act, 2025, the due dates for filing an income-tax return are as follows:\n\n- For the assessees mentioned in Table Sl. No. 1 (e.g., a company, a firm, a person other than a company or a firm, a University, college or other institution, a business trust, an investment fund, a person who has sustained a loss in the tax year under the head \"Profits and gains of business or profession\" or under the head \"Capital gains\", a person who is a resident, other than not ordinarily resident, and who at any time during the tax year, holds, as a beneficial owner or otherwise, any asset (including any financial interest in an entity) located outside India, or has signing authority in any account located outside India, or a person, other than a company or firm, who during the tax year, fulfils such conditions as may be prescribed) - 30th November of the year succeeding the relevant tax year. - For the remaining assessees (i.e., the partners of a firm or the spouse of such partner (if section 10 applies to such spouse)) - 31st October of the year succeeding the relevant tax year. - For the remaining assessees (i.e., a person whose accounts are required to be audited under this Act or under any other law in force, a partner of a firm whose accounts are required to be audited under this Act or under any other law in force, or any other assessee) - 31st July of the year succeeding the relevant tax year. Not tax advice — verify against the Act and later Finance Acts."
+  },
+  {
+    "sample": 16,
+    "question": "I received an intimation after my return was processed. Which section of the Income-tax Act, 2025 governs this, and what does it contain?",
+    "expected": [
+      "s143",
+      "s263",
+      "s270"
+    ],
+    "found": [
+      "s270"
+    ],
+    "recall": 0.3333333333333333,
+    "confidence": null,
+    "latency_ms": 4069,
+    "answer": "Section 270(1)(d) governs this scenario. The intimation shall be sent to the assessee specifying the sum determined to be payable by, or refund due to, the assessee under clause (c)."
+  },
+  {
+    "sample": 17,
+    "question": "The department proposes an adjustment to my return during processing. How long do I have to respond?",
+    "expected": [
+      "s270"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "confidence": null,
+    "latency_ms": 4531,
+    "answer": "According to section 156(2), before making any adjustment under sub-section (1)(a), a communication is to be given to the assessee of such adjustments either in writing or in electronic mode. The assessee is required to respond within 30 days of the issue of such communication."
+  },
+  {
+    "sample": 18,
+    "question": "Who must file an income-tax return even if their income is below the taxable limit?",
+    "expected": [
+      "s224",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "s224",
+      "s263",
+      "s45"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 13086,
+    "answer": "Section 263(1)(a)(i) states that a company must file a return of income on or before the due date. Also, Section 263(1)(a)(ii) states that a firm must file a return of income on or before the due date. Section 263(1)(a)(iii) states that a person other than a company or firm, if their total income or the total income of any other person in respect of which they are assessable under this Act during the tax year exceeds the maximum amount which is not chargeable to income-tax. Section 263(1)(a)(iv) states that a specified entity (if its total income without giving effect to the provisions of section 11 exceeds the maximum amount which is not chargeable to income-tax). Section 263(1)(a)(v) states that a University, college or other institution as referred to in section 45(3)(a) must file a return of income on or before the due date. Section 263(1)(a)(vi) states that a business trust must file a return of income on or before the due date. Section 263(1)(a)(vii) states that an investment fund as referred to in section 224 must file a return of income on or before the due date. Section 263(1)(a)(viii) states that a person who has sustained a loss in the tax year under the head \"Profits and gains of business or profession\" or under the head \"Capital gains\" and who intends to claim that such loss, or any part thereof, is to be carried forward as per this Act must file a return of income on or before the due date. Section 263(1)(a)(ix) states that a person, who is a resident, other than not ordinarily resident, and who at any time during the tax year, holds, as a beneficial owner or otherwise, any asset (including any financial interest in an entity) located outside India, or has signing authority in any account located outside India, must file a return of income on or before the due date. Therefore, the following individuals must file an income-tax return even if their income is below"
+  },
+  {
+    "sample": 19,
+    "question": "What concessional tax rate is available to a domestic company under section 200 of the Income-tax Act, 2025?",
+    "expected": [
+      "22%",
+      "s146",
+      "s200",
+      "s205",
+      "s263",
+      "s45"
+    ],
+    "found": [
+      "22%",
+      "s200",
+      "s45"
+    ],
+    "recall": 0.5,
+    "confidence": null,
+    "latency_ms": 7060,
+    "answer": "Section 200 of the Income-tax Act, 2025 allows a domestic company to choose a concessional tax rate of 22% on its total income, subject to certain conditions. The conditions are:\n\n- The company must not have any deduction under section 45(2) or 47(1)(b). - The company must not have any set off of any loss carried forward or depreciation from any earlier tax year, if such loss or depreciation is attributable to any of the deductions referred to in section 200(1)(a). - The company must not have set off of any loss or allowance for unabsorbed depreciation deemed so under section 116, if such loss or depreciation is attributable to any of the deductions referred to in section 200(1)(a). The tax on income shall be computed at the rate of 22% without any deduction or allowance in respect of any expenditure or allowance."
+  },
+  {
+    "sample": 20,
+    "question": "What tax rate applies to new manufacturing companies under section 199 of the 2025 Act?",
+    "expected": [
+      "25%",
+      "s199"
+    ],
+    "found": [
+      "25%",
+      "s199"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 6888,
+    "answer": "According to section 199(1)(a) of the Income-tax Act, 2025, the tax rate of 25% applies to new manufacturing companies that have been set-up and registered on or after 1st March, 2016, and are engaged in the business of manufacture or production of any article or thing. However, according to section 201(1)(b) of the Income-tax Act, 2025, the tax rate of 22% applies to new manufacturing companies that have been set-up and registered on or after 1st October, 2019, and have commenced manufacturing or production of an article or thing on or before 31st March, 2024. Therefore, the tax rate that applies to new manufacturing companies under section 199 of the 2025 Act is 22%."
+  },
+  {
+    "sample": 21,
+    "question": "How is 'agricultural income' defined under the Income-tax Act, 2025?",
+    "expected": [
+      "s2"
+    ],
+    "found": [
+      "s2"
+    ],
+    "recall": 1.0,
+    "confidence": null,
+    "latency_ms": 5312,
+    "answer": "Section 2(6) of the Income-tax Act, 2025 defines \"agricultural income\" as:\n\n\"(6) 'agricultural income' means income derived from any land, building, house, or other property, or any business or profession, carried on by an individual, Hindu undivided family or HUF, or a firm, or a partnership or a company, being used for agricultural purposes.\"\n\nNot tax advice — verify against the Act and later Finance Acts."
+  }
+]

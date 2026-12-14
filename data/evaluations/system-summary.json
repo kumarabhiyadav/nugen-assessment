@@ -1,0 +1,44 @@
+{
+  "Llama-3.2-3B-Instruct-closed": {
+    "n": 21,
+    "fact_recall": 0.19,
+    "fully_correct": 0.0,
+    "mean_confidence": NaN,
+    "p50_latency_ms": 2458
+  },
+  "Llama-3.2-3B-Instruct-rag": {
+    "n": 21,
+    "fact_recall": 0.392,
+    "fully_correct": 0.238,
+    "mean_confidence": NaN,
+    "p50_latency_ms": 5909
+  },
+  "model_01m9v6wccn34tcrp-closed": {
+    "n": 21,
+    "fact_recall": 0.113,
+    "fully_correct": 0.0,
+    "mean_confidence": 56.8,
+    "p50_latency_ms": 11043
+  },
+  "model_01m9v6wccn34tcrp-rag": {
+    "n": 21,
+    "fact_recall": 0.38,
+    "fully_correct": 0.19,
+    "mean_confidence": 58.8,
+    "p50_latency_ms": 13886
+  },
+  "Llama-3.2-3B-Instruct-rag-v2": {
+    "n": 21,
+    "fact_recall": 0.587,
+    "fully_correct": 0.381,
+    "mean_confidence": NaN,
+    "p50_latency_ms": 5312
+  },
+  "model_01m9v6wccn34tcrp-rag-v2": {
+    "n": 21,
+    "fact_recall": 0.43,
+    "fully_correct": 0.19,
+    "mean_confidence": 59.4,
+    "p50_latency_ms": 13908
+  }
+}

@@ -79,19 +79,26 @@ class TaxQA:
         return cls(client, model_id, ActIndex.from_dir(corpus_dir))
 
     async def retrieve(self, question: str) -> list[Passage]:
+        """BM25 recall, then reciprocal-rank fusion of BM25 order and the model's rerank.
+
+        Fusion rather than "rerank wins": on a small aligned model the reranker is noisy, and
+        a strong lexical hit (exact section/amount tokens) should not be discarded by it.
+        """
         candidates = self.index.search(question, k=self.recall_k)
         pinned = self.index.pinned(question)[: self.top_k]
+        fused = {i: 1 / (60 + i) for i in range(len(candidates))}
         try:
             ranked = await self.client.rerank(
-                self.model_id, question, [p.text for p in candidates], top_n=self.top_k
+                self.model_id, question, [p.text for p in candidates], top_n=len(candidates)
             )
-            reranked = [candidates[r.index] for r in ranked.results]
+            for rank, r in enumerate(ranked.results):
+                fused[r.index] = fused.get(r.index, 0) + 1 / (60 + rank)
         except (NugenAPIError, TimeoutError) as exc:
             # Rerank is an optimisation, not a dependency: degrade to BM25 order.
             log.warning("rerank.fallback", error=str(exc))
-            reranked = candidates
-        # Sections the user named explicitly always survive reranking.
-        return list(dict.fromkeys([*pinned, *reranked]))[: self.top_k]
+        order = [candidates[i] for i in sorted(fused, key=fused.__getitem__, reverse=True)]
+        # Sections the user named explicitly always survive.
+        return list(dict.fromkeys([*pinned, *order]))[: self.top_k]
 
     def _messages(self, question: str, passages: list[Passage]) -> list[dict[str, Any]]:
         if not passages:
