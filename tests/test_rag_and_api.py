@@ -108,3 +108,11 @@ def test_upstream_rate_limit_maps_to_429(corpus: Path, monkeypatch: pytest.Monke
         r = http.post("/v1/ask", json={"question": "rebate?", "use_retrieval": False})
     assert r.status_code == 429
     config.get_settings.cache_clear()
+
+
+def test_trim_repetition_cuts_loops() -> None:
+    from itax.rag.service import trim_repetition
+
+    looped = "Rebate is ₹60,000. The answer is A. The answer is A. The answer is A."
+    assert trim_repetition(looped) == "Rebate is ₹60,000. The answer is A."
+    assert trim_repetition("One. Two. Three.") == "One. Two. Three."

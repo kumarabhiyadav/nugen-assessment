@@ -1,0 +1,385 @@
+{
+  "benchmark_id": "benchmark_01m9v4stf62cxbez",
+  "document_ids": [
+    "document_01m9v4qtvq0mprjd",
+    "document_01m9v4qtvwvk21q3",
+    "document_01m9v4qtwj02yfyd",
+    "document_01m9v4qv1t8tqw82",
+    "document_01m9v4qv2jj6r5hm",
+    "document_01m9v4qv6xysgxep",
+    "document_01m9v4qv7tmt0ed1",
+    "document_01m9v4qv7yev0jyy",
+    "document_01m9v4qvj3kye6sn",
+    "document_01m9v4qvrghaafam",
+    "document_01m9v4qvs3esv7ws"
+  ],
+  "samples": [
+    {
+      "sample_num": 1,
+      "instruction": "In the text, what is the time limit stated for section 8’s scenario where the order is received or passed by the jurisdictional Principal Commissioner or Commissioner at the end of the month?",
+      "response": "One year.",
+      "image_url": null
+    },
+    {
+      "sample_num": 2,
+      "instruction": "In section 131(1), what is the condition that must be fulfilled besides the maximum limit?",
+      "response": "Fulfilment of conditions specified in sub-section (2).",
+      "image_url": null
+    },
+    {
+      "sample_num": 3,
+      "instruction": "In sub-section (5), what does the remaining period relate to in terms of actions by the Assessing Officer?",
+      "response": "Making an order of assessment, reassessment or recomputation.",
+      "image_url": null
+    },
+    {
+      "sample_num": 4,
+      "instruction": "In sub-section (d), what type of capital asset is specified as being a share or a stock of a company?",
+      "response": "A share or a stock of a company.",
+      "image_url": null
+    },
+    {
+      "sample_num": 5,
+      "instruction": "What is the wording used to describe the negotiations for transfer of the capital asset?",
+      "response": "“subject of negotiations for its transfer”",
+      "image_url": null
+    },
+    {
+      "sample_num": 6,
+      "instruction": "What scheme name and year are mentioned for Sovereign Gold Bond in clause (x)?",
+      "response": "The Sovereign Gold Bond Scheme, 2015.",
+      "image_url": null
+    },
+    {
+      "sample_num": 7,
+      "instruction": "In the text, what is the maximum value stated for sales/turnover/gross receipts in “(ze)(v)”?",
+      "response": "“sixty lakh rupees”",
+      "image_url": null
+    },
+    {
+      "sample_num": 8,
+      "instruction": "In the text, what is the time limit stated for the case “End of the month in which order under section 359 or 363 or 365(10) or 368 is received, or order under section 377 or 378 is passed, by the jurisdictional Principal Commissioner or Commissioner”?",
+      "response": "One year.",
+      "image_url": null
+    },
+    {
+      "sample_num": 9,
+      "instruction": "In the table under section 202(1), what is the tax rate for total income “From ₹1600001 to ₹2000000”?",
+      "response": "20%.",
+      "image_url": null
+    },
+    {
+      "sample_num": 10,
+      "instruction": "What is the exact phrase that begins with \"(B)\"?",
+      "response": "(B) it is a registered non-profit organisation or an institution or fund mentioned in Schedule VII (Table: Sl.",
+      "image_url": null
+    },
+    {
+      "sample_num": 11,
+      "instruction": "According to section 133(1)(a)(iii), which specific fund is listed for donation deduction?",
+      "response": "The Prime Minister’s Armenia Earthquake Relief Fund.",
+      "image_url": null
+    },
+    {
+      "sample_num": 12,
+      "instruction": "In Clause 5(a)(A), what is the fourth condition listed under the fund established outside India?",
+      "response": "It fulfils other conditions as may be prescribed.",
+      "image_url": null
+    },
+    {
+      "sample_num": 13,
+      "instruction": "In section 200(6), what is the rule about withdrawal of the option after exercise?",
+      "response": "It shall not be subsequently withdrawn for the same or any other tax year.",
+      "image_url": null
+    },
+    {
+      "sample_num": 14,
+      "instruction": "According to section 127(9)(c), does the definition of “disability” include autism and cerebral palsy?",
+      "response": "Yes.",
+      "image_url": null
+    },
+    {
+      "sample_num": 15,
+      "instruction": "According to section 132(5)(b), what additional type is included in “financial institution”?",
+      "response": "A non-banking financial company.",
+      "image_url": null
+    },
+    {
+      "sample_num": 16,
+      "instruction": "Identify the clause that includes “Sovereign Gold Bond issued by the Reserve Bank of India under the Sovereign Gold Bond Scheme, 2015” and state the clause label.",
+      "response": "(x).",
+      "image_url": null
+    },
+    {
+      "sample_num": 17,
+      "instruction": "According to section 438(3), what is the maximum withholding period and from what date is it counted?",
+      "response": "Up to sixty days from the date on which such assessment or reassessment is made.",
+      "image_url": null
+    },
+    {
+      "sample_num": 18,
+      "instruction": "In “(zg)”, which two regulators are mentioned for guidelines?",
+      "response": "“Securities and Exchange Board of India or the Reserve Bank of India”",
+      "image_url": null
+    },
+    {
+      "sample_num": 19,
+      "instruction": "In clause (za), what section is referenced for the bonds?",
+      "response": "Section 209(1).",
+      "image_url": null
+    },
+    {
+      "sample_num": 20,
+      "instruction": "According to section 276(1), computation is done as per either cash or mercantile system subject to what?",
+      "response": "Subject to the provisions of sub-section (2).",
+      "image_url": null
+    },
+    {
+      "sample_num": 21,
+      "instruction": "According to sub-section (2), how is the tax payable calculated for total income referred to in sub-section (1)?",
+      "response": "It is the aggregate of: (a) income-tax calculated on such long-term capital gains exceeding ₹ 125000 at the rate of 12.5%; and (b) income-tax payable on the total income as reduced by long-term capital gains referred to in sub-section (1) as if the reduced total income were the total income of the assessee.",
+      "image_url": null
+    },
+    {
+      "sample_num": 22,
+      "instruction": "In section 84(2)(a), what is the scheme based on?",
+      "response": "The scheme notified by the Central Government.",
+      "image_url": null
+    },
+    {
+      "sample_num": 23,
+      "instruction": "According to paragraph (11), what does the text say about the account to which the credit is deemed?",
+      "response": "It is deemed to be the credit of such income or sum to the account of the payee.",
+      "image_url": null
+    },
+    {
+      "sample_num": 24,
+      "instruction": "In section 85(6), which Act is referenced for the registration of the Rural Electrification Corporation Limited?",
+      "response": "The Companies Act, 2013.",
+      "image_url": null
+    },
+    {
+      "sample_num": 25,
+      "instruction": "According to section 124(10), which section is referenced as not allowing a deduction with reference to the same amount?",
+      "response": "Section 123.",
+      "image_url": null
+    },
+    {
+      "sample_num": 26,
+      "instruction": "In section 402(3), what Act reference is given after the definition?",
+      "response": "42 of 1999.",
+      "image_url": null
+    },
+    {
+      "sample_num": 27,
+      "instruction": "According to section 155(2), what is the phrase that indicates the deduction cannot exceed a certain computed income-tax?",
+      "response": "The deduction under section 156, shall not, in any case, exceed income-tax (as computed before allowing the deductions under this Part) on the total income.",
+      "image_url": null
+    },
+    {
+      "sample_num": 28,
+      "instruction": "In section 126(11)(a), what section number of the referenced act is mentioned?",
+      "response": "Section 9.",
+      "image_url": null
+    },
+    {
+      "sample_num": 29,
+      "instruction": "In section 82(2)(c), what document is required to be submitted along with the return?",
+      "response": "The proof of deposit.",
+      "image_url": null
+    },
+    {
+      "sample_num": 30,
+      "instruction": "In section 84(1)(a), what type of transfer gives rise to the capital gains?",
+      "response": "Transfer by way of compulsory acquisition under any law.",
+      "image_url": null
+    },
+    {
+      "sample_num": 31,
+      "instruction": "In section 200(3), what is the deeming statement about the loss and depreciation referred to in section 200(1)(b) and (c)?",
+      "response": "They shall be deemed to have been given full effect to.",
+      "image_url": null
+    },
+    {
+      "sample_num": 32,
+      "instruction": "According to section 127(6), along with which return must the medical certificate copy be submitted?",
+      "response": "Along with the return of income under section 263.",
+      "image_url": null
+    },
+    {
+      "sample_num": 33,
+      "instruction": "In section 126(10)(c), what does the definition of “relevant tax year” start with?",
+      "response": "It begins with the tax year in which the lump sum amount is paid.",
+      "image_url": null
+    },
+    {
+      "sample_num": 34,
+      "instruction": "In section 392(7), what condition must be satisfied regarding paragraph 8 of Part A of Schedule XI?",
+      "response": "That paragraph 8 of Part A of Schedule XI not be applicable.",
+      "image_url": null
+    },
+    {
+      "sample_num": 35,
+      "instruction": "Under section 197(2), for which taxpayers does the reduction mechanism apply?",
+      "response": "An individual or a Hindu undivided family, being a resident.",
+      "image_url": null
+    },
+    {
+      "sample_num": 36,
+      "instruction": "In section 200(1)(b), what is the exact wording about set off of loss carried forward or depreciation?",
+      "response": "Without set off of any loss carried forward or depreciation from any earlier tax year, if such loss or depreciation is attributable to any of the deductions referred to in clause (a).",
+      "image_url": null
+    },
+    {
+      "sample_num": 37,
+      "instruction": "Under sub-section (15)(a), paid by the assessee under which sub-section is deemed to be paid towards the regular assessment?",
+      "response": "sub-section (1)",
+      "image_url": null
+    },
+    {
+      "sample_num": 38,
+      "instruction": "According to section 157(1)(a), what is the nature of the salary receipt described?",
+      "response": "arrear or advance salary.",
+      "image_url": null
+    },
+    {
+      "sample_num": 39,
+      "instruction": "In the provided text, what is the definition of “option” in sub-section (4)(e)?",
+      "response": "A right but not an obligation, granted to an employee to apply for the specified security or sweat equity shares at a predetermined price.",
+      "image_url": null
+    },
+    {
+      "sample_num": 40,
+      "instruction": "According to sub-section (17), what is the rule regarding appeals against Approving Panel directions under sub-section (6)?",
+      "response": "No appeal under the Act shall lie against such directions.",
+      "image_url": null
+    },
+    {
+      "sample_num": 41,
+      "instruction": "Long-generation: List every distinct section number and its title/heading that appears in the provided text excerpt, and include the key tax rate(s) explicitly stated for each section.",
+      "response": "Section 196 — 'Tax on shortterm capital gains in certain cases' (rate explicitly stated: 20% on short-term capital gains). Section 197 — 'Tax on long-term capital gains' (rate explicitly stated: 12.5% on long-term capital gains).",
+      "image_url": null
+    },
+    {
+      "sample_num": 42,
+      "instruction": "In sub-section (4)(a), what is the exact wording about how the unutilised amount is charged?",
+      "response": "the unutilised amount shall be charged under section 67 as the income of the tax year in which two years from the date of the transfer of the original asset expires",
+      "image_url": null
+    },
+    {
+      "sample_num": 43,
+      "instruction": "According to section 127(8), what disqualifies a person from being a dependant for this section?",
+      "response": "Claiming deduction under section 154 in computing his total income for the tax year.",
+      "image_url": null
+    },
+    {
+      "sample_num": 44,
+      "instruction": "According to section 135(3), what is the condition that does not by itself justify denial of deduction?",
+      "response": "That subsequent to the payment of such sum, approval to the association/University/college/other institution has been withdrawn.",
+      "image_url": null
+    },
+    {
+      "sample_num": 45,
+      "instruction": "What does the text say about the order of assessment amendment in item 6 being made to allow deduction?",
+      "response": "“The order of assessment to be amended to allow deduction in respect of such income or part thereof as is so received in, or brought into, India.”",
+      "image_url": null
+    },
+    {
+      "sample_num": 46,
+      "instruction": "Under section 273(3)(d), list two areas of assistance or advice mentioned for technical assistance.",
+      "response": "Legal and accounting.",
+      "image_url": null
+    },
+    {
+      "sample_num": 47,
+      "instruction": "In the table under section 19(1), Sl. No. 2: what is the deduction described as “Standard deduction”?",
+      "response": "It is the standard deduction with amounts depending on whether income-tax is computed under section 202(1) or not.",
+      "image_url": null
+    },
+    {
+      "sample_num": 48,
+      "instruction": "In Clause 5(c), what is the name of the regulator mentioned for the Alternative Investment Funds regulations?",
+      "response": "The Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012.",
+      "image_url": null
+    },
+    {
+      "sample_num": 49,
+      "instruction": "In the text, what does (c) state is the meaning of fair market value when the capital asset became the property of the assessee on distribution of capital assets of a company on liquidation and the assessee was assessed under the head “Capital gains” under section 68?",
+      "response": "The fair market value of the asset on the date of distribution.",
+      "image_url": null
+    },
+    {
+      "sample_num": 50,
+      "instruction": "According to 129(3)(a), what is the definition of “approved charitable institution”?",
+      "response": "A registered non-profit organisation where it was approved earlier under the provisions of section 10(23C) of the Income-tax Act, 1961, or an institution referred to in section 80G(2)(a) of the said Act.",
+      "image_url": null
+    },
+    {
+      "sample_num": 51,
+      "instruction": "According to section 15(1)(b), what is the relationship between salary paid/allowed and due date?",
+      "response": "it is chargeable even though not due or before it became due.",
+      "image_url": null
+    },
+    {
+      "sample_num": 52,
+      "instruction": "What is the exact phrase used to introduce the formula in section 86(4)(a)?",
+      "response": "The amount determined as per the following formula shall be charged under section 67...",
+      "image_url": null
+    },
+    {
+      "sample_num": 53,
+      "instruction": "In the text, what is the phrase used to describe the indexed cost of acquisition proportion basis?",
+      "response": "“the same proportion as Cost Inflation Index for the year in which the asset is transferred bears to the Cost Inflation Index for the first year in which the asset was held by the assessee or for the year beginning on 1st April, 2001, whichever is later.”",
+      "image_url": null
+    },
+    {
+      "sample_num": 54,
+      "instruction": "According to section 127(9)(f), “person with disability” is defined by reference to which two Acts and sections?",
+      "response": "Section 2(t) of the Persons with Disabilities Act, 1995, and section 2(j) of the National Trust Act, 1999.",
+      "image_url": null
+    },
+    {
+      "sample_num": 55,
+      "instruction": "According to section 126(9)(a), what payment mode is explicitly included for preventive health check-up?",
+      "response": "Including cash, in respect of any sum paid on account of preventive health check-up.",
+      "image_url": null
+    },
+    {
+      "sample_num": 56,
+      "instruction": "In section (3)(b), what does the statement include according to the text?",
+      "response": "Particulars, for such period, in such form, verified in such manner, and within such time, as may be prescribed.",
+      "image_url": null
+    },
+    {
+      "sample_num": 57,
+      "instruction": "In the text, which numbered items appear to be grouped as “(zc)” through “(zl)”?",
+      "response": "(zc), (zd), (ze), (zf), (zg), (zh), (zi), (zj), (zk), (zl)",
+      "image_url": null
+    },
+    {
+      "sample_num": 58,
+      "instruction": "In the text under Sl. No. 6(a)(iii)(C), which security is excluded?",
+      "response": "Floating Rate Savings Bonds, 2020 (Taxable).",
+      "image_url": null
+    },
+    {
+      "sample_num": 59,
+      "instruction": "In section 268(2)(b), what does the text say about accounts relating to periods older than three years prior to the relevant tax year?",
+      "response": "The Assessing Officer shall not require the production of any accounts relating to a period more than three years prior to the relevant tax year.",
+      "image_url": null
+    },
+    {
+      "sample_num": 60,
+      "instruction": "What is the exact deduction amount substitution stated in section 127(3) when the dependant is a person with severe disability?",
+      "response": "₹ 125,000 is substituted for ₹ 75,000.",
+      "image_url": null
+    }
+  ],
+  "metadata": {
+    "type": "microservice_generated",
+    "name": null,
+    "description": null,
+    "original_filename": "generated_benchmark_01m9v4stf62cxbez.json"
+  },
+  "error": null
+}

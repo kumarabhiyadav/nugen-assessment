@@ -1,0 +1,836 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XIV — Tax Administration + CHAPTER XV (Return Of Income)
+
+B.—Powers
+
+5 of 1908.
+
+246. (1) The Assessing Officer, Joint Commissioner, Joint Commissioner
+(Appeals), Commissioner (Appeals), Commissioner or Principal Commissioner, or
+Chief Commissioner or Principal Chief Commissioner and the Dispute Resolution
+Panel referred to in section 275(17)(a), shall, for the purposes of this Act, have the
+same powers as are vested in a court under the Code of Civil Procedure, 1908, when
+trying a suit in respect of the following matters:––
+(a) discovery and inspection;
+(b) enforcing the attendance of any person, including any officer of a
+banking company and examining him on oath;
+(c) compelling the production of books of account and other
+documents; and
+(d) issuing commissions.
+(2) The powers conferred under sub-section (1) may also be exercised in
+respect of any person or class of persons by the following income-tax authorities
+(even when there are no proceedings pending with respect to such person or class
+of persons before them or any other income-tax authority):––
+(a) any income-tax authority (not below the rank of Assistant
+Commissioner of Income-tax) notified by the Board in this behalf, for the
+purposes of making any inquiry or investigation in respect of an agreement
+referred to in section 159;
+(b) the Principal Director General or Director General or Principal
+Director or Director or Joint Director or Assistant Director for the purposes of
+making any inquiry or investigation in relation to any concealment of income,
+if he has the reason to suspect that any income has been so concealed, or is
+likely to be so concealed by such person or class of persons within his
+jurisdiction; and
+(c) the authorised officer referred to in section 247(1), before taking action
+under section 247(1)(i) to (vii), or during the course of such action, if he has reason
+to suspect that any income has been concealed, or is likely to be concealed by such
+person or class of persons within his jurisdiction.
+(3) Any income-tax authority exercising the powers referred to in
+sub-sections (1) and (2) may, subject to the rules made in this behalf, impound and
+retain in its custody for such period as it thinks fit any books of account or other
+documents produced before it in any proceeding under this Act.
+(4) The Assessing Officer or the Assistant Director shall record the reasons
+for impounding any books of account or other documents under sub-section (3) and
+may retain such impounded books of account or other documents up to fifteen days
+(exclusive of holidays), or for such further period, with the prior sanction of the
+approving authority.
+
+Power regarding
+discovery,
+production
+of
+evidence, etc.
+
+Search and
+seizure.
+
+[Part II—
+
+247. (1) Where the competent authority, in consequence of information in his
+possession, has reason to believe that—
+(a) any person to whom a summons under section 131(1) or a notice
+under section 142(1) of the Income-tax Act, 1961 or summons under section
+246(1) or a notice under section 268(1) of this Act,––
+
+43 of 1961.
+
+(I) was issued to produce, or cause to be produced, any books of
+account or other documents, or any information in electronic form or on
+a computer system, has omitted or failed to produce, or cause to be
+produced, such books of account or other documents or such information
+as required by such summons or notice; or
+(II) has been issued or might be issued, will not, or would not,
+produce or cause to be produced, any books of account or other
+documents, or any information in electronic form or on a computer
+system which will be useful for, or relevant to, any proceedings under
+the Income-tax Act, 1961 or this Act; or
+(b) any person is in possession of any asset or information in relation to
+any asset and such asset represents either wholly or partly, income or property
+which has not been, or would not be, disclosed, for the purposes of the
+Income-tax Act, 1961 or the Black Money (Undisclosed Foreign Income and
+Assets) and Imposition of Tax Act, 2015 or this Act (hereinafter referred to as
+the undisclosed income or property),
+then the approving authority may authorise any Joint Director or Joint
+Commissioner or Assistant Director or Assistant Commissioner or Income-tax
+Officer, or any Joint Director or Joint Commissioner, so authorised, may authorise
+any Assistant Director or Assistant Commissioner or Income-tax Officer, (the
+officer so authorised in all cases being herein referred to as the authorised officer)
+to––
+(i) enter and search any building, place, vessel, vehicle, aircraft where
+he has reason to suspect that such assets, books of account or other documents,
+or such information in electronic form or on a computer system are kept;
+(ii) require any person, who is found to be in possession or control of
+any books of account or other documents maintained in the form of electronic
+record or any information in electronic form or on a computer system, to afford
+the authorised officer with such reasonable technical and other assistance
+(including access code, by whatever name called) as may be necessary to
+enable the authorised officer to inspect such books of account or other
+documents or such information;
+(iii) break open the lock of any door, box, locker, safe, almirah, or other
+receptacle or override the access code to any computer system for exercising
+the powers conferred by clause (i) where the keys thereof are, or the access to
+such building, place, etc., or the access code to such computer system, as the
+case may be, is not available;
+(iv) search any person who has got out of, or is about to get into, or is in,
+the building, place, vessel, vehicle or aircraft, if the authorised officer has
+reason to suspect that such person has secreted about his person any such
+books of account, other documents, any information in electronic form, or a
+computer systems or asset;
+(v) place marks of identification on any books of account or other
+documents, or make or cause to be made extracts or copies therefrom and also
+from computer system;
+(vi) make a note or an inventory of any such asset, and stock-in-trade of
+the business, found as a result of such search;
+
+43 of 1961.
+
+43 of 1961.
+22 of 2015.
+
+(vii) seize any such books of account, other documents, computer
+systems or asset (other than stock-in-trade of the business), found as a result
+of such search.
+(2) If any building, place, vessel, vehicle or aircraft referred to in
+sub-section (1)(i) is within the area of jurisdiction of any Principal Chief
+Commissioner or Chief Commissioner or Principal Commissioner or
+Commissioner, but such income-tax authority has no jurisdiction over the person
+referred to in sub-section (1)(a) or (b), then, irrespective of the fact that he has no
+jurisdiction, it shall be competent for such income-tax authority to exercise the
+powers under sub-section (1), where he has reason to believe that any delay in
+getting the authorisation from the Principal Chief Commissioner or Chief
+Commissioner or Principal Commissioner or Commissioner having jurisdiction
+over such person may be prejudicial to the interests of the revenue.
+(3) If any Principal Chief Commissioner or Chief Commissioner or Principal
+Commissioner or Commissioner, in consequence of information in his possession,
+has reason to suspect that any books of account, other documents, or any
+information in electronic form or on a computer system, or asset in respect of which
+an officer has been authorised by the competent authority to take action under
+sub-sections (1)(i) to (vii) are or is kept in any building, place, vessel, vehicle or
+aircraft not mentioned in the authorisation under sub-section (1), then such Principal
+Chief Commissioner or Chief Commissioner or Principal Commissioner or
+Commissioner may, irrespective of anything contained in section 241, authorise the
+said officer to take action under any of the sub-sections (1)(i) to (vii) in respect of
+such building, place, vessel, vehicle or aircraft.
+(4)(a)(i) The authorised officer may serve an order on the owner or the person,
+who is in immediate possession or control of any valuable article or thing, other than
+stock-in-trade of the business not to remove, part with or otherwise deal with it,
+except with the previous permission of such authorised officer, where it is not
+possible or practicable to take physical possession of such valuable article or thing
+and remove it to a safe place due to its volume, weight, or other physical
+characteristics or due to its being of a dangerous nature; and
+(ii) such action of the authorised officer shall be deemed to be seizure of such
+valuable article or thing under sub-section (1)(vii);
+(b)(i) the authorised officer may, where it is not practicable to seize, any books
+of account, other documents, asset, bank locker, bank account, or computer system,
+for reasons other than mentioned under clause (a), serve an order on the owner or
+the person who is in immediate possession or control thereof, not to remove, part
+with or otherwise deal with it except with the previous permission of such officer
+and such authorised officer may also take such steps as may be necessary for
+ensuring compliance with this clause;
+(ii) such order shall not remain in force for a period exceeding sixty days from
+the date of the order; and
+(iii) serving of such order shall not be deemed to be seizure of such books of
+account, other documents, asset, bank locker, bank account or computer system
+under sub-section (1)(vii).
+(5) The authorised officer may requisition the services of,—
+(a) any police officer or any officer of the Central Government, or of
+both; or
+(b) any person or entity as may be approved by the Principal Chief
+Commissioner or the Chief Commissioner or the Principal Director General
+or the Director General, in accordance with such procedure, as may be
+prescribed, in this regard,
+
+[Part II—
+
+to assist him for all or any of the purposes specified in sub-sections (1) and (3) and
+it shall be the duty of every such officer or person or entity to comply with such
+requisition.
+(6) The authorised officer may, during the course of any search or seizure,
+examine on oath any person who is found to be in possession or control of any books
+of account or other documents, or asset, or any information in electronic form or on
+a computer system or having access to such computer system or any other person
+who is present in the premises or is being searched, and––
+(a) any statement made by such person, during such examination may
+thereafter be used in evidence in any proceeding under the Income-tax
+Act, 1961 or this Act; and
+(b) the examination of any such person may not be merely in respect of
+any books of account or other documents, or any information in electronic form
+or on a computer system, or assets found as a result of the search, but also in
+respect of all matters relevant for the purposes of any investigation connected
+with any proceeding under the Income-tax Act, 1961 or this Act.
+(7) Where any person is found to be in possession or control of any books of
+account or other documents, or asset, or any information in electronic form or on a
+computer system, or having access to such computer system in the course of a search,
+it may be presumed—
+(a) that such books of account or other documents, or such information
+or asset or computer system belong or belongs to such person;
+(b) that the contents of such books of account or other documents, or such
+information or computer system are true;
+(c) that the signature and every other part of such books of account or other
+documents which purport to be in the handwriting of any particular person or
+which may reasonably be assumed to have been signed by, or to be in the
+handwriting of, any particular person, are in the handwriting of that person;
+(d) in the case of such document stamped, executed or attested, that it
+was duly stamped and executed or attested by the person by whom it purports
+to have been so executed or attested; and
+(e) that exchange of such information in electronic form, or on such
+computer system purported to be exchanged between any parties, is exchanged
+between the parties thereto.
+(8) The authorised officer may, by order in writing, provisionally attach any
+property belonging to the assessee, during the course of the search or seizure, or
+within a period of sixty days from the date of execution of the last of the
+authorisations for the search and such provisional attachment shall––
+(a) be made, if the authorised officer is satisfied, after recording the
+reasons in writing, that it is necessary to do so in the interest of the revenue,
+with the prior approval of Principal Director General or Director General or the
+Principal Director or Director; and
+(b) be valid for six months from the end of the month in which the order
+of provisional attachment is made, and the rules in this behalf made under
+section 413 shall, mutatis mutandis, apply to such provisional attachment.
+(9) The authorised officer may, during the course of the search or seizure, or
+within sixty days from the date on which the last of the authorisations for search was
+executed, make a reference to a Valuation Officer, or any person registered as a valuer
+under section 514, or any person or entity registered by or under any law in force, as
+may be approved by the Principal Chief Commissioner or the Chief Commissioner or
+the Principal Director General or the Director General, in accordance with the
+procedure as may be prescribed in this regard, requiring him to—
+
+43 of 1961.
+
+43 of 1961.
+
+(a) estimate the fair market value of the property in the manner, as may
+be prescribed; and
+(b) submit a report of the estimate to the authorised officer or the Assessing
+Officer, within sixty days from the date of receipt of such reference.
+46 of 2023.
+
+(10) The provisions of the Bharatiya Nagarik Suraksha Sanhita, 2023 relating
+to searches and seizure shall apply, so far as may be, to search and seizure under
+this section.
+(11) The Board may make rules in relation to any search or seizure under this
+section including providing for the procedure to be followed by the authorised officer—
+(a) for obtaining ingress into any building, place, vessel, vehicle or
+aircraft to be searched where free ingress thereto is not available; and
+(b) for ensuring safe custody of any books of account or other
+documents, or asset, or any information in electronic form or on a computer
+system, or computer system seized.
+
+43 of 1961.
+
+(12) For the purposes of this section, the word “proceeding” means any
+proceeding in respect of any year, whether under the Income-tax Act, 1961, or this
+Act, which may be pending on the date on which a search is authorised under this
+section or which may have been completed on or before such date and includes also
+all proceedings under this Act which may be commenced after such date in respect
+of any year.
+248. (1) Where the approving authority, in consequence of information in his
+possession, has reason to believe that—
+
+43 of 1961.
+
+43 of 1961.
+
+43 of 1961.
+
+(a) any person to whom a summons under section 131(1) or a notice
+under section 142(1) of the Income-tax Act, 1961 or summons under
+section 246(1), or notice under section 268(1) of this Act was issued to
+produce, or cause to be produced, any books of account or other documents,
+or any information in electronic form or on a computer system has omitted or
+failed to produce, or cause to be produced, such books of account or other
+documents, or such information as required by such summons or notice and
+the said books of account or other documents, or any computer system
+containing the said information have been taken into custody by any officer or
+authority under any other law for the time being in force; or
+(b) any books of account or other documents, or any information in
+electronic form or on a computer system will be useful for, or relevant to, any
+proceeding under the Income-tax Act, 1961 or this Act and any person to
+whom a summons or notice as aforesaid has been or might be issued will not,
+or would not, produce or cause to be produced, such books of account or other
+documents, or such information on the return of such books of account or
+other documents or computer system containing such information by any
+officer or authority by whom or by which such books of account or other
+documents or computer system containing the said information have been
+taken into custody under any other law for the time being in force; or
+(c) any assets represent either wholly or partly income or property which
+has not been, or would not have been, disclosed for the purposes of the
+Income-tax Act, 1961 or this Act by any person from whose possession or
+control such assets have been taken into custody by any officer or authority
+under any other law for the time being in force,
+then, the approving authority may authorise any, Joint Director or Joint
+Commissioner or Assistant Director or Assistant Commissioner or Income-tax
+Officer (herein and in section 489(2) referred to as the requisitioning officer) to
+require the officer or authority referred to in clause (a) or (b) or (c), to deliver such
+assets or books of account or other documents, or computer system containing such
+information to the requisitioning officer.
+
+Powers to
+requisition.
+
+[Part II—
+
+(2) On a requisition being made under sub-section (1), the officer or authority
+referred to in clause (a) or (b) or (c), of that sub-section, shall deliver such assets or
+books of account or other documents, or computer system containing such information
+to the requisitioning officer either forthwith or when such officer or authority is of the
+opinion that it is no longer necessary to retain the same in his or its custody.
+(3) Where any assets or books of account or other documents, or computer system
+containing such information have been delivered to the requisitioning officer, the
+provisions of sections 247(4)(b), 247(7) to (11), 250 and 251 shall, so far as may be, apply
+as if such books of account or other documents, or computer system containing such
+information or assets had been seized under section 247 by the requisitioning officer from
+the custody of the person referred to in sub-section (1)(a) or (b) or (c), and as if for the
+words “the authorised officer”, occurring in any of the sections 247(4)(b), 247(7) to (11),
+250 and 251, the words “the requisitioning officer” were substituted.
+Reasons not to
+be disclosed.
+
+249. The reason to believe or reason to suspect, as referred to in section 247
+or 248, recorded by the income-tax authority shall not be disclosed to any person or
+authority or the Appellate Tribunal.
+
+Application of
+seized or
+requisitioned
+assets.
+
+250. (1) The amount of the following liabilities may be recovered out of the assets
+seized under section 247 or requisitioned under section 248 in the following manner,
+namely:—
+(a) the amount of any existing liability (other than advance tax payable the
+provisions of Part C of Chapter XIX) this Act, the Income-tax Act, 1961, the Black
+Money (Undisclosed Foreign Income and Assets) and Imposition of Tax
+Act, 2015 and in respect of which such person is in default or is deemed to be in
+default;
+
+43 of 1961.
+22 of 2015.
+
+(b) the amount of the liability determined on completion of the assessment
+or reassessment or recomputation and the assessment of the year relevant to the
+tax year in which search is initiated or requisition is made, or the amount of
+liability determined on completion of the assessment under Part B of Chapter XVI
+for the block period, as the case may be (including any penalty levied or interest
+payable in connection with such assessment), and in respect of which such person
+is in default or is deemed to be in default;
+(c) the amount of liability arising on an application made before the Interim
+Boards for Settlement under section 245C(1) of the Income-tax Act, 1961.
+(2) The Assessing Officer may release the assets seized as referred to in
+sub-section (1) or portion of such asset to the person from whose custody the assets
+were seized, on an application made by the person concerned within thirty days from
+the end of the month in which the asset was seized, on fulfilment of the following
+requirements:––
+(a) after being satisfied on the basis of explanation furnished by such
+person that the nature and source of acquisition of such assets is explained;
+(b) after recovering any existing liability referred to in sub-section (1)
+out of such assets; and
+(c) after obtaining prior approval of the Principal Chief Commissioner
+or Chief Commissioner or Principal Commissioner or Commissioner.
+(3) The assets referred to in sub-section (2) shall be released within one
+hundred and twenty days from the date on which the last of the authorisations for
+the search or requisition was executed.
+(4) If the assets as referred to in sub-section (1) consist solely of money, or
+partly of money and partly of other assets, the Assessing Officer may apply such
+money in the discharge of the liabilities referred to in sub-section (1) and the
+assessee shall be discharged of such liability to the extent of the money so applied.
+
+43 of 1961.
+
+43 of 1961.
+
+(5) The assets, other than money, may also be applied for discharge of liabilities
+referred to in sub-section (1), as remains undischarged, and shall be deemed to be under
+distraint as if such distraint was effected by the Assessing Officer or Tax Recovery Officer
+under authorisation from the Principal Chief Commissioner or Chief Commissioner or
+Principal Commissioner or Commissioner under section 416(7) and the recovery of any
+liability out of such assets shall be effected in such manner as may be prescribed.
+(6) The mode of recovery of liabilities under sub-section (1) shall not preclude
+the recovery of liabilities aforesaid by any other mode laid down in this Act.
+(7) Any assets or proceeds thereof, which remain after the liabilities referred
+to in sub-section (1) are discharged shall be forthwith made over or paid to the
+person from where custody the assets were seized.
+(8) The Central Government shall pay simple interest at the rate of 0.5% for
+every month or part of a month for the period on the amount determined in
+accordance with the following formula:––
+(A-B)+(C-D)
+where—
+A = the aggregate amount of money seized under section 247 or
+requisitioned under section 248;
+B = the amount of money, if any, released under sub-section (2);
+C = the proceeds, if any, of the assets sold towards the discharge
+of the liability under sub-section (1); and
+D = the aggregate amount required to meet the liabilities referred
+to in sub-section (1).
+(9) The period referred to in sub-section (8) shall be from the date immediately
+following the expiry of one hundred and twenty days from the date on which the
+last of the authorisations for the search under section 247 or requisition under
+section 248 was executed to the date of completion of the assessment or
+reassessment or recomputation.
+251. (1) Where the authorised officer referred to in section 247(1) has no
+jurisdiction over the person referred to in section 247(1)(a) or (b), assets and
+material seized or requisitioned under section 247(1) to 247(4) shall be handed over
+to the Assessing Officer having jurisdiction over such person within a period of one
+hundred and eighty days from the date on which a search is initiated under
+section 247 or requisition is made under section 248 and such Assessing Officer
+thereupon shall exercise the powers under sub-sections (2) and (3).
+(2) The authorised officer shall, on an application made by the person from
+whose custody any material seized or requisitioned, are seized under section 247(1)
+to (4), allow such person, in the presence of such officer or any other person
+empowered by such officer in this behalf, to make copies thereof or take extracts
+therefrom, at such place and time as appointed by such officer.
+(3) The authorised officer may––
+(a) retain the assets and material seized or requisitioned, under
+section 247 or 248, up to one month from the end of the quarter in which the
+order of assessment or reassessment or recomputation is made under
+section 270(10) or section 271 or section 279 or section 294(1)(c);
+(b) retain such assets and material seized or requisitioned, beyond the
+period specified in clause (a), after recording reasons in writing and obtaining
+approval from the approving authority.
+(4) The approving authority shall not allow the retention of assets and material
+seized or requisitioned, beyond thirty days from the date on which all the
+proceedings under the Income-tax Act, 1961 or this Act in respect of the years for
+which the assets and material seized or requisitioned are relevant, are completed.
+
+Copying,
+extraction,
+retention and
+release of books
+of account and
+documents
+seized or
+requisitioned.
+
+[Part II—
+
+(5) If a person legally entitled to the assets and material seized or
+requisitioned under section 247(1) to (4) or section 248, objects for any reason, to
+the approval given by approving authority under sub-section (3)(b), he may make
+an application to the Board stating therein the reasons for such objection and
+requesting for the return of the assets and material seized or requisitioned and the
+Board may, after giving the applicant an opportunity of being heard, pass such
+orders as it thinks fit.
+Power to call for
+information.
+
+252. (1) The Assessing Officer, the Joint Commissioner or the Joint
+Commissioner (Appeals) or the Commissioner (Appeals) may, for the purposes
+of this Act, require any—
+(a) person, including a banking company or any officer thereof, to
+furnish, within such time, requisite information or to furnish statements of
+account and affairs verified in such manner specified by such authority,
+giving such information in relation to such matters as, in the opinion of such
+authority, will be useful for, or relevant to, any enquiry or proceedings under
+this Act;
+(b) firm to furnish him with a return of the names and addresses of the
+partners of the firm and their respective shares;
+(c) Hindu undivided family to furnish him with a return of the names
+and addresses of the manager and the members of the family;
+(d) person whom he has reason to believe to be a trustee, guardian or
+agent, to furnish him with a return of the names of the persons for or of
+whom he is trustee, guardian or agent, and of their addresses;
+(e) assessee to furnish a statement of the names and addresses of all
+persons to whom he has paid in any tax year, rent, interest, commission,
+royalty, brokerage, or any annuity (not being any annuity taxable under the
+head “Salaries”), amounting to more than ₹ 10000, or such higher amount
+as may be prescribed, together with particulars of all such payments made;
+(f) dealer, broker or agent or any person concerned in the
+management of a stock or commodity exchange to furnish a statement of
+the names and addresses of all persons to whom he or the exchange has
+paid any sum in connection with the transfer, whether by way of sale,
+exchange or otherwise, of assets, or on whose behalf or from whom he or
+the exchange has received any such sum, together with particulars of all
+such payments and receipts.
+(2) The powers conferred under sub-section (1)(a) may also be exercised by
+the competent authority or the Assistant Director.
+(3) The powers under sub-section (1)––
+(a) shall not be exercised by any income-tax authority below the rank
+of Principal Director or Director or Principal Commissioner or
+Commissioner, other than the Joint Director or Assistant Director, without
+the prior approval of the Principal Director or Director or, as the case may
+be, the Principal Commissioner or Commissioner, in a case where no
+proceeding is pending;
+(b) may be exercised by an income-tax authority notified under
+section 246(2)(a), for the purposes of an agreement referred to in
+section 159, even if no proceedings are pending before it or any other
+income-tax authority.
+
+253. (1) Irrespective of anything contained in any other provision of this
+Act, an income-tax authority may enter any place at which a business or
+profession, or activity for charitable purpose is carried on, whether such place be
+the principal place or not of such business or profession or of such activity for
+charitable purpose, where such place—
+(a) is within the limits of the area assigned to such authority; or
+(b) is occupied by any person in respect of whom such authority
+exercises jurisdiction; or
+(c) in respect of which such authority is authorised for the purposes of
+this section by income-tax authority, who is assigned the area within which
+such place is situated or who exercises jurisdiction in respect of any person
+occupying such place,
+and, upon entry into such a place, may require any proprietor, trustee, employee
+or any other person who may at that time and place be attending in any manner
+to, or helping in, the carrying on of such business or profession or such activity
+for charitable purpose—
+(i) to provide the necessary technical and other assistance (including
+access code) to enable the inspection of such books of account or other
+documents, or information in electronic form or on a computer system, as
+may be required and which may be available at such place;
+(ii) to provide the necessary facility to check or verify the asset, stock,
+which may be found therein; and
+(iii) to furnish such information as such authority may require as to any
+matter which may be useful for, or relevant to, any proceeding under this Act.
+(2) For the purposes of this section, a place where a business or profession, or
+activity for charitable purpose is carried on shall also include any other place, whether
+any business or profession or activity for charitable purpose is carried on therein or
+not, in which the person carrying on such business or profession or activity for
+charitable purpose states that any of his books of account or other documents or any
+part of his cash or stock or other valuable article or thing or computer system relating
+to such business or profession or activity for charitable purpose, are or is kept.
+(3) An income-tax authority may enter any place of business or profession
+or activity for charitable purpose referred to in sub-sections (1) and (2), only
+during the hours at which such place is open for the conduct of business or
+profession or activity for charitable purpose and, in the case of any other place,
+only after sunrise and before sunset.
+(4) An income-tax authority may, for the purposes of verifying that tax has
+been deducted or collected at source as per the provisions of Chapter XIX-B of
+this Act, after sunrise and before sunset, enter––
+(a) any office, or any other place where business or profession or
+activity for charitable purpose is carried on, within the limits of the area
+assigned to such authority; or
+(b) any place in respect of which such authority is authorised for the
+purposes of this section by an income-tax authority who is assigned the area
+within which such place is situated or where books of account or documents,
+or computer system are kept,
+and on entry to such office or place, the income-tax authority may require the
+deductor or the collector or any other person who may at that time and place be
+attending in any manner to such work—
+
+Powers of
+survey.
+
+[Part II—
+
+(i) to provide the necessary technical and other assistance (including
+access code) to enable the inspection of such books of account or other
+documents, or information in electronic form or on a computer system, as
+may be required and which may be available at such place; and
+(ii) to furnish such information as may be required in relation to such matter.
+(5) An income-tax authority acting under this section may—
+(a) place marks of identification on the books of account or other
+documents inspected by such authority and make or cause to be made
+extracts or copies therefrom or from any computer system;
+(b) record the statement of any person on oath which may be useful
+for, or relevant to, any proceeding under this Act;
+(c) impound after recording reasons for doing so, any books of account or
+other documents, or any computer system inspected by it, and retain it for a
+period—
+(i) up to fifteen days (exclusive of holidays); or
+(ii) exceeding fifteen days (exclusive of holidays) with the prior
+approval of the approving authority;
+(d) make an inventory of any asset or stock checked or verified by such
+income-tax authority.
+(6) The income-tax authority acting under sub-section (4) shall only
+undertake the actions referred under sub-sections (5)(a) and (5)(b).
+(7) An income-tax authority acting under this section shall, on no account, remove
+or cause to be removed from the place wherein it has entered, any asset or stock.
+(8) The income-tax authority having regard to the nature and scale of
+expenditure incurred, for the purposes of verifying the expenditure made by the person
+in connection with any function, ceremony or event, if it is of the opinion that it is
+necessary and expedient to do so, after such function, ceremony or event, may—
+(a) require the person by whom such expenditure has been incurred or
+any other person who is likely to possess the information regarding such
+expenditure, to furnish such information which may be useful for, or
+relevant to, any proceeding under this Act;
+(b) record the statements of the person or any other person on oath in
+this behalf; and
+(c) any statement so recorded may thereafter be used as evidence in
+any proceeding under this Act.
+(9) If a person is required to provide facility to the income-tax authority to
+inspect books of account or other documents in any form, or any computer system
+or to check or verify any cash, stock or other valuable article or thing or to furnish
+any information or to have his statement recorded, either refuses or evades to do
+so, the income-tax authority shall have all the powers under section 246(1) for
+enforcing compliance with the requirement.
+(10) The action under this section shall be taken by an income-tax authority
+with the prior approval of the Principal Director General or the Director General
+or the Principal Chief Commissioner or the Chief Commissioner.
+(11) For the purposes of this section,—
+(A) “income-tax authority” means—
+(a) a Principal Commissioner or Commissioner, a Principal
+Director or Director, a Joint Commissioner or Joint Director, an
+Assistant Director or a Deputy Director or an Assessing Officer, or a
+Tax Recovery Officer; and
+
+(b) includes an Inspector of Income-tax, for the purposes of
+sub-sections (1)(i), (5)(a) and (8),
+who is subordinate to the Principal Director General or the Director General or
+the Principal Chief Commissioner or the Chief Commissioner, as specified by the
+Board;
+(B) “proceeding” means any proceeding under this Act in respect of
+any year which may be pending on the date on which the powers under this
+section are exercised or which may have been completed on or before such
+date and includes also all proceedings under this Act which may be
+commenced after such date in respect of any year.
+254. (1) Irrespective of anything contained in any other provision of this
+Act, an income-tax authority may, for the purposes of collecting any information
+which may be useful for, or relevant to, the purposes of this Act, enter––
+
+Power to collect
+certain
+information.
+
+(a) any building or place within the limits of the area assigned to such
+authority; or
+(b) any building or place occupied by any person in respect of whom
+such authority exercises jurisdiction,
+at which a business or profession is carried on, regardless of the fact that such
+place be the principal place or not of such business or profession and require any
+proprietor or employee or any other person, who may at that time and place, be
+attending in any manner to, or helping in, or carrying on of such business or
+profession, to furnish such information as may be prescribed.
+(2) The income-tax authority may enter any place of business or profession
+referred to in sub-section (1) only during the hours at which such place is open for
+the conduct of business or profession.
+(3) The income-tax authority acting under this section shall, on no account,
+remove or cause to be removed from the building or place wherein it has entered,
+any books of account or other documents or any cash or stock or other valuable
+article or thing.
+(4) For the purposes of this section, “income-tax authority” means––
+(a) a Joint Commissioner, or a Joint Director or an Assistant Director
+or an Assessing Officer; and
+(b) an Inspector of Income-tax, authorised by the Assessing Officer to
+exercise the powers conferred under this section in relation to the area in
+respect of which the Assessing Officer exercises jurisdiction or part thereof.
+255. The Assessing Officer, assessment unit, verification unit, the Joint
+Commissioner or the Joint Commissioner (Appeals) or the Commissioner
+(Appeals), or any person subordinate thereof and authorised in writing in this
+behalf by such officer or authority, may inspect, and if necessary, take copies, or
+cause copies to be taken, of any register of the members, debenture holders or
+mortgagees of any company or of any entry in such register.
+
+Power to inspect
+registers of
+companies.
+
+256. The Principal Director General or Director General or Principal
+Director or Director, the Principal Chief Commissioner or Chief Commissioner
+or Principal Commissioner or Commissioner and the Joint Commissioner shall be
+competent to make any enquiry under this Act, and for this purpose, shall have all
+the powers that an Assessing Officer has under this Act in relation to the making
+of enquiries.
+
+Power of certain
+income-tax
+authorities.
+
+Proceedings
+before
+income-tax
+authorities to be
+judicial
+proceedings.
+
+Disclosure of
+information
+relating to
+assessees.
+
+[Part II—
+
+257. (1) Any proceeding under this Act before an income-tax authority shall
+be deemed to be a judicial proceeding within the meaning of sections 229 and 267
+and for the purposes of section 233 of the Bharatiya Nyaya Sanhita, 2023.
+(2) Every income-tax authority shall be deemed to be a Civil Court for the
+purposes of section 215 of the Bharatiya Nagarik Suraksha Sanhita, 2023, but not
+for the purposes of Chapter XXVIII of the Bharatiya Nagarik Suraksha
+Sanhita 2023.
+
+(a) any officer, authority or body performing any functions under any
+law relating to the imposition of any tax, duty or cess, or dealings in foreign
+exchange as defined in section 2(n) of the Foreign Exchange Management
+Act, 1999; or
+
+any such information received or obtained by any income-tax authority in the
+performance of its functions under this Act, as may, in the opinion of the Board
+or other income-tax authority, be necessary for the purpose of enabling the officer,
+authority or body, to perform his or its functions under that law.
+(2) The Principal Chief Commissioner or Chief Commissioner or Principal
+Commissioner or Commissioner may furnish or cause to be furnished to a person,
+the information relating to any assessee received or obtained by any income-tax
+authority in the performance of his functions under this Act,––
+(a) on an application made by such person to the aforesaid authorities
+in the prescribed form and on being satisfied that it is in the public interest
+so to do; and
+(b) the decision of the Principal Chief Commissioner or Chief
+Commissioner or Principal Commissioner or Commissioner in this behalf,
+shall be final and shall not be called in question in any court of law.
+(3) Irrespective of anything contained in sub-section (1) or (2) or any other
+law in force, the Central Government may, having regard to the practices and
+usages, customary or any other relevant factors, by notification, direct that no
+information or document shall be furnished or produced by a public servant in
+respect of such matters relating to such class of assessees except to such
+authorities as specified in that notification.
+259. (1) For the purposes of verification of information in the possession of
+the prescribed income-tax authority, such authority may issue a notice requiring
+any person to furnish any information as may be useful for, or relevant to, any
+inquiry or proceeding under this Act in such form and manner and within such
+time, as specified in such notice.
+(2) The prescribed income-tax authority may process and utilise such information
+and document received by him as per the scheme notified under section 260.
+(3) For the purposes of this section, the term “proceeding” shall have the
+meaning assigned to it in section 253.
+Faceless
+collection of
+information.
+
+46 of 2023.
+
+258. (1) The Board or any other income-tax authority specified by it by an
+order in this behalf, may furnish or cause to be furnished to—
+
+(b) such officer, authority or body performing functions under any
+other law, if in the opinion of the Central Government it is necessary so to
+do in the public interest, as it may specify by notification in this behalf,
+
+Power to call for
+information by
+prescribed
+income-tax
+authority.
+
+45 of 2023.
+
+260. (1) The Central Government may make a scheme, by notification, for the
+purposes of calling for information under section 252, collecting certain information
+under section 254, or calling for information by prescribed income-tax authority
+under section 259, or exercise of power to inspect register of companies under
+section 255, or exercise of power of Assessing Officer under section 256 so as to
+impart greater efficiency, transparency and accountability by—
+
+42 of 1999.
+
+(a) eliminating the interface between the income-tax authority and the
+assessee or any other person to the extent technologically feasible;
+(b) optimising utilisation of the resources through economies of scale
+and functional specialisation;
+(c) introducing a team-based exercise of powers, including to call for,
+or collect, or process, or utilise, the information, with dynamic jurisdiction.
+(2) The Central Government may, for the purpose of giving effect to this
+scheme made under sub-section (1), by notification, direct that any of the
+provisions of this Act shall not apply or shall apply with such exceptions,
+modifications and adaptations as specified in the notification.
+(3) Every notification issued under sub-sections (1) and (2) shall, as soon as
+may be after the notification is issued, be laid before each House of Parliament.
+261. For the purposes of this Part,—
+
+Interpretation.
+
+(a) “approving authority” means––
+(i) the Principal Director General or the Director General; or
+(ii) the Principal Chief Commissioner or the Chief Commissioner; or
+(iii) the Principal Director or the Director; or
+(iv) the Principal Commissioner or the Commissioner;
+(b) “asset” includes any money, bullion, jewellery, virtual digital asset
+or other valuable article or thing, held in physical or virtual form;
+(c) “authorised officer” means––
+(i) the Joint Director or the Additional Director; or
+(ii) the Joint Commissioner or the Additional Commissioner; or
+(iii) the Assistant Director or the Deputy Director; or
+(iv) the Assistant Commissioner or the Deputy Commissioner; or
+(v) the Income-tax Officer or the Tax Recovery Officer;
+(d) “competent authority” means––
+(i) the Principal Director General or the Director General; or
+(ii) the Principal
+Commissioner; or
+
+Chief
+
+Commissioner
+
+or
+
+the
+
+Chief
+
+(iii) the Principal Director or the Director; or
+(iv) the Principal Commissioner or the Commissioner; or
+(v) the Joint Director or the Additional Director; or
+(vi) the Joint Commissioner or the Additional Commissioner;
+(e) “computer system” means computers, computer networks,
+computer resources, communication devices, digital or electronic data
+storage devices, used on stand-alone mode or part of a computer system,
+linked through a network, or utilised through intermediaries for information
+creation or processing or storage or exchange, and includes the remote
+server or cloud server or virtual digital space;
+(f) “date on which the last of the authorisations for search was
+executed” means—
+
+[Part II—
+
+(i) in the case of search, the date of conclusion of search as
+recorded in the last panchnama drawn in relation to any person in
+whose case the warrant of authorisation has been issued; or
+(ii) in the case of requisition under section 248, the date of actual
+receipt of the books of account or other documents or computer system
+or assets by the requisitioning officer;
+(g) “electronic form” shall have the same meaning as provided in
+section 2(1)(r) of the Information Technology Act, 2000;
+(h) “electronic record” shall have the same meaning as provided in
+section 2(1)(t) of the Information Technology Act, 2000;
+(i) “material seized or requisitioned” means books of account or other
+documents or computer systems, and extracts seized from a person during
+the course of search under section 247 or requisitioned under section 248,
+and includes seizure of backup taken from any specialised programs like
+tally software, excel sheets, word files and all electronic records including
+data and information in electronic form or on the computer system,
+containing figures and any other relevant noting, and shall be construed to
+mean as books of accounts maintained by the said person;
+(j) “virtual digital space” means an environment, area or realm, that is
+constructed and experienced through computer technology and not the
+physical, tangible world which encompasses any digital realm that allows
+users to interact, communicate and perform activities using computer
+systems, computer networks, computer resources, communication devices,
+cyberspace, internet, worldwide web and emerging technologies, using data
+and information in the electronic form for creation or storage or exchange
+and includes––
+(i) email servers;
+(ii) social media account;
+(iii) online investment account, trading account, banking
+account, etc.;
+(iv) any website used for storing details of ownership of any asset;
+(v) remote server or cloud servers;
+(vi) digital application platforms; and
+(vii) any other space of similar nature.
+CHAPTER XV
+RETURN OF INCOME

@@ -27,13 +27,14 @@ from itax.config import Settings, get_settings
 from itax.corpus.build import build as build_corpus
 from itax.logging import configure_logging
 from itax.nugen.client import (
+    JobFailedError,
     NugenAPIError,
     NugenClient,
     deployment_done,
     job_done,
     wait_for,
 )
-from itax.nugen.models import DeploymentStatus
+from itax.nugen.models import AlignmentCreateResponse, DeploymentStatus, ResourceStatus
 from itax.pipeline.state import AlignmentRecord, PipelineState
 
 app = typer.Typer(add_completion=False, no_args_is_help=True, help=__doc__)
@@ -43,6 +44,24 @@ UPLOAD_BATCH = 8
 CURATED = "curated"
 GENERATED = "generated"
 TagOpt = Annotated[str, typer.Option(help="Name for this alignment run in local state")]
+
+# Chapters an individual taxpayer touches (~43k words). The full Act stays in the RAG index.
+CORE_DOCS = [
+    "-salaries",
+    "-house-property",
+    "-capital-gains-2",
+    "-other-sources",
+    "-deductions-in-respect-of-certain-payments",
+    "-rebates-and-reliefs",
+    "-special-provisions-relating-to-tax-on-capital-gains",
+    "-new-tax-regime",
+    "-return-of-income",
+    "-procedure-for-assessment-2",
+    "-collection-at-source-2",
+    "-interest-chargeable",
+    "-refunds",
+    "schedule-xv-",
+]
 
 
 def _client(s: Settings) -> NugenClient:
@@ -85,8 +104,44 @@ def corpus(
     console.print(f"[green]wrote {len(files)} files, {words:,} words -> {s.corpus_dir}[/]")
 
 
-async def _upload(c: NugenClient, s: Settings, st: PipelineState) -> None:
-    files = sorted(s.corpus_dir.glob("*.txt"))
+MAX_ALIGN_DOCS = 9  # observed: developer-plan alignments with >= 10 documents fail
+
+
+@app.command()
+def pack(
+    out_dir: Path = Path("data/corpus_core"),
+    n_files: Annotated[int, typer.Option(min=1, max=MAX_ALIGN_DOCS)] = 8,
+) -> None:
+    """Merge CORE_DOCS chapters into <= 9 files so a single alignment can use all of them."""
+    s = get_settings()
+    src = [f for f in sorted(s.corpus_dir.glob("*.txt")) if any(i in f.name for i in CORE_DOCS)]
+    sizes = [len(f.read_text().split()) for f in src]
+    target = sum(sizes) / n_files
+    groups: list[list[Path]] = [[]]
+    words = 0
+    for f, n in zip(src, sizes, strict=True):
+        if groups[-1] and words + n / 2 > target and len(groups) < n_files:
+            groups.append([])
+            words = 0
+        groups[-1].append(f)
+        words += n
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for old in out_dir.glob("*.txt"):
+        old.unlink()
+    for i, group in enumerate(groups, 1):
+        body = "\n\n".join(f.read_text().strip() for f in group)
+        (out_dir / f"core-pack-{i:02d}.txt").write_text(body + "\n", encoding="utf-8")
+        console.print(
+            f"  core-pack-{i:02d}: {sum(len(f.read_text().split()) for f in group):,} words "
+            f"<- {[f.name[:3] for f in group]}"
+        )
+    console.print(f"[green]packed {len(src)} chapters into {len(groups)} files -> {out_dir}[/]")
+
+
+async def _upload(
+    c: NugenClient, s: Settings, st: PipelineState, corpus_dir: Path | None = None
+) -> None:
+    files = sorted((corpus_dir or s.corpus_dir).glob("*.txt"))
     if not files:
         raise typer.BadParameter("corpus is empty — run `itax corpus` first")
     pending = [f for f in files if f.name not in st.documents]
@@ -120,12 +175,12 @@ async def _upload(c: NugenClient, s: Settings, st: PipelineState) -> None:
 
 @app.command()
 @async_command
-async def upload() -> None:
+async def upload(corpus_dir: Path | None = None) -> None:
     """Upload the corpus as Nugen knowledge and wait until every document is READY."""
     s = get_settings()
     st = PipelineState.load(s.state_file)
     async with _client(s) as c:
-        await _upload(c, s, st)
+        await _upload(c, s, st, corpus_dir)
 
 
 def _doc_for(st: PipelineState, needle: str) -> str:
@@ -187,17 +242,50 @@ async def benchmark(n_samples: int = typer.Option(60, min=5, max=500)) -> None:
         await _benchmark(c, s, st, n_samples)
 
 
-async def _align(c: NugenClient, s: Settings, st: PipelineState, tag: str, base: str) -> None:
+async def _create_alignment_when_free(c: NugenClient, **kwargs: Any) -> AlignmentCreateResponse:
+    """Developer plan runs one alignment at a time (409): wait for the slot, don't fail."""
+    for _ in range(120):
+        try:
+            return await c.create_alignment(**kwargs)
+        except NugenAPIError as e:
+            if e.status != 409 or "one alignment at a time" not in str(e.detail):
+                raise
+            console.print("  [yellow]another alignment is running; retrying in 60s[/]")
+            await asyncio.sleep(60)
+    raise TimeoutError("alignment slot never became free")
+
+
+async def _align(
+    c: NugenClient,
+    s: Settings,
+    st: PipelineState,
+    tag: str,
+    base: str,
+    include: list[str] | None = None,
+    benchmark: bool = True,
+) -> None:
     rec = st.alignments.get(tag)
+    if rec is not None and rec.status in (ResourceStatus.FAILED, ResourceStatus.STOPPED):
+        # A dead job is never resumed: archive it and start a fresh alignment for this tag.
+        console.print(f"  previous {tag} alignment {rec.alignment_id} is {rec.status}; retrying")
+        st.failed_alignments.append(st.alignments.pop(tag))
+        st.save(s.state_file)
+        rec = None
     if rec is None:
         if not st.documents_ready:
             raise typer.BadParameter("documents not READY — run `itax upload` first")
-        res = await c.create_alignment(
+        docs = {
+            n: d for n, d in st.documents.items() if not include or any(i in n for i in include)
+        }
+        if not docs:
+            raise typer.BadParameter(f"no documents match {include}")
+        res = await _create_alignment_when_free(
+            c,
             name=f"itax-2025-{tag}",
             base_model_id=base,
-            document_ids=list(st.documents.values()),
-            benchmark_id=st.benchmarks.get(GENERATED),
-            description="Income-tax Act, 2025 (India) expert: full Gazette text",
+            document_ids=list(docs.values()),
+            benchmark_id=st.benchmarks.get(GENERATED) if benchmark else None,
+            description=f"Income-tax Act, 2025 (India) expert: {len(docs)} Gazette chapters",
         )
         rec = AlignmentRecord(
             alignment_id=res.alignment_id,
@@ -208,15 +296,24 @@ async def _align(c: NugenClient, s: Settings, st: PipelineState, tag: str, base:
         st.save(s.state_file)
         console.print(f"  alignment {res.alignment_id} created on {base} {res.message or ''}")
 
-    final = await wait_for(
-        lambda: c.alignment_status(rec.alignment_id),
-        job_done,
-        label=f"alignment {tag}",
-        timeout_s=12 * 3600,
-        interval_s=60,
-        max_interval_s=300,
-        on_tick=_tick(f"alignment {tag}"),
-    )
+        console.print(f"  training on {len(docs)} documents: {sorted(docs)}")
+
+    try:
+        final = await wait_for(
+            lambda: c.alignment_status(rec.alignment_id),
+            job_done,
+            label=f"alignment {tag}",
+            timeout_s=12 * 3600,
+            interval_s=60,
+            max_interval_s=300,
+            on_tick=_tick(f"alignment {tag}"),
+        )
+    except JobFailedError:
+        project = await c.get_alignment(rec.alignment_id)
+        rec.status = project.status
+        st.save(s.state_file)
+        console.print(f"[red]alignment {tag} FAILED:[/] {project.error}")
+        raise
     rec.status = final.status
     st.save(s.state_file)
     project = await c.get_alignment(rec.alignment_id)
@@ -225,12 +322,26 @@ async def _align(c: NugenClient, s: Settings, st: PipelineState, tag: str, base:
 
 @app.command()
 @async_command
-async def align(tag: TagOpt = "llama3b", base_model: str | None = None) -> None:
-    """Create an alignment project on all knowledge and wait for it to finish."""
+async def align(
+    tag: TagOpt = "llama3b",
+    base_model: str | None = None,
+    core: Annotated[bool, typer.Option(help="Train on CORE_DOCS only")] = False,
+    include: Annotated[list[str] | None, typer.Option(help="Filename substrings")] = None,
+    benchmark: Annotated[bool, typer.Option(help="Attach the generated benchmark")] = True,
+) -> None:
+    """Create an alignment project and wait for it to finish."""
     s = get_settings()
     st = PipelineState.load(s.state_file)
     async with _client(s) as c:
-        await _align(c, s, st, tag, base_model or s.base_model_id)
+        await _align(
+            c,
+            s,
+            st,
+            tag,
+            base_model or s.base_model_id,
+            include or (CORE_DOCS if core else None),
+            benchmark,
+        )
 
 
 async def _resolve_model_id(c: NugenClient, rec: AlignmentRecord) -> str:

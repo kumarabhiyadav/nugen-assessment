@@ -1,0 +1,781 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XX — Refunds
+
+CHAPTER XX
+REFUNDS
+Refunds.
+
+431. If any person satisfies the Assessing Officer that the amount of tax paid
+by him or on his behalf or treated as paid by him or on his behalf for any tax year
+exceeds the amount with which he is properly chargeable under this Act for that
+year, he shall be entitled to a refund of the excess.
+
+Person entitled
+to claim refund
+in certain
+special cases.
+
+432. (1) Where the income of one person is included in total income of any
+other person under any provision of this Act, the latter alone shall be eligible for a
+refund under this Chapter in respect of such income.
+(2) Where a person is unable to claim or receive a refund due to him, on
+account of death, incapacity, insolvency, liquidation or other cause, his legal
+representative or the trustee or guardian or receiver, shall be entitled to claim or
+receive such refund for the benefit of such person or his estate.
+
+Form of claim
+for refund and
+limitation.
+Refund for
+denying
+liability to
+deduct tax in
+certain cases.
+
+433. Every claim for refund under this Chapter shall be made by furnishing
+return as per section 263.
+434. (1) Where,––
+(a) under an agreement or other arrangement, in writing, the tax deductible
+on any income, other than interest in section 393(2) (Table: Sl. No. 17), is to be
+borne by the person by whom the income is payable; and
+(b) such person having paid such tax to the credit of the Central
+Government claims that no tax was required to be deducted on such income,
+he may, within thirty days from the date of payment of such tax, file an application
+before the Assessing Officer for refund of such tax in such form and such manner,
+as may be prescribed.
+(2) The Assessing Officer shall, by an order in writing, allow or reject the
+application as referred to in sub-section (1).
+(3) No application under sub-section (1) shall be rejected unless an
+opportunity of being heard has been given to the applicant.
+(4) The Assessing Officer may, before passing an order under sub-section (2),
+make such inquiry as he considers necessary.
+(5) The order under sub-section (2) shall be passed within six months from the
+end of the month in which application under sub-section (1) is received.
+
+Refund on
+appeal, etc.
+
+435. (1) Where, as a result of any order passed in appeal or other proceeding
+under this Act, refund of any amount becomes due to the assessee, the Assessing
+Officer shall, except as otherwise provided in this Act, refund the amount to the
+assessee without his having to make any claim in that behalf.
+(2) Where, by the order as referred to in sub-section (1),—
+(a) an assessment is set aside or cancelled and an order of fresh
+assessment is directed to be made, the refund, if any, shall become due only
+on the making of such fresh assessment;
+(b) the assessment is annulled, the refund shall become due only of the
+amount, if any, of the tax paid in excess of the tax chargeable on the total
+income returned by the assessee.
+
+Correctness of
+assessment not
+to be
+questioned.
+
+436. In a claim under this Chapter, it shall not be open to the assessee to
+question the correctness of any assessment, or other matter decided which has
+become final and conclusive, or ask for a review of the aforesaid assessment or
+matter; and the assessee shall not be entitled to any relief on such claim except
+refund of tax wrongly paid or paid in excess.
+
+437. (1) Where a refund is due to the assessee under this Act, he shall, subject
+to the provisions of this section, be entitled to receive, in addition to the refund,
+simple interest thereon calculated at the rate of 0.5% for every month or part of a
+month, in the circumstances specified in column B of the Table below, for the period
+specified in column C of the said Table.
+Table
+Sl. No.
+
+Circumstances
+
+Period
+
+A
+
+B
+
+C
+
+1.
+
+2.
+
+3.
+
+Where the refund is
+out of tax collected at
+source
+under
+section 394 or paid by
+way of advance tax or
+treated as paid under
+section 390(5), during
+the financial year.
+
+(a) From the first day of April of the
+year following the tax year to the date
+on which the refund is granted, where
+the return of income has been furnished
+on or before the due date as specified in
+section 263(1);
+
+Where the refund is out of
+any
+tax
+paid
+under
+section 266.
+
+From the date of furnishing of return
+of income or payment of tax, whichever
+is later, to the date on which the refund
+is granted.
+
+Any other case.
+
+(b) from the date of furnishing the
+return of income to the date on which
+the refund is granted; in any other case.
+
+From the date or, as the case may be,
+dates on and from which the amount of
+tax or penalty specified in the notice of
+demand issued under section 289 is paid
+in excess of such demand to the date on
+which the refund is granted.
+
+(2) No interest shall be payable under sub-section (1) (Table: Sl. No. 1 or 2),
+if the amount of refund is less than 10% of the tax as determined under
+section 270(1) or on regular assessment.
+(3) Where refund, mentioned in sub-section (1) (Table: Sl. No. 1), arises
+as a result of an order passed by the Assessing Officer in consequence of an
+application made by the assessee under section 288 (1) (Table: Sl. No. 11),
+interest shall be calculated at the rate of 0.5% for every month or part of a month
+comprised in the period from the date of such application to the date on which the
+refund is granted.
+(4) In a case where a refund arises as a result of giving effect to an
+order under section 359 or 363 or 365(10) or 368 or 377 or 378, wholly
+or partly, otherwise than by making a fresh assessment or reassessment,
+the assessee shall be entitled to receive an additional interest which shall be––
+(a) In addition to the interest payable under sub-section (1); and
+(b) computed on such amount of refund calculated at the rate of 3% per
+annum, for the period beginning from the date following the date of expiry of
+the time allowed under section 286(1) (Table: Sl. Nos. 9 and 10) to the date
+on which the refund is granted.
+
+Interest on
+refunds.
+
+[Part II—
+
+(5) For the purposes of sub-section (4), in a case where proceedings for
+assessment or reassessment are pending, in computing the period for determining
+the additional interest payable, the period beginning from the date on which such
+refund is withheld by the Assessing Officer as per and subject to provisions of
+section 438(3) and ending with the date upto which such refund is withheld, shall
+be excluded.
+(6) Where refund of any amount becomes due to the deductor in
+respect of any amount paid to the credit of the Central Government
+under Chapter XIX-B, such deductor shall be entitled to receive, in addition
+to the said amount, simple interest thereon calculated at the rate of 0.5%
+for every month or part of a month comprised in the period, from the date
+on which—
+(a) claim for refund is made in such form as may be prescribed; or
+(b) tax is paid, where refund arises on account of giving effect to an order
+under section 359 or 363 or 365(10) or 368,
+to the date on which the refund is granted.
+(7) If the proceedings resulting in the refund are delayed for reasons
+attributable to the assessee or the deductor, as the case may be, whether wholly or
+in part, the period of the delay so attributable to him shall be excluded from the
+period for which interest is payable under this section.
+(8) Where any question arises as to the period to be excluded under
+sub-section (7), it shall be decided by the Principal Chief Commissioner or Chief
+Commissioner or Principal Commissioner or Commissioner whose decision thereon
+shall be final.
+(9) Where, as a result of an order under section 270(10) or 271 or 279 or 287
+or 288 or 359 or 363 or 365(10) or 368 or 377 or 378, the amount on which interest
+was payable under sub-section (1) or (3) has been increased or reduced, as the case
+may be, the interest shall be increased or reduced accordingly.
+(10) In a case where the interest is reduced under sub-section (9), the
+Assessing Officer shall serve on the assessee a notice of demand in such form as
+may be prescribed specifying the amount of the excess interest paid and requiring
+him to pay such amount.
+(11) The notice of demand under sub-section (10) shall be deemed to be
+a notice under section 289 and the provisions of this Act shall apply
+accordingly.
+Set off and
+withholding of
+refunds in
+certain cases.
+
+438. (1) Where a refund becomes due or is found to be due to any
+person under this Act, the Assessing Officer or Commissioner or
+Principal Commissioner or Chief Commissioner or Principal Chief
+Commissioner, as the case may be, may in lieu of payment of the refund, set off the
+amount to be refunded or any part of that amount, against the sum, if any, remaining
+payable under this Act by such person.
+(2) Any action under sub-section (1) shall be taken after giving an intimation
+in writing to such person of the action proposed to be taken.
+(3) Where,––
+(a) a part of the refund is set off under sub-section (1); or
+(b) no such amount as referred to in clause (a) is set off,
+
+and refund becomes due to a person, and the Assessing Officer, having regard to the
+fact that proceedings for assessment or reassessment are pending in the case of such
+person, may, for reasons to be recorded in writing and with the previous approval
+of the Principal Commissioner or the Commissioner, withhold the refund up to sixty
+days from the date on which such assessment or reassessment is made.
+
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: SCHEDULE XV — Deduction In Respect Of Life Insurance Premia, Contribution To Provident
+
+SCHEDULE XV
+(See section 123)
+DEDUCTION IN RESPECT OF LIFE INSURANCE PREMIA, CONTRIBUTION TO PROVIDENT
+FUND, SUBSCRIPTION TO CERTAIN EQUITY SHARES, ETC.
+1. Sums qualifying as deduction.—For any tax year, the following amounts shall
+qualify as deduction for the purpose of section 123––
+(a) premium paid for a life insurance policy––
+(i) in the case of an individual, on life of such individual, spouse
+of the individual and any child of the individual;
+(ii) in the case of a Hindu undivided family, on life of any
+member of the Hindu undivided family,
+subject to paragraph 2;
+(b) sum paid under a deferred annuity contract other than the annuity
+plan referred to in clause (1) on life of the individual, spouse of the
+individual and any child of the individual, and such contract does not contain
+an option to receive cash payment in lieu of the annuity;
+(c) sum deducted from salary payable by or on behalf of the
+Government to any individual for securing deferred annuity or making
+provision for his spouse or children, to the extent of 20% of salary;
+(d) contribution by an individual to any provident fund to which the
+Provident Funds Act, 1925 (19 of 1925) applies;
+(e) contribution to an account with any provident fund, set up and
+notified by the Central Government, in the name of,––
+(i) in the case of an individual, such individual, spouse of the
+individual and any child of the individual;
+(ii) in the case of a Hindu undivided family, any member thereof;
+(f) contribution by an employee to a recognised provident fund;
+(g) contribution by an employee to an approved superannuation fund;
+(h) subscription to any security or deposit scheme notified by the
+Central Government in the name of an individual or any girl child of that
+individual, or any girl child for whom such person is the legal guardian, if
+the scheme so specifies;
+(i) subscription to savings certificate as mentioned in section 3(k) of
+the Government Savings Banks Act, 1873 (5 of 1873), as may be notified by
+the Central Government;
+(j) contribution for participation in Unit-linked Insurance Plan, 1971
+specified in Schedule II of the Unit Trust of India (Transfer of Undertaking
+and Repeal) Act, 2002 (58 of 2002),––
+(i) in the case of an individual, in the name of such individual,
+spouse of the individual and any child of the individual;
+(ii) in the case of a Hindu undivided family, in the name of any
+member thereof;
+(k) contribution for participation in unit-linked insurance plan of Life
+Insurance Corporation Mutual Fund, referred to in Schedule VII
+(Table: Sl. No. 20 or 21), as may be notified by the Central Government,—
+(i) in the case of an individual, in the name of such individual,
+spouse of the individual and any child of the individual;
+
+[Part II—
+
+(ii) in the case of a Hindu undivided family, in the name of any
+member thereof;
+(l) sum paid to effect or to keep in force a contract for annuity plan of
+the Life Insurance Corporation or any other insurer notified by the Central
+Government;
+(m) subscription to any units of any Mutual Fund referred to in serial
+number 20 or 21 of the Table in Schedule VII or from the Administrator or
+the specified company under any plan formulated in accordance with such
+scheme notified by the Central Government;
+(n) contribution by an individual to any pension fund set up by––
+(i) any Mutual Fund referred to in Schedule VII (Table: Sl.
+No. 20 or 21); or
+(ii) the Administrator; or
+(iii) the specified company,
+as may be notified by the Central Government;
+(o) subscription to a deposit scheme or contribution to a pension fund,
+set up by the National Housing Bank established under section 3 of the
+National Housing Bank Act, 1987 (53 of 1987), as may be notified by the
+Central Government;
+(p) subscription to any deposit schemes of––
+(i) a public sector company engaged in providing long-term
+finance for construction or purchase of houses in India for residential
+purposes; or
+(ii) an authority constituted in India by any law, for the purpose
+of dealing with and satisfying the need for housing accommodation or
+for the purpose of planning, development or improvement of cities,
+towns and villages, or for both,
+as may be notified by the Central Government;
+(q) tuition fees (excluding any development fees or donation or payment
+of similar nature) paid by an individual to any University, college, school or
+other educational institution situated in India (at the time of admission or
+thereafter), for full time education of any two children of such individual;
+(r) payment made for purchase or construction of a residential house
+property the income from which is chargeable to tax under the head “Income
+from house property” (or which would, if it had not been used for the own
+residence of the assessee, have been chargeable to tax under that head),
+subject to satisfaction of conditions laid down in paragraph 3;
+(s) term deposit for a fixed period of not less than five years with a
+scheduled bank, and which is as per such scheme framed and notified by the
+Central Government;
+(t) subscription to bonds issued by the National Bank for Agriculture
+and Rural Development, as may be notified by the Central Government;
+(u) deposit in an account under the Senior Citizen Savings Scheme
+Rules, 2004;
+
+(v) five years term deposit in an account under the Post Office Time
+Deposit Rules, 1981;
+(w) contribution by an employee of the Central Government to an
+additional account referred to in section 20(3) of the Pension Fund
+Regulatory and Development Authority Act, 2013 (23 of 2013) of the
+pension scheme notified by the Central Government, as referred to in
+section 124––
+(a) for a fixed period of not less than three years; and
+(b) which is as per the scheme as may be notified by the Central
+Government for the purposes of this clause;
+(x) contribution made from income chargeable to tax to effect or keep
+in force a contract for any annuity plan of Life Insurance Corporation of
+India or any other insurer for receiving pension from the fund referred to in
+Schedule VII (Table: Sl. No. 3);
+(y) contribution made by an individual to a pension scheme notified by
+the Central Government, to the extent of––
+(i) 10% of salary, including dearness allowance, if the terms of
+employment so provide, but excluding all other allowances and
+perquisites, during the tax year in the case of an employee of the
+Central Government or any other employer; or
+(ii) 20% of gross total income during the tax year in the case of
+any other individual;
+(z) subscription to––
+(i) equity shares or debentures forming part of any eligible issue
+of capital approved by the Board on an application made by a public
+company or as subscription to any eligible issue of capital by any
+public financial institution in the prescribed form;
+(ii) any units of any mutual fund referred to in Schedule VII
+(Table: Sl. No. 20 or 21) and approved by the Board on an application
+made by such mutual fund in the prescribed form and if the amount of
+subscription to such units is subscribed only in the eligible issue of
+capital of any company.
+2. Payment on insurance policy.—(1) The deductions shall apply only to so
+much of any premium or other payment made on an insurance policy, other than
+a contract for a deferred annuity,––
+(a) as is up to 20% of the actual capital sum assured, in respect of a
+policy issued on or before the 31st March, 2012;
+(b) as is up to 10% of the actual capital sum assured, in respect of a
+policy issued on or after the 1st April, 2012;
+(c) as is up to 15% of the actual capital sum assured, if the policy is
+issued on or after the 1st April, 2013 and where such policy covers the
+life of,––
+(i) a person with a disability or severe disability as referred to in
+section 154; or
+(ii) a person suffering from a disease or ailment specified in the
+rules made under section 128.
+(2) In this paragraph, “actual capital sum assured” shall mean the minimum
+amount assured under the policy on happening of the insured event at any time
+during the term of the policy, not taking into account—
+
+[Part II—
+
+(a) the value of any premiums agreed to be returned; or
+(b) any benefit by way of bonus or otherwise over and above the sum
+actually assured, which is to be or may be received under the policy by any person.
+3. Payments made for purchase or construction of residential house property.—
+The deduction in respect of amount spent for purchase or construction of a residential
+house property as provided in paragraph 1(r) shall––
+(a) include payments that are made towards or by way of—
+(i) any instalment or part payment of the amount due under any
+self-financing or other scheme of any development authority, housing
+board or other authority engaged in the construction and sale of house
+property on ownership basis; or
+(ii) any instalment or part payment of the amount due to any
+company or co-operative society of which the assessee is a shareholder
+or member towards the cost of the house property allotted to him; or
+(iii) repayment of the amount borrowed by the assessee from—
+(A) the Central Government or any State Government; or
+(B) any bank, including a co-operative bank; or
+(C) the Life Insurance Corporation; or
+(D) the National Housing Bank; or
+(E) any public company formed and registered in India with
+the main object of carrying on the business of providing
+long-term finance for construction or purchase of houses in India
+for residential purposes which is eligible for deduction under
+section 32(e); or
+(F) any company in which the public are substantially
+interested or any co-operative society, where such company or
+co-operative society is engaged in the business of financing the
+construction of houses; or
+(G) the employer where such employer is an authority or a
+board or a corporation or any other body established or
+constituted under a Central Act or State Act; or
+(H) the employer of the assessee where such employer is a
+public company or a public sector company or a University
+established by law or a college affiliated to such University or a
+local authority or a co-operative society; or
+(iv) stamp duty, registration fee and other expenses for the
+purpose of transfer of such house property to the assessee;
+(b) not include any payment towards or by way of—
+(i) the admission fee, cost of share and initial deposit which a
+shareholder of a company or a member of a co-operative society has to
+pay for becoming such shareholder or member; or
+(ii) the cost of any addition or alteration to, or renovation or
+repair of, the house property, which is carried out after the issue of the
+completion certificate in respect of the house property by the authority
+competent to issue it, or after the house property or any part thereof
+has either been occupied by the assessee or any other person on his
+behalf, or been let out; or
+(iii) any expenditure in respect of which deduction is allowable
+under section 22.
+
+4. Disallowance of and taxation of deduction already allowed.— The
+deductions in the nature of payments specified in column B of the Table below
+shall not be allowable in the tax year in which the conditions specified in column
+C of the said Table are fulfilled, and the aggregate amount of the deductions
+allowed thus far in the preceding tax year or tax years shall be deemed to be the
+income of the assessee and liable to tax in such tax year.
+Table
+Sl.
+No.
+
+Nature of payment
+
+Conditions for disallowance of the deduction in
+respect of payment provided in column B
+
+A
+
+B
+
+C
+
+1.
+
+Premium paid
+Where the assessee terminates his contract of
+for a life insurance insurance, by notice to that effect or where the
+contract ceases to be in force by reason of failure
+policy.
+to pay any premium, by not reviving contract of
+insurance,—
+(a) in case of any single premium policy,
+within two years after the date of
+commencement of insurance; or
+(b) in any other case, before premiums have
+been paid for two years.
+
+2.
+
+(a) Contribution
+Where the assessee terminates his participation
+for participation in in such plan, by notice to that effect or where he
+the
+Unit-Linked ceases to participate by reason of failure to pay
+Insurance
+Plan, any contribution, by not reviving his participation,
+before contributions in respect of such
+1971;
+(b) contribution participation have been paid for five years.
+for participation in
+the
+unit-linked
+insurance plan of
+Life
+Insurance
+Corporation
+Mutual Fund.
+
+3.
+
+4.
+
+Certain
+payments made for
+purchase
+or
+construction
+of
+residential house
+property.
+Certain
+payments
+for
+subscription to any
+equity shares or
+debentures forming
+part of any eligible
+issue of capital by a
+public company or
+by any public
+financial institution
+and approved by
+Board.
+
+Where the assessee––
+(a) transfers the house property before the
+expiry of five years from the end of the tax year
+in which possession of such property is
+obtained by him; or
+(b) receives back, whether by way of refund
+or otherwise, any sum specified in that clause.
+(a) Where the assessee sells or otherwise transfers
+to any person at any time within a period of three years
+from the date of their acquisition; and
+(b) such shares or debentures shall be treated as
+having acquired by the person on the date on
+which his name is entered in relation to those
+shares or debentures in the register of members or
+of debenture-holders, as the case may be, of the
+public company.
+
+[Part II—
+
+5. Taxation of receipts where deduction already allowed.—Where
+deductions in the nature of payments specified in column B of the Table below
+have been allowed, and the conditions specified in column C of the said Table are
+fulfilled in any tax year, the amounts received shall be taxed in such tax year in
+the manner as provided in column D of the said Table.
+Table
+Sl.
+No.
+
+Nature of
+payment
+
+Condition
+taxation
+
+A
+
+B
+
+C
+
+1.
+
+(a) Deposit in
+an account under
+the
+Senior
+Citizen Savings
+Scheme Rules,
+2004;
+
+If any amount,
+including interest
+accrued,
+in
+respect of the
+account provided
+in column B, is
+withdrawn by the
+assessee, before
+the expiry of the
+period of five
+years from the
+date
+of
+its
+deposit.
+
+(b) five year
+term deposit in an
+account under the
+Post Office Time
+Deposit Rules,
+1981.
+
+2.
+
+Contribution
+to effect or keep
+in
+force
+a
+contract for any
+annuity plan of
+Life Insurance
+Corporation of
+India or any other
+insurer
+for
+receiving pension
+from the fund
+referred to in
+Schedule
+VII
+(Table: Sl. No. 3).
+
+for
+
+Manner and amount of taxation in
+the tax year in which condition in
+column C is fulfilled
+D
+
+(a) The amount so withdrawn
+shall be deemed to be the
+income of the assessee of the tax
+year in which the amount is
+withdrawn and shall be liable to
+tax in the said year;
+(b) the amount liable to tax, as
+referred in clause (a), shall not
+include the following amounts:—
+(i) any amount of interest,
+which has been included in the
+total income of the assessee of
+the tax year or years preceding
+such tax year; and
+(ii) any amount received by
+the nominee or legal heir of
+the assessee, on the death of
+such assessee, other than
+interest, if any, accrued
+thereon, which was not
+included in the total income of
+the assessee for the tax year or
+years preceding such tax year.
+Where
+any
+An amount equal to the whole
+amount standing to of the amount referred to in
+the credit of the column C (a) or (b) shall be
+assessee in the deemed to be the income of the
+pension fund, in assessee or his nominee, in the
+respect of which a tax year in which such
+deduction has been withdrawal is made or, pension
+allowed, together is received, and shall be liable to
+with the interest or tax in the said year.
+bonus accrued or
+credited to the
+assessee account,
+if any, is received
+by the assessee or
+his nominee,—
+(a) on account
+of the surrender of
+the annuity plan
+whether in whole
+or in part, in any tax
+year; or
+
+A
+
+B
+
+C
+
+D
+
+(b) as pension
+received from
+the annuity plan.
+3.
+
+Contribution by
+an individual to a
+pension
+scheme
+notified by the
+Central
+Government.
+
+Where any
+amount
+standing to the
+credit of the
+assessee in the
+pension
+scheme,
+in
+respect
+of
+which
+a
+deduction has
+been allowed,
+together with
+the
+amount
+accrued
+thereon, if any,
+is received by
+the assessee or
+his nominee, in
+whole or in
+part, in any tax
+year, and if
+such amount is
+not used for
+purchasing an
+annuity plan in
+the same year—
+
+The whole of the amount
+referred to in column C (a) or
+(b) shall be deemed to be the
+income of the assessee or his
+nominee, in the tax year in
+which such amount is
+received, and shall be liable to
+tax in the said year.
+
+on
+(a)
+account
+of
+closure or his
+opting out of the
+pension scheme
+(except when
+received by the
+nominee on the
+death of the
+assessee); or
+(b) as pension
+received from
+the annuity plan
+purchased
+or
+taken on such
+closure or opting
+out.
+6. Interpretation.—For the purposes of this Schedule,––
+(a) “Administrator” means the Administrator as referred to in section 2(a) of
+the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002 (58 of 2002);
+(b) “contribution” to any fund shall not include any sums in
+repayment of loan;
+(c) “insurance” shall include,—
+
+[Part II—
+
+(i) a policy of insurance on the life of an individual or the spouse
+or the child of such individual or a member of a Hindu undivided
+family securing the payment of specified sum on the stipulated date of
+maturity, if such person is alive on such date irrespective that the policy
+of insurance provides only for the return of premiums paid (with or
+without any interest thereon) in the event of such person dying before
+the said stipulated date;
+(ii) a policy of insurance effected by an individual or a member
+of a Hindu undivided family for the benefit of a minor with the object
+of enabling the minor, after he has attained majority to secure
+insurance on his own life by adopting the policy and on his being alive
+on a date (after such adoption) specified in the policy in this behalf;
+(d) “Life Insurance Corporation” means the Life Insurance
+Corporation of India established under the Life Insurance Corporation
+Act, 1956 (31 of 1956);
+(e) “public company” shall have the same meaning as assigned to it in
+section 2(71) of the Companies Act, 2013 (18 of 2013);
+(f) “security” means a Government security as defined in section 2(f)
+of the Government Securities Act, 2006 (38 of 2006);
+(g) “specified company” means a company as referred to in
+section 2(h) of the Unit Trust of India (Transfer of Undertaking and Repeal)
+Act, 2002 (58 of 2002);
+(h) “transfer” shall be deemed to include also the transactions referred
+to in section 269UA(f) of the Income-tax Act, 1961 (43 of 1961);
+(i) “eligible issue of capital” means an issue made by a public company
+formed and registered in India or a public financial institution and the entire
+proceeds of the issue are utilised wholly and exclusively for the purposes of
+any business referred to in section 80-IA(4) of the Income-tax Act, 1961(43
+of 1961);
+(j) “public financial institution” shall have the same meaning as
+assigned to it in section 2(72) of the Companies Act, 2013 (18 of 2013).

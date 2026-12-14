@@ -7,6 +7,7 @@ confidence score so the caller can route low-confidence answers to a human.
 
 from __future__ import annotations
 
+import re
 from collections.abc import AsyncIterator
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -32,6 +33,25 @@ the extracts show it.
 - Show the arithmetic for any tax computation.
 - Be concise. End with one line: "Not tax advice — verify against the Act and later Finance Acts."
 """
+
+
+# Small aligned models can fall into repetition loops at low temperature; a little
+# nucleus sampling plus a hard cap on answer length keeps them on track.
+SAMPLING: dict[str, Any] = {"temperature": 0.4, "top_p": 0.9, "prompt_truncate_len": 6000}
+_SENTENCE = re.compile(r"(?<=[.!?])\s+")
+
+
+def trim_repetition(text: str) -> str:
+    """Cut the answer at the first sentence that repeats an earlier one."""
+    seen: set[str] = set()
+    kept: list[str] = []
+    for sentence in _SENTENCE.split(text.strip()):
+        key = re.sub(r"\W+", " ", sentence.lower()).strip()
+        if key and key in seen:
+            break
+        seen.add(key)
+        kept.append(sentence)
+    return " ".join(kept)
 
 
 @dataclass
@@ -84,25 +104,24 @@ class TaxQA:
         return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}]
 
     async def answer(
-        self, question: str, use_retrieval: bool = True, max_tokens: int = 700
+        self, question: str, use_retrieval: bool = True, max_tokens: int = 450
     ) -> Answer:
         passages = await self.retrieve(question) if use_retrieval else []
         resp = await self.client.chat(
             self.model_id,
             self._messages(question, passages),
             max_tokens=max_tokens,
-            temperature=0.2,
-            prompt_truncate_len=6000,
+            **SAMPLING,
         )
         return Answer(
-            answer=resp.text.strip(),
+            answer=trim_repetition(resp.text),
             sources=passages,
             confidence=resp.confidence_score,
             usage=resp.usage.model_dump() if resp.usage else None,
         )
 
     async def stream(
-        self, question: str, use_retrieval: bool = True, max_tokens: int = 700
+        self, question: str, use_retrieval: bool = True, max_tokens: int = 450
     ) -> AsyncIterator[dict[str, Any]]:
         passages = await self.retrieve(question) if use_retrieval else []
         yield {
@@ -113,8 +132,7 @@ class TaxQA:
             self.model_id,
             self._messages(question, passages),
             max_tokens=max_tokens,
-            temperature=0.2,
-            prompt_truncate_len=6000,
+            **SAMPLING,
         ):
             if event.get("object") == "confidence":
                 yield {"type": "confidence", **{k: v for k, v in event.items() if k != "object"}}
