@@ -1,0 +1,2434 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XIX — Collection And Recovery Of Tax — Part B. Deduction and collection at source (segment 1/2)
+
+B.—Deduction and collection at source
+392. (1) Any person responsible for paying any income chargeable under the
+head “Salaries” shall deduct income-tax on the amount payable and this deduction
+shall be made at the time of such payment at the average rate of income-tax
+computed on the basis of the rates in force for the tax year in which the payment is
+made, on the estimated income of the assessee under this head for such year.
+(2)(a) Without prejudice to the provisions of sub-section (1), the person
+responsible for paying any income in the nature of a non-monetary perquisite
+chargeable to tax under section 17(1), may pay, at his option, tax on the whole or
+part of such income without making any deduction therefrom, at the time when such
+tax was deductible under sub-section (1);
+(b) the tax under clause (a) shall be determined at the average rate as per
+sub-section (1), on the income chargeable under the head “Salaries” including the income
+referred to in the said clause, and shall be construed as if it were a tax deductible at source
+from the income under the head “Salaries”, and be subject to the provisions of this Chapter.
+(3) Any person, being an eligible start-up referred to in section 140,
+responsible for paying any income of the nature specified in section 17(1)(d) in any
+tax year, shall deduct or pay, as the case may be, tax on such income, on the basis
+of rates in force for the tax year in which the specified security or sweat equity share
+is allotted or transferred, within the time as specified for the payee in section 289(3).
+
+(4)(a) The person responsible for making payment under sub-section (1),
+shall take into account the following particulars furnished by the assessee, at his
+option, in such form and verified in such manner as may be prescribed, for the
+purpose of making deduction under the said sub-section and such particulars shall
+have an effect of increasing or decreasing the tax to be deducted:—
+(i) any income under the head “Salaries” due or received by the
+assessee, from any other employer or employers during the tax year;
+(ii) any relief allowable under section 157, where the assessee being a
+Government servant, or an employee in a company, co-operative society, local
+authority, university, institution, association or body is entitled for such relief;
+(iii) any loss under the head “Income from house property” for the
+same tax year;
+(iv) any income chargeable under any other head of income, not being
+a loss under any such head other than the loss specified in sub-clause (iii)
+for the same tax year;
+(v) any tax deducted or collected at source under this Chapter for the
+same tax year;
+(b) the tax deductible from income under the head “Salaries” shall not be
+reduced in any case, except on account of––
+(i) loss under the head “Income from house property”; and
+(ii) the tax deducted and collected as per other provisions of this
+Chapter.
+(5) The person responsible for paying any income chargeable under the head
+“Salaries” to the assessee—
+(a) shall furnish a statement in such form and manner, as may be
+prescribed, with correct and complete particulars of perquisites or profits
+in lieu of salary paid, along with their value, to the assessee;
+(b) shall, for the purposes of estimating income of the assessee or
+computing tax deductible under sub-section (1), obtain from the assessee the
+evidence or proof or particulars of prescribed claims (including claim for set
+off of loss) under the provisions of this Act in such form and manner, as may
+be prescribed; and
+(c) may, increase or reduce the amount to be deducted under this
+section for adjusting any excess or deficiency arising out of any previous
+deduction or failure to deduct during the tax year.
+(6)(a) The trustees of a recognised provident fund, or any person authorised by
+the regulations of the fund to make payment of the accumulated balances due to
+employees shall, in cases where paragraph 9 of Part A of Schedule XI applies, at the
+time an accumulated balance due to an employee is paid, make therefrom the deduction
+provided in paragraph 10 of Part A of Schedule XI;
+(b) where any contribution made by an employer, including interest on such
+contributions, if any, in an approved superannuation fund is paid to the employee,
+tax on the amount so paid shall be deducted by the trustees of the fund to the extent
+provided in paragraph 7 of Part B of Schedule XI.
+
+19 of 1952.
+
+(7)(a) Irrespective of anything contained in this Act, the trustees of the
+Employees’ Provident Funds Scheme, 1952, made under section 5 of the
+Employees’ Provident Funds and Miscellaneous Provisions Act, 1952; or
+(b) any person authorised under such scheme to make payment of
+accumulated balance due to employees,
+
+Tax to be
+deducted at
+source.
+
+[Part II—
+
+shall at the time of payment of accumulated balance due to the employee
+participating in a recognised provident fund, deduct income-tax thereon at the rate
+of 10%, where the aggregate amount of such payment is ₹ 50000 or more, and
+such accumulated balance is includible in his total income owing to the provisions
+of paragraph 8 of Part A of Schedule XI not being applicable.
+(8) For the purposes of deduction of tax on salary payable in foreign
+currency, the value in rupees of such salary shall be calculated at such rate of
+exchange as may be prescribed.
+393. (1) Where any income or sum of the nature specified in column B of
+the Table below, is credited or paid or distributed by the person specified in
+column C during the tax year, to a resident, the person responsible for paying such
+income or sum shall deduct income-tax,—
+(a) on the entire amount of such income or sum, where the amount or
+aggregate of amounts exceeds the threshold limit specified in column D, or
+on sum as per Note 1 for serial number 8(ii), as the case may be;
+(b) at the rate specified in column D;
+(c) at the time of credit of such income or sum to the account of the
+payee or at the time of its payment in cash or by way of a cheque or a draft
+or by any other mode, whichever is earlier; and
+(d) subject to the provisions of sub-sections (4), (5), (6), (8) and (9).
+Table
+FOR PAYMENTS TO RESIDENT
+Sl. No. Nature of Income or sum
+Payer
+Rate
+Threshold limit
+A
+B
+C
+D
+1. Commission or brokerage
+(i) Any income by way
+Any person.
+Rate: Rates in force.
+of remuneration or reward,
+——
+whether by way of
+Threshold limit:
+commission or otherwise,
+₹ 20,000.
+for soliciting or procuring
+insurance
+business
+(including
+business
+relating to the continuance,
+renewal or revival of
+insurance policies).
+(ii) Any income by way Specified person.
+Rate: 2%
+of commission [not being
+——
+insurance
+commission
+Threshold limit:
+referred to in serial number
+₹ 20,000.
+1(i)] or brokerage.
+2. Rent
+Rate: 2%
+(i) Any income by way
+Person other
+than specified
+of rent.
+——
+person.
+Threshold
+limit:
+₹ 50,000 for a month or
+part of a month.
+(ii) Any income by way Specified person. Rate: (a) 2%, for the
+use of any machinery or
+of rent.
+plant or equipment; and
+(b) 10%, for the use of
+any land, or building
+(including factory
+
+A
+
+B
+
+C
+
+D
+building),
+or
+land
+appurtenant to a building
+(including
+factory
+building), or furniture, or
+fittings.
+——
+Threshold limit [for (a)
+and (b)]: ₹ 50,000 for a
+month or part of a month.
+
+Note 1.––In serial number 2(i), the tax shall be deducted on such income at
+the time of—
+(a) credit of rent to the account of the payee; or
+(b) payment thereof in cash or by way of a cheque or a draft or any
+other mode,
+whichever is earlier, for the last month of the tax year or the last month of tenancy.
+3. Payment on transfer of certain immovable property other than agricultural land
+(i) Any consideration
+for transfer of any
+immovable
+property
+(other than agricultural
+land).
+
+Person [other
+than the person
+who
+are
+required
+to
+deduct
+tax
+under
+serial
+number 3(iii)].
+
+Rate: 1% of—
+(a) consideration for
+transfer
+of
+the
+immovable property; or
+(b) stamp duty value
+of such property,
+whichever is higher.
+——
+Threshold limit: Fifty
+lakh rupees and as per
+Note 3.
+
+(ii) Any consideration,
+not being consideration
+in kind, under the
+agreement referred to in
+section 67(14).
+
+Any person.
+
+(iii) Any sum, being in
+the nature of—
+
+Any person.
+
+(a) compensation or
+the
+enhanced
+compensation; or
+
+Rate: 10%
+——
+Threshold limit: Nil.
+Rate: 10%
+——
+Threshold limit:
+₹ 5,00,000.
+
+(b) consideration or
+the
+enhanced
+consideration,
+on account of compulsory
+acquisition, under any law
+for the time being in force,
+of any immovable property
+(other than agricultural
+land).
+Note 1.––Consideration for transfer of any immovable property under
+serial number 3(i) shall be the aggregate of the amounts paid or payable by all the
+transferees to the transferor or all the transferors for transfer of such immovable
+property for the purposes of the threshold limit mentioned in column D.
+
+[Part II—
+
+Note 2.—In case of consideration on which provisions of both serial
+numbers 3(i) and 3(ii) are applicable, tax shall be deducted under 3(ii) only.
+Note 3.––For the purposes of serial number 3(iii), the income-tax shall be
+deducted where consideration for transfer of any immovable property or the
+stamp duty value of such property, is equal to or greater than fifty lakh rupees.
+A
+B
+C
+D
+4. Income from capital market
+(i) Any income in Any person.
+Rate: 10%
+respect of—
+——
+(a) units of a Mutual
+Threshold limit:
+Fund specified under
+₹ 10,000.
+Schedule VII (Table: Sl.
+No. 20 or 21); or
+(b) units from the
+Administrator
+of
+the
+specified undertaking; or
+(c) units from the
+specified company.
+(ii) Any distributed Any Business
+Rate: 10%
+income referred to in section
+Trust.
+——
+223, being of the nature
+Threshold limit: Nil.
+referred to in Schedule V
+(Table: Sl. Nos. 3 and 4),
+payable to a unitholder of a
+Business Trust.
+(iii) Any income, other
+Any
+Rate: 10%
+than that proportion of Investment
+——
+income which is exempt fund specified
+Threshold limit: Nil.
+under Schedule V (Table: in section 224.
+Sl. No. 2), in respect of
+units of an investment fund
+specified in section 224,
+payable to its unitholder.
+(iv) Any income, in
+Any
+Rate: 10%
+respect of an investment in a securitisation
+——
+securitisation trust specified trust specified
+Threshold limit: Nil.
+in section 221 to an investor. in section 221.
+5. Interest income
+(i) Any income by way Any person.
+Rate: Rates in force.
+of Interest on securities.
+——
+Threshold limit: ₹ 10,000.
+(ii) Any income by (a) A banking
+Rate: Rates in force.
+way of interest other company; or
+——
+than
+interest
+on (b) a coThreshold
+limit:
+securities.
+operative society (a) ₹ 1,00,000 in the case
+carrying on the of a senior citizen;
+business
+of
+(b) ₹ 50,000 in case of
+banking; or
+person other than senior
+(c) a post citizen.
+office for a
+deposit
+made
+under a scheme
+notified by the
+Central
+Government.
+
+A
+
+B
+
+C
+
+(iii) Any income being Specified
+interest
+other
+than person [other
+than person in
+interest on securities.
+Sl. No. 5(ii).C].
+
+D
+Rate: Rates in force.
+——
+Threshold
+₹10,000.
+
+limit:
+
+Note 1.—In serial number 5(ii) and (iii), where the interest income
+credited or paid is in respect of—
+(a) time deposits with a banking company; or
+(b) time deposits with a co-operative society engaged in carrying
+on the business of banking; or
+(c) deposits with a public company formed and registered in India
+with the main object of carrying on business of long-term finance for
+construction or purchase of houses in India for residential purposes and
+is eligible for deduction under section 32(e),
+and the person mentioned in column C has not adopted core banking solutions,
+the threshold limit in column D shall be computed with reference to the income
+credited or paid by a branch of such person.
+Note 2.—The person responsible for making the payment referred to in
+serial number 5(ii) and (iii) of this Table, may at the time of making any
+deduction, increase or reduce the amount to be deducted for the purpose of
+adjusting any excess or deficiency arising out of any previous deduction or
+failure to deduct during the tax year.
+6. Payments to contractors, fees for professional and technical services, etc.
+(i) Any sum for
+carrying out any work
+(including supply of
+labour for carrying out
+any work) in pursuance
+of a contract between the
+contractor
+and
+a
+designated person.
+
+(ii) Any sum––
+(a) for carrying out
+any work (including
+supply of labour for
+carrying out any work)
+in pursuance of a
+contract; or
+(b) by way of fees for
+professional services; or
+
+Any
+designated
+person.
+
+Any person,
+being
+an
+individual or
+Hindu
+undivided
+family [other
+than
+those
+required
+to
+deduct
+income-tax as
+per Sl. No. 6(i)
+and (iii) or
+Sl. No. 1(ii)].
+
+Rate: (a) 1%, if
+contractor is individual
+or Hindu undivided
+family;
+(b) 2%, if contractor
+is a person other than the
+person mentioned in (a).
+——
+Threshold
+limit:
+[for (a) and (b)]
+(a) ₹ 30000; for any
+such sum; and
+(b) ₹ 100000 in case
+of aggregate of such
+sums.
+Rate: 2%
+——
+Threshold limit:
+Fifty lakh rupees.
+
+A
+
+B
+
+C
+
+[Part II—
+
+D
+
+(c) by way of
+commission [not being
+insurance commission
+referred to in serial
+number
+1(i)]
+or
+brokerage.
+(iii) Any sum by way
+of––
+fees
+for
+(a)
+professional services;
+or
+(b) fees for technical
+services; or
+(c) remuneration or
+fees or commission by
+whatever name called,
+other than those on
+which tax is deductible
+under section 392, to a
+director of a company;
+or
+(d) royalty; or
+(e) any sum referred
+to in section 26(2)(h).
+
+Specified
+person.
+
+Rate: (a) 2% of such
+sum in case of—
+(i) fees for technical
+services (not being a
+professional services);
+or
+(ii) royalty in the
+nature of consideration
+for sale, distribution or
+exhibition
+of
+cinematographic films;
+or
+(iii) payee, engaged
+only in the business of
+operation of call centre;
+(b) 10% of such sum in
+cases other than (a).
+——
+Threshold limit: (i) for
+(a), (b), (d) and (e) of Col.
+B: ₹ 50,000.
+(ii) for (c) of Col. B:
+Nil.
+Note.––In serial number 6 (i), if any sum is paid or credited for carrying
+out any work specified in section 402(47)(e), tax shall be deducted at source—
+(a) on the invoice value excluding the value of material, if such
+value is specified separately in the invoice; or
+(b) on the whole of the invoice value, if the value of material is not
+specified separately in the invoice.
+7. Dividend
+Any
+dividend
+Any
+Rate: 10%
+(including dividend on domestic
+——
+preference
+shares) company.
+Threshold limit: Nil.
+declared.
+Note.––The tax shall be deducted at source before making any
+distribution or payment of dividend.
+8. Other cases
+(i) Any sum under a
+life insurance policy,
+including
+the
+sum
+allocated as bonus on
+such policy, other than
+the
+amount
+not
+includible in the total
+income under Schedule
+II (Table: Sl. No. 2).
+
+Any person.
+
+Rate: 2% on income
+comprised in such sum.
+——
+Threshold
+limit:
+₹1,00,000.
+
+A
+
+B
+
+C
+
+D
+
+(ii)
+Any
+sum
+exceeding fifty lakh
+rupees for purchase of
+any goods.
+
+Any person,
+being a buyer.
+
+Rate: 0.1%
+——
+Threshold limit:
+As per Note 1.
+
+(iii) Total income of a Specified bank.
+specified senior citizen
+after giving effect to
+deduction
+allowable
+under Chapter VIII and
+rebate allowable under
+section 156.
+(iv) Any benefit or
+perquisite,
+whether
+convertible into money
+or not, arising from
+business or the exercise
+of a profession of any
+resident.
+
+Specified
+person.
+
+(v) Any sum on
+account of sale of goods
+or provision of services
+by an e-commerce
+participant, facilitated
+by an e-commerce
+operator through its
+digital or electronic
+facility or platform.
+
+Any
+e-commerce
+operator.
+
+(vi) Any sum by way
+of consideration for
+transfer of a virtual
+digital asset.
+
+Any person.
+
+Rate: Rates in force.
+——
+Threshold limit:
+As applicable.
+
+Rate: 10% of value or
+aggregate of values of
+such
+benefit
+or
+perquisite.
+——
+Threshold limit:
+20,000.
+
+₹
+
+Rate: 0.1% of gross
+amount of such sale or
+services or both.
+——
+Threshold limit: Nil.
+
+Rate: 1%
+——
+Threshold limit: Nil.
+
+Note 1.––(a) The deduction of tax under serial number 8(ii) shall not apply
+to a transaction on which tax is deductible or collectible under any of the
+provisions of the Act.
+(b) The tax shall be deducted on the sum exceeding fifty lakh rupees.
+Note 2.––The provisions of serial number 8(iv) shall also apply to any
+benefit or perquisite, whether in cash or in kind or partly in cash and partly in
+kind, provided to a resident and before providing such benefit or perquisite, as the
+case may be, the person responsible for providing such benefit or perquisite shall
+ensure that tax has been deducted.
+Note 3.––In respect of serial number 8(v)––
+(a) for deduction of tax, the provisions thereof shall take precedence
+over any other provisions of this Chapter;
+(b) any payment made by a purchaser of goods or recipient of services
+directly to an e-commerce participant for the sale of goods or provision of
+services or both, facilitated by an e-commerce operator, shall be deemed to
+be the amount credited or paid by the e-commerce operator to the
+e-commerce participant and this amount shall be included in the gross
+amount of such sale or services for the purposes of deduction of income-tax
+under this serial number;
+(c) e-commerce operator shall be deemed to be the person responsible
+for paying to e-commerce participant;
+
+[Part II—
+
+(d) irrespective of anything contained in this Chapter, if—
+(i) tax has been deducted on a transaction under this serial
+number; or
+(ii) a transaction is not liable for tax deduction as provided in
+section 393(4) (Table: Sl. No. 11),
+then tax shall not be deducted on such transaction under any other
+provision of this Chapter;
+(e) clause (d) shall not apply to any amount or aggregate of amounts
+received or receivable by an e-commerce operator for—
+(i) hosting advertisements; or
+(ii) providing any other services,
+which are not in connection with the sale or services referred to in this
+serial number.
+Note 4.––In case of a transaction on which provisions of serial number 8(v)
+are applicable along with the provisions of serial number 8(vi) for deduction of tax,
+then irrespective of anything contained in Note 3, tax on such transaction shall be
+deducted only under the provisions of serial number 8(vi).
+Note 5.—The provisions of serial number 8(iii) shall take precedence over
+any other provisions of this Chapter and tax shall be deducted under this
+provision.
+Note 6.—For serial numbers 8(iv) and (vi),—
+(a) where the consideration or, benefit or perquisite provided, as the
+case may be,—
+(i) is in exchange of another virtual digital asset where there is
+no part in cash, in respect of serial number 8(iv); or
+(ii) is wholly in kind; or
+(iii) is partly in kind and partly in cash, but such part in cash is
+not sufficient to meet the liability of deduction of tax in respect of the
+whole of such payment or benefit or perquisite,
+the person responsible for paying or providing shall ensure that the tax required
+to be deducted has been paid, before releasing such consideration or providing
+such benefit or perquisite, as the case may be;
+(b) “person responsible for providing” means the person providing
+such benefit or perquisite, or in case of a company, the company itself
+including the principal officer thereof.
+(2) Where any income or sum of the nature specified in column B of the
+Table below, is credited or paid by the person specified in column D during the
+tax year, to a non-resident specified in column C, the person responsible for
+paying shall such income or sum shall deduct income-tax on the amount of such
+income or sum,—
+(a) at the rate specified in column E;
+(b) at the time of credit of income or sum to the account of the payee
+or at the time of its payment in cash or by way of a cheque or a draft or by
+any other mode, whichever is earlier; and
+(c) subject to the provisions of sub-sections (4), (8) and (9).
+
+Table
+FOR PAYMENTS TO NON-RESIDENT
+Sl. No. Nature of income or sum
+
+Payee
+
+Payer
+
+Rate
+
+A
+
+B
+
+C
+
+D
+
+E
+
+1.
+
+Any income referred
+to in section 211.
+
+(a)
+A
+non-resident
+sportsman
+(including
+an athlete)
+or
+an
+entertainer,
+who is not a
+citizen of
+India; or
+
+Any person.
+
+20%
+
+Any income by way of Any nonAny Indian
+interest payable in respect resident (not company or a
+a business trust.
+of moneys borrowed in being
+company)
+foreign currency from a or a foreign
+source outside India,—
+company.
+
+5%
+
+a
+(b)
+non-resident
+sports
+association
+or
+institution.
+2.
+
+(a) under a loan
+agreement or issue of longterm infrastructure bond on
+or after the 1st July, 2012
+but before the 1st July,
+2023; or
+(b) by way of issue of
+any long-term bond on or
+after the 1st October, 2014
+but before the 1st July,
+2023,
+which is approved by the
+Central Government in this
+behalf.
+3.
+
+Any income by way of Any nonAny Indian
+interest payable in respect resident (not company or a
+of moneys borrowed from a being
+a business trust.
+source outside India by way company)
+of
+issue
+of
+rupee or a foreign
+denominated bond before company.
+the 1st July, 2023.
+
+5%
+
+A
+4.
+
+5.
+
+6.
+
+B
+C
+Any income by way of Any noninterest payable in respect resident
+of moneys borrowed from (not being a
+a source outside India by company)
+way of issue of any long- or a foreign
+term bond or rupee company.
+denominated bond, which
+is listed only on a
+recognised
+stock
+exchange located in any
+International
+Financial
+Services Centre.
+
+D
+
+[Part II—
+
+E
+
+Any Indian (a)
+4%,
+company or a where
+such
+are
+business trust. bonds
+issued on or
+after the 1st
+April, 2020 but
+before the 1st
+July, 2023; or
+(b)
+9%,
+where
+such
+bonds
+are
+issued on or
+after
+the
+1st July, 2023.
+Any income by way of Any non- Any
+5%
+interest.
+resident
+infrastructure
+fund
+(not being a debt
+company) referred to in
+or a foreign Schedule VII
+company. (Table: Sl. No.
+46).
+Any distributed income
+Any unit Any business (a) 5%, in
+referred to in section 223, holder,
+trust.
+case of income
+being of the nature referred being a nonof the nature
+to in Schedule V (Table: Sl. resident
+referred to in
+(not being a
+No. 3).
+Schedule
+V
+company)
+[Table:
+Sl.
+or a foreign
+No. 3. B(a)];
+company.
+and
+(b) 10%, in
+case of income
+of the nature
+referred to in
+Schedule
+V
+[Table:
+Sl.
+No. 3. B(b)].
+
+7.
+
+Any distributed income Any unit Any business Rates in force.
+referred to in section 223, holder,
+trust.
+being of the nature referred being a nonto
+in
+Schedule
+V resident
+(Table: Sl. No. 4).
+(not being a
+company)
+or a foreign
+company.
+
+8.
+
+Any income, other than Any unit Any
+Rates in force.
+that proportion of income holder,
+investment fund
+which is exempt under being a non- specified
+in
+Schedule V (Table: Sl. resident
+section 224.
+No. 2), in respect of units of (not being a
+an
+investment
+fund company)
+specified in section 224.
+or a foreign
+company.
+
+A
+9.
+
+B
+Any
+income
+in
+respect of an investment
+in a securitisation trust
+specified in section 221.
+
+10.
+
+Any income—
+(a) in respect of units
+of a Mutual Fund
+specified under Schedule
+VII (Table: Sl. No. 20 or
+21); or
+(b) in respect of units
+from
+the
+specified
+company.
+Any
+income
+in
+respect of units referred
+to in section 208.
+Any income by way
+of long-term capital
+gains arising from the
+transfer of units referred
+to in section 208;
+Any income by way of
+interest or dividends in
+respect of bonds or Global
+Depository
+Receipts
+referred to in section 209.
+Any income by way of
+long-term capital gains
+arising from the transfer
+of bonds or Global
+Depository
+Receipts
+referred to in section 209.
+Any
+income
+in
+respect of securities
+referred to in section
+210(1)
+(Table:
+Sl.
+No. 1).
+Any
+income
+in
+respect of securities
+referred to in section
+210(1)
+(Table:
+Sl.
+No. 1).
+
+11.
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+Any interest (not being
+interest referred to against
+serial numbers 2, 3, 4 and
+5) or any other sum
+chargeable under the
+provisions of this Act,
+not
+being
+income
+chargeable under the
+head “Salaries”.
+
+C
+Any
+investor,
+being a nonresident
+(not being a
+company)
+or a foreign
+company.
+Any
+nonresident
+(not being a
+company)
+or a foreign
+company.
+
+D
+Any
+securitisation
+trust specified
+in section 221.
+
+E
+Rates in force.
+
+Any person.
+
+As per Note 2.
+
+Any
+offshore
+fund.
+Any
+offshore
+fund.
+
+Any person.
+
+10%
+
+Any person.
+
+12.5%
+
+Any
+nonresident.
+
+Any person.
+
+10%
+
+Any
+nonresident.
+
+Any person.
+
+12.5%
+
+Any
+Foreign
+Institutional
+Investor.
+
+Any person.
+
+As per Note 2.
+
+A
+specified
+fund referred
+to
+in
+Schedule VI
+[ Note 1(g)].
+Any
+nonresident
+(not being a
+company)
+or a foreign
+company.
+
+Any person.
+
+10%
+
+Any person.
+
+Rates in force.
+
+[Part II—
+
+Note 1.—For serial numbers. 2, 3 and 4, the interest payable shall be income
+to the extent to which such interest does not exceed the amount of interest
+calculated at the rate approved by the Central Government in this behalf, having
+regard to the terms of the loan or the bond and its repayment.
+Note 2.—For serial numbers. 10 and 15, tax shall be deducted at the rate of—
+(a) 20%; or
+(b) where an agreement referred to in section 159(1) or 159(2) applies
+to the payee and if the payee has furnished a certificate referred to in
+section 159(8), as the case may be, then, income-tax shall be deducted at the
+rate or rates of income-tax provided in such agreement for such income, if
+such rate is lower than 20%.
+Note 3.—For serial number. 17,—
+(a) if interest is payable by the Government or a public sector bank or
+a public financial institution within the meaning of Schedule VII (Note 3),
+deduction of tax shall be made only at the time of payment thereof in cash
+or by the issue of a cheque or draft or by any other mode;
+(b) the obligation to deduct tax at source and comply with the
+provisions of this serial number extend to all persons resident or
+non-resident, whether or not, the non-resident person has—
+(i) a residence or place of business or business connection in India; or
+(ii) any other presence in any manner whatsoever in India.
+(3) Where any income or sum of the nature specified in column B of the
+Table below, is credited or paid by the person specified in column C during the
+tax year, to any person, the person responsible for making payment of such income
+or sum, shall deduct income-tax—
+(a) on the entire amount of such income or sum, where the amount or
+aggregate of amounts exceed the threshold limit specified in column D, or
+on net winnings as per Note 1 of the Table;
+(b) at the rate specified in column D;
+(c) at the time of payment thereof in cash or by way of a cheque or a
+draft or by any other mode, or as specified therein; and
+(d) subject to the provisions of sub-sections (4), (5), (6), (8) and (9).
+Table
+FOR PAYMENTS TO ANY PERSON
+Sl. No. Nature of income or sum
+
+Payer
+
+Rate
+Threshold limit
+
+A
+
+B
+
+C
+
+D
+
+1.
+
+Any income by way of
+winnings (other than
+winnings from online
+games as referred to in
+serial number 2) from––
+
+Any person.
+
+Rate: Rates in force.
+
+(a) any lottery; or
+(b) crossword puzzle; or
+(c) card game and other
+game of any sort; or
+(d) gambling or betting
+of any form or nature
+whatsoever.
+
+——
+Threshold
+limit:
+₹ 10000 in case of a
+single transaction.
+
+A
+
+B
+
+C
+
+D
+
+2.
+
+Any income by way
+of winnings from
+online game.
+
+Any person.
+
+Rate: Rates in force.
+
+3.
+
+Any income by way
+of winnings from any
+horse race.
+
+4.
+
+Any
+income,
+credited or paid to a
+person, who is or has
+been
+stocking,
+distributing, purchasing
+or selling lottery tickets,
+by way of commission,
+remuneration or prize
+(by whatever name
+called) on such tickets.
+
+5.
+
+——
+Threshold limit:
+As per Note 1.
+Any
+person,
+Rate: Rates in force.
+being
+a
+——
+bookmaker or a
+Threshold
+limit:
+person to whom a
+₹
+10000
+in
+case
+of a
+licence has been
+granted by the single transaction.
+Government
+under any law for
+the time being in
+force for horse
+racing in any race
+course or for
+arranging
+for
+wagering
+or
+betting in any race
+course.
+Any person.
+
+——
+Threshold limit:
+₹ 20000.
+
+Any sum, paid in cash,
+Any
+person,
+from one or more being,—
+accounts maintained by
+(a) a banking
+any person (herein company;
+referred as recipient).
+a
+(b)
+co-operative
+society engaged in
+carrying on the
+business
+of
+banking; or
+(c)
+office.
+
+6.
+
+7.
+
+Any amount referred to
+in section 80CCA(2)(a) of
+the Income-tax Act, 1961
+(43 of 1961).
+
+Rate: 2%
+
+a
+
+post
+
+Any person.
+
+Any sum in the nature Any
+person,
+of salary, remuneration, being a firm.
+commission, bonus or
+interest paid to a partner
+of the firm or credited to
+his account (including
+capital account).
+
+Rate: 2%
+——
+Threshold
+limit:
+three crore rupees in case
+of recipient being, a
+co-operative society; or
+(b) one crore rupees in
+case of recipient being
+person other than a
+co-operative society.
+
+Rate: 10%
+——
+Threshold limit: ₹ 2500.
+Rate: 10%
+——
+Threshold limit:
+₹ 20000.
+
+[Part II—
+
+Note 1.––For serial number 2, tax shall be deducted––
+(a) on net winnings in the user account of the payee at the end of the
+tax year;
+(b) where there is any withdrawal from user account during the tax
+year, the tax shall be deducted at the time of such withdrawal on the
+net winnings comprised in such withdrawal as well as on the
+remaining amount of net winnings in user account at the end of the
+tax year,
+where the net winnings in each case is computed in the such manner as may
+be prescribed.
+Note 2.—For serial numbers 1 and 2, where the winnings or net
+winnings, as the case may be,—
+(a) is wholly in kind; or
+(b) is partly in kind and partly in cash, but such part in cash is not
+sufficient to meet the liability of deduction of tax in respect of the whole of
+such winnings,
+then, the person responsible for paying shall ensure that the tax required to be
+deducted has been paid, before releasing the winnings.
+Note 3.—For serial number 4, the person responsible for making the
+payment shall deduct tax at the time of credit of such sum or at the time of payment
+of such sum in cash or by issue of a cheque or a draft or by any other mode,
+whichever is earlier.
+(4) The deduction of tax at source shall not be made under the provisions
+referred to in column B of the Table below, in respect of the income or sum along
+with the conditions, specified in column C:
+Table
+FOR NO DEDUCTION AT SOURCE
+Sl.
+No.
+
+Provisions for tax
+deduction at source
+
+Condition for no deduction on income or sum
+
+A
+
+B
+
+C
+
+1.
+
+Commission
+or
+Commission or brokerage payable by Bharat
+Brokerage referred to Sanchar Nigam Limited or Mahanagar
+in section 393(1) Telephone Nigam Limited to their public call
+[Table: Sl. No. 1(ii)].
+office franchisees.
+
+2.
+
+Rent referred to in
+section
+393(1)
+[Table: Sl. No. 2(ii)].
+
+Income by way of rent credited or paid to a
+business trust, being a real estate investment trust,
+in respect of any real estate asset, referred to in
+Schedule V (Table: Sl. No. 4), owned directly by
+such business trust.
+
+3.
+
+Compensation on
+acquisition of certain
+immovable property
+referred
+to
+in
+section
+393(1)
+[Table: Sl. No. 3(iii)].
+
+Income by way of any award or agreement
+which has been exempted from levy of
+income-tax under section 96 of the Right to Fair
+Compensation and Transparency in Land
+Acquisition, Rehabilitation and Resettlement
+Act, 2013 (30 of 2013).
+
+A
+
+B
+
+C
+
+4.
+
+Income in respect of
+units referred to in
+section 393(1) [Table:
+Sl. No. 4(i)].
+
+If income is of the nature of capital gain.
+
+5.
+
+Income from units of Income of the nature referred to in Schedule V
+a business trust referred [Table: Sl. No. 3. B(b)], if the special purpose
+to in section 393(1) vehicle referred to in the said serial number has
+[Table: Sl. No. 4(ii)]. not exercised the option under section 200.
+
+6.
+
+Interest on securities
+referred
+to
+in
+section 393(1) [Table:
+Sl. No. 5(i)].
+
+(a) Interest payable on––
+(i) National Development Bonds;
+(ii) such debentures, issued by such
+institution or authority or any other person as the
+Central Government may, by notification,
+specify in this behalf;
+(iii) any security of the Central Government
+or a State Government, other than––
+(A) 8% Savings (Taxable) Bonds,
+2003; or
+(B) 7.75% Savings (Taxable) Bonds,
+2018; or
+(C) Floating Rate Savings Bonds, 2020
+(Taxable); or
+(D) any other security of the Central
+Government or State Government as the
+Central Government may, by notification,
+specify in this behalf;
+(b) interest payable to––
+(i) the Life Insurance Corporation of India
+established under the Life Insurance
+Corporation Act, 1956 (31 of 1956), in
+respect of any securities owned by it or in
+which it has full beneficial interest; or
+(ii) the General Insurance Corporation of
+India or to any of the four companies, formed
+by virtue of the schemes made under section
+16(1) of the General Insurance Business
+(Nationalisation) Act, 1972 (57 of 1972), in
+respect of any securities owned by the
+Corporation or such company or in which the
+Corporation or such company has full
+beneficial interest; or
+(iii) any other insurer in respect of any
+securities owned by it or in which it has full
+beneficial interest; or
+(iv) a “business trust”, as defined in
+section 2(21), in respect of any securities, by
+a special purpose vehicle referred to in
+Schedule V (Table: Sl. No. 3).
+
+A
+7.
+
+B
+Interest other than
+interest on securities
+referred
+to
+in
+section 393(1) [Table:
+Sl. No. 5(ii) and
+5(iii)].
+
+[Part II—
+
+C
+(a) Interest income credited or paid to—
+(i) any banking company; or
+(ii) any financial corporation established
+by or under a Central Act or State Act or
+Provincial Act; or
+(iii) the Life Insurance Corporation of
+India established under the Life Insurance
+Corporation Act, 1956 (31 of 1956); or
+(iv) the Unit Trust of India; or
+(v) any company or co-operative society
+carrying on the business of insurance; or
+(vi) such other institution, association or
+body or class of institutions, associations or
+bodies which the Central Government may,
+for reasons to be recorded in writing, notified
+in this behalf before the 1st April, 2020;
+(b) interest income credited or paid––
+(i) by a co-operative society other than a
+co-operative bank, to a member thereof; or
+(ii) by a co-operative society to any other
+co-operative society; or
+(iii) in respect of deposits with a primary
+agricultural credit society or a primary credit
+society or a co-operative land mortgage bank
+or a co-operative land development bank; or
+(iv) in respect of deposits (other than time
+deposits made on or after the 1st July, 1995)
+with a co-operative society, other than a
+co-operative society or bank referred to in
+sub-clause (iii), engaged in the business of
+banking,
+except when,—
+(A) where the total sales, gross receipts or
+turnover of the co-operative society exceed
+fifty crore rupees during the tax year
+immediately preceding the tax year in which
+such interest is credited or paid; and
+(B) the amount or aggregate of amounts of
+interest credit or paid exceeds the threshold
+limit mentioned in section 393(1) (Table: Sl.
+No. 5(ii) D).
+(c) interest income credited or paid—
+(i) by the Central Government under any
+provision of this Act or the Income-tax
+Act, 1961 (43 of 1961), or the Estate Duty
+Act, 1953 (34 of 1953), or the Wealth-tax
+Act, 1957 (27 of 1957), or the Gift-tax Act,
+1958 (18 of 1958), the Companies (Profits)
+Surtax Act, 1964 (7 of 1964), or the
+Interest-tax Act, 1974 (45 of 1974);
+
+A
+
+8.
+
+9.
+
+10.
+
+B
+
+C
+(ii) in respect of deposits under any scheme
+framed by the Central Government and notified
+by it in this behalf;
+(iii) in respect of deposits (other than time
+deposits made on or after the 1st July, 1995)
+with a banking company;
+(iv) by way of interest on the
+compensation amount awarded by the Motor
+Accidents Claims Tribunal where the
+amount of such income or, the aggregate of
+the amounts of such income does not exceed
+₹ 50000 during the tax year;
+(v) or payable by an infrastructure capital
+company; or infrastructure capital fund; or
+infrastructure debt fund; or a public sector
+company; or scheduled bank in relation to a
+zero coupon bond issued on or after the 1st
+June, 2005 by such company or fund or
+public sector company or scheduled bank;
+(vi) as referred to in Schedule V (Table:
+Sl. No. 3);
+(vii) by a firm to a partner of the firm.
+Payments
+to
+(a) Where––
+contractors referred
+(i) any sum credited or paid or likely to be
+to in section 393(1)
+credited or paid during the tax year to the
+[Table: Sl. No. 6(i)].
+account of a contractor during the course of
+business of plying, hiring or leasing goods
+carriages; and
+(ii) that contractor owns ten or less goods
+carriages at any time during the tax year; and
+(iii) furnishes a declaration to that effect
+along with his Permanent Account Number to
+the person paying or crediting the sum; and
+(iv) the person responsible for paying to the
+contractor furnishes to the prescribed incometax authority the particulars in such form and
+within such time as may be prescribed;
+(b) where such sum is credited or paid by
+individual or Hindu undivided family
+exclusively for personal purposes of such
+individual or any member of Hindu undivided
+family.
+Fees
+for Where such sum is credited or paid by
+professional
+or individual or Hindu undivided family exclusively
+technical
+services for personal purposes of such individual or any
+referred
+to
+in member of Hindu undivided family.
+section
+393(1)
+[Table: Sl. No. 6(iii)].
+Dividend referred to Dividend income credited or paid to—
+in section 393(1) (Table:
+(a) the Life Insurance Corporation of India
+Sl. No. 7).
+established under the Life Insurance Corporation
+Act, 1956 (31 of 1956), in respect of any shares
+owned by it or in which it has full beneficial
+interest;
+
+A
+
+B
+
+[Part II—
+
+C
+(b) the General Insurance Corporation of
+India or to any of the four companies, formed
+by virtue of the schemes made under
+section 16(1) of the General Insurance Business
+(Nationalisation) Act, 1972 (57 of 1972), in
+respect of any shares owned by the Corporation
+or such company or in which the Corporation
+or such company has full beneficial interest;
+(c) any other insurer in respect of any
+shares owned by it or in which it has full
+beneficial interest;
+(d) a “business trust”, as defined in
+section 2(21), by a special purpose vehicle
+referred to in Schedule V (Note 2);
+(e) any other person as may be notified by
+the Central Government in this behalf;
+(f) a shareholder, being an individual, if—
+(I) the dividend is paid by the company
+by any mode other than cash; and
+(II) amount or aggregate of amounts of
+such dividend distributed or paid or likely
+to be distributed or paid during the tax year
+does not exceed ₹10,000.
+
+11.
+
+Payment
+by
+e-commerce operator
+to
+e-commerce
+participant referred to
+in section 393(1)
+[Table: Sl. No. 8(v)].
+
+Where the amount is credited or paid or likely
+to be credited or paid during the tax year to
+the account of an e-commerce participant,
+which is––
+(a) an individual or a Hindu undivided
+family; and
+(b) the gross amount of the sales or services
+or both during the tax year does not exceed
+₹ 500000; and
+(c) the e-commerce participant has
+furnished the Permanent Account Number or
+Aadhaar number to the e-commerce operator.
+
+12.
+
+Payment
+on
+transfer of virtual
+digital asset referred
+to in section 393(1)
+[Table: Sl. No. 8(vi)].
+
+Where value or aggregate value of such
+consideration during the tax year does not
+exceed––
+(a) ₹ 50000, when payable by an individual
+or a Hindu undivided family,—
+(i) whose total sales, gross receipts or
+turnover from the business carried on by him or
+profession exercised by him does not exceed
+one crore rupees in case of business or fifty lakh
+rupees in case of profession, during the tax year
+immediately preceding the tax year in which such
+virtual digital asset is transferred;
+(ii) not having any income under the head
+“Profits and gains of business or profession”;
+(b) ₹ 10000, when payable by any person
+other than the person referred to in clause (a).
+
+A
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+B
+Income from units of a
+business trust referred to
+in section 393(2) (Table:
+Sl. No. 6).
+Income in respect of
+units of investment
+fund referred to in
+section 393(2) (Table:
+Sl. No. 8).
+Income in respect of
+units of non-residents
+referred
+to
+in
+section 393(2) (Table:
+Sl. No. 10).
+Income of Foreign
+Institutional Investors
+from
+securities
+referred to in section
+393(2) (Table: Sl. No.
+15).
+Income of Specified
+Fund from securities
+referred
+to
+in
+section 393(2) (Table: Sl.
+No. 16).
+Payment of certain
+amounts in cash referred
+to in section 393(3)
+(Table: Sl. No. 5).
+
+C
+Income of the nature referred to in Schedule V
+[Table: Sl. No. 3. B(b)], if the special purpose
+vehicle referred to in the said clause has not
+exercised the option under section 200.
+Income that is not chargeable to tax under the
+provisions of this Act.
+
+Income payable in respect of units of the Unit
+Trust of India to a non-resident Indian or a
+non-resident Hindu undivided family, subject to
+prescribed conditions.
+Income, by way of capital gains arising from
+the transfer of securities referred to in
+section 210, if payable to a Foreign Institutional
+Investor.
+Income is exempt as per Schedule VI (Table: Sl.
+Nos. 1 to 4).
+
+Payment made to—
+(a) the Government;
+(b) any banking company or co-operative
+society engaged in carrying on the business of
+banking or a post office;
+(c) any business correspondent of a banking
+company or co-operative society engaged in
+carrying on the business of banking, as per the
+guidelines issued in this regard by the Reserve
+Bank of India under the Reserve Bank of India
+Act, 1934 (2 of 1934);
+(d) any white label automated teller machine
+operator of a banking company or co-operative
+society engaged in carrying on the business of
+banking, as per the authorisation issued by the
+Reserve Bank of India under the Payment and
+Settlement Systems Act, 2007 (51 of 2007).
+19.
+Payment in respect of
+Payment made to heirs of an assessee.
+deposits under National
+Savings Scheme, etc.,
+referred
+to
+in
+section 393(3) (Table: Sl.
+No. 6).
+(5) Irrespective of anything contained in this Chapter, the tax shall not be
+deducted by any person from any amount payable to––
+(a) the Government; or
+(b) the Reserve Bank of India; or
+(c) a corporation established by or under a Central Act which is, under
+any law in force, exempt from income-tax on its income; or
+
+[Part II—
+
+(d) a Mutual fund as specified at Schedule VII (Table: Sl. No. 20 or 21),
+where such amount is payable to it by way of—
+(A) interest; or
+(B) dividend in respect of any securities or shares owned by it or in
+which it has full beneficial interest; or
+(C) any other income accruing or arising to it.
+(6) The deduction of tax shall not be made under provisions referred to in
+column C of the Table below, in the case of a person as specified in column B, if
+such person furnishes to the person responsible for paying any income or sum of
+the nature referred to in such provisions, a written declaration in duplicate in such
+form and manner as may be prescribed that the tax on such person’s estimated
+total income of the tax year in which such income or sum is to be included in
+computing his total income shall be nil.
+Table
+DECLARATION FOR NO DEDUCTION AT SOURCE
+Sl. No.
+Person
+Provisions for tax deduction at source
+A
+B
+C
+(a) payment of accumulated balance due to an
+1.
+An individual being
+a resident.
+employee referred to in section 392(7);
+(b) insurance Commission referred to in section
+393(1) [Table: Sl. No. 1(i)];
+(c) rent referred to in section 393(1) [Table: Sl.
+No. 2(ii)];
+(d) income in respect of units referred to in
+section 393(1) [Table: Sl. No. 4(i)];
+(e) interest referred to in section 393(1) [Table:
+Sl. No. 5(i), (ii) and (iii)];
+(f) payment in respect of life insurance policy
+referred to in section 393(1) [Table: Sl. No. 8(i)];
+(g) dividend referred to in section 393(1)
+(Table: Sl. No. 7).
+Any person not Sl. No. (1).C(a) to (f).
+2.
+being a company or
+a
+firm
+or
+an
+individual covered in
+Sl. No. (1).
+Note.––The provisions of this sub-section shall not apply in case of a person
+referred to in column B of the Table, other than an individual being a resident who
+is of the age of sixty years or more at any time during the tax year, if the aggregate
+of amounts of any income or sum of the nature referred to in provision mentioned
+in column C of this Table, is credited or paid or likely to be credited or paid during
+the relevant tax year in which such income or sum is to be included, exceeds the
+maximum amount not chargeable to tax.
+(7) The person responsible for paying any income or sum of the nature
+referred in sub-section (6) shall deliver or cause to be delivered, one copy of the
+declaration referred therein, received from the person to the Principal Chief
+Commissioner or Chief Commissioner or Principal Commissioner or
+Commissioner, on or before the seventh day of the month following the month in
+which the declaration is furnished to him.
+(8) Irrespective of anything contained in sub-section (6), the deduction of
+tax shall not be made from the interest paid by an Offshore Banking Unit on
+borrowing from or deposit made on or after 1st April, 2005, by a non-resident or
+a person not ordinarily resident in India.
+
+(9) Irrespective of anything contained in this Chapter, the deduction of tax
+shall not be made from any payment to a person for, or on behalf of, the New
+Pension System Trust referred to in Schedule VII (Table: Sl. No. 41).
+(10) In a case other than that referred to in section 392(2)(a), where under
+an agreement or an arrangement, if the tax chargeable on any income of the
+recipient referred to in this Chapter is to be borne by the payer, then, for the
+purposes of deduction of tax, the income shall be increased to an amount which
+after deduction of tax as per provisions of this Chapter becomes equal to the net
+amount payable under such agreement or arrangement.
+(11) The credit of any income or sum to any account, whether called “suspense
+account” or by any other name, in the books of account of the person liable to pay
+such income or sum, shall be deemed to be the credit of such income or sum to the
+account of the payee and the provisions of this Chapter shall apply accordingly.
+394. (1) Every person, as specified in column C of the Table below shall
+collect tax––
+(a) on receipts specified in column B;
+(b) at the rate as specified in column D; and
+(c) at the time of debiting of the amount payable by the buyer or
+licensee or lessee to the account of the buyer or licensee or lessee or at the
+time of receipt of such amount from the said buyer or licensee or lessee in
+cash or by way of a cheque or a draft or any other mode, whichever is earlier.
+Table
+TAX COLLECTION AT SOURCE
+Sl.
+No.
+
+Nature of receipt
+
+Person
+
+Rate of Tax
+Collected at
+Source
+
+A
+
+B
+
+C
+
+D
+
+1.
+
+Sale of alcoholic liquor for human
+consumption.
+
+Seller.
+
+1%
+
+Seller.
+
+5%
+
+Seller.
+
+2%
+
+Seller.
+
+1%
+
+2.
+3.
+
+4.
+
+Sale of tendu leaves.
+Sale of timber whether obtained
+under a forest lease or otherwise; or
+any other forest produce (not being
+timber or tendu leaves) obtained under
+a forest lease.
+Sale of scrap.
+
+5.
+
+Sale of minerals, being coal or lignite
+or iron ore.
+
+Seller.
+
+1%
+
+6.
+
+Sale consideration exceeding ten
+lakh rupees in case of—
+
+Seller.
+
+1%
+
+(a) motor vehicle; or
+(b) any other goods, as may be
+notified by the Central Government.
+
+Collection of tax
+at source.
+
+A
+7.
+
+B
+Remittance under the Liberalised
+Remittance Scheme of an amount
+or aggregate of the amounts exceeding
+ten lakh rupees—
+
+C
+Authorised
+dealer.
+
+8.
+
+Sale of “overseas tour programme
+package” including expenses for travel
+or hotel stay or boarding or lodging or
+any such similar or related expenditure.
+
+Seller.
+
+9.
+
+Use of parking lot or toll plaza or
+mine or quarry for the purpose of
+business, excluding mining and
+quarrying of mineral oil (including
+petroleum and natural gas).
+
+Licensor
+or Lessor.
+
+[Part II—
+
+D
+(a) 5% for
+purposes of
+education or
+medical
+treatment;
+(b) 20% for
+purposes other
+than education
+or
+medical
+treatment.
+(a) 5% of
+amount
+or
+aggregate of
+amounts up to
+ten
+lakh
+rupees;
+(b) 20% of
+amount
+or
+aggregate of
+amounts
+exceeding ten
+lakh rupees.
+2%
+
+(2) Irrespective of anything contained in sub-section (1) (Table: Sl.
+Nos. 1 to 5), the collection of tax shall not to be made in respect of receipts
+specified in sub-section (1) (Table: Sl. Nos. 1 to 5) in respect of the buyer, who is
+a resident in India, if he furnishes a written declaration in duplicate in such form
+and manner, as may be prescribed, to the person responsible for collecting tax,
+mentioning that such goods are to be utilised––
+(a) for the purposes of manufacturing, processing or producing articles
+or things or for generating power; and
+(b) not for trading purposes.
+(3) Where no collection of tax is to be made under sub-section (2), the person
+responsible for collecting tax shall deliver or cause to be delivered, one copy of
+the declaration referred to in that sub-section, to the Principal Chief Commissioner
+or Chief Commissioner or Principal Commissioner or Commissioner, on or before
+the seventh day of the month following the month of receipt of that declaration.
+(4) The collection of tax shall not be made by the authorised dealer in respect
+of receipt specified in sub-section (1) (Table: Sl. No.7),—
+(a) on such amount on which tax has been collected by the seller in
+respect of receipt referred to in sub-section (1) (Table: Sl. No.8);
+(b) if the amount being remitted out is a loan obtained from any
+financial institution as defined in section 129(3)(b), for the purpose of
+pursuing any education.
+(5) The collection of tax shall not be made by the authorised dealer or seller,
+in respect of receipt specified in sub-section (1) (Table: Sl. Nos. 7 and 8), if the
+buyer is liable to deduct tax at source under any other provisions of this Act and
+he has deducted such tax.
+
+16 of 1927.
+
+(6) For the purposes of this sub-section, “forest produce” shall have the same
+meaning as defined in any State Act for the time being in force, or in the Indian
+Forest Act, 1927.
+395. (1) Where tax is required to be deducted on any income or sum under
+this Chapter, then subject to the rules made under this Act,—
+(a) the payee may make an application before the Assessing Officer
+for deduction of income-tax at a lower rate or no deduction of income-tax,
+as the case may be; and
+(b) the Assessing Officer on being satisfied that the total income of the
+payee justifies deduction of income-tax at a lower rate or no deduction of
+income-tax, as the case may be, shall issue to him a certificate as
+appropriate; and
+(c) when a certificate is issued under clause (b), the person responsible
+for paying the income or sum shall deduct the tax at the rate specified in
+such certificate, or deduct no income-tax, as the case may be, till its validity.
+(2)(a) The person responsible for paying to a non-resident any sum as
+mentioned in section 393(2) (Table: Sl. No. 17), may make an application to the
+Assessing Officer in such form and manner as may be prescribed, where he considers
+that the whole of such sum would not be chargeable in the case of the recipient;
+(b) the application under clause (a) shall be for determination of the
+appropriate proportion of the sum chargeable to tax, by the Assessing Officer in
+the manner as may be prescribed; and
+(c) when the determination is made by the Assessing Officer as per clause (b),
+the tax shall be deducted under section 393(2) (Table: Sl. No. 17) only on that
+proportion of sum which is chargeable to tax under the Act.
+(3) Where tax is required to be collected on any amount under this Chapter,
+then subject to the rules made under this Act,––
+(a) the buyer or licensee or lessee may make an application before the
+Assessing Officer for collection of tax at a lower rate;
+(b) the Assessing Officer on being satisfied that the total income of the
+buyer or licensee or lessee justifies collection of tax at a lower rate, shall
+issue to him a certificate as may be appropriate; and
+(c) when a certificate is issued under clause (b), the person responsible for
+collecting tax shall collect it at the rates specified in such certificate till its validity.
+(4)(a) Every person deducting or collecting tax shall issue a certificate to the
+deductee or collectee, as the case may be, specifying––
+(i) the amount of tax that has been deducted or collected;
+(ii) the rate at which tax has been deducted or collected; and
+(iii) any other particulars, as may be prescribed,
+within such period as may be prescribed;
+(b) an employer referred to in section 392(2)(a) shall issue a certificate to
+the employee, in respect of whose income payment of tax has been made by the
+employer, that the tax has been paid to the Central Government, and specify––
+(i) the amount of tax so paid;
+
+Certificates.
+
+[Part II—
+
+(ii) the rate at which tax has been paid; and
+(iii) any other particulars, as may be prescribed,
+within such period, as may be prescribed.
+(5) The Assessing Officer may cancel the certificate granted under
+sub-section (1) or (3) after giving reasonable opportunity to the applicant.
+Tax deducted is
+income
+received.
+
+396. The following sums shall be deemed as income received for the
+purposes of computing the income of an assessee—
+(a) sums deducted under this Chapter; and
+(b) income-tax paid outside India by way of deduction in respect of
+which an assessee is allowed a credit against the tax payable under this Act,
+except tax paid under section 392(2)(a) and tax deducted as per section 393(3)
+(Table: Sl. No. 5).
+
+Compliance and
+reporting.
+
+397. (1)(a) Every person deducting or collecting tax shall apply for allotment of
+a tax deduction and collection account number to the Assessing Officer within such
+time as may be prescribed, if that person has not already been allotted such number;
+(b) where a tax deduction and collection account number has been allotted
+to a person, such person shall quote such number in all challans, statements,
+certificates referred to in this Chapter, and in all documents pertaining to such
+transactions as may be prescribed in the interests of revenue;
+(c) the provisions of clause (a) shall not apply––
+(i) to a person who is required to deduct tax under provisions of section
+393(1) [Table: Sl. No. 2(i), 3(i) and 6(ii)];
+(ii) to a person referred to in section 393(4) [Table: Sl. No. 12.C(a)]; and
+(iii) a person notified in this regard by the Central Government.
+(2)(a) Irrespective of anything contained in any other provision of this Act,
+every person, entitled to receive any amount on which tax is deductible or, paying
+any amount on which tax is collectible, shall furnish his valid Permanent Account
+Number to the person responsible for deducting or collecting tax;
+(b) in case of failure to comply with provisions of clause (a)—
+(i) tax shall be deducted at the higher of the following rates:—
+(A) at the rate specified in the relevant provision of this Act; or
+(B) at the rate or rates in force; or
+(C) at the rate of 5% where tax is required to be deducted under
+section 393(1) [Table: Sl. No. 8(ii) or 8(v)]; or 20% in any other case;
+(ii) tax shall be collected at the higher of the following rates, not
+exceeding 20%––
+(A) at twice the rate specified in the relevant provision of this Act; or
+(B) at the rate of 5%;
+
+(c) the provisions of clause (b)(i) shall not apply to a non-resident, not being
+a company or a foreign company, in respect of—
+(i) payment of interest on long-term bonds as specified in
+section 393(2) (Table: Sl. Nos. 2, 3 and 4); and
+(ii) any other payment subject to such conditions, as may be prescribed;
+(d) the provisions of clause (b)(ii) shall not apply to a non-resident who
+does not have permanent establishment in India (which includes a fixed place
+of business through which the business of the enterprise is wholly or partly
+carried on);
+(e) in respect of rent specified in section 393(1) [Table: Sl. No. 2(i)], if the
+tax is required to be deducted as per clause (b)(i), then such deduction shall not
+exceed the amount of rent payable for the last month of the tax year or the last
+month of the tenancy, as the case may be;
+(f) if a person does not furnish his valid Permanent Account Number in—
+(i) any declaration under section 393(6) or 394(2), then such
+declaration becomes invalid;
+(ii) any application made under provisions of section 395(1) or (3),
+then no certificate under such provisions shall be granted;
+(g) if any declaration becomes invalid under clause (f)(i), then the deductor
+or collector shall deduct or collect tax as per the provisions of clause (b)(i) or (ii)
+as the case may be;
+(h) the deductee or collectee shall furnish his valid Permanent Account
+Number to the deductor or collector, as the case may be, and the same shall be
+indicated in all bills, vouchers, correspondence and other documents which are
+sent to each other.
+(3)(a) Every person responsible for deduction or collection of tax or
+employer referred to in section 392(2)(a) shall pay the amount so deducted or
+collected or determined as per section 392(2)(b) to the credit of the Central
+Government, in such time as may be prescribed;
+(b) every person responsible for deduction or collection of tax or employer
+referred to in section 392(2)(a), after paying the tax to the credit of the Central
+Government as per clause (a), shall deliver or cause to be delivered to the
+prescribed income-tax authority or the person authorised by such authority, a
+statement for such period, in such form, verified in such manner, giving such
+particulars, and within such time, as may be prescribed;
+(c) every prescribed authority as per clause (b), shall deliver a statement in
+such form and manner as may be prescribed, to the buyer or licensor or lessee
+referred to in section 394(1) (Table: Sl. Nos. 1 to 4 or 9);
+(d) every person responsible for paying to a non-resident, not being a
+company or a foreign company, any sum, whether or not chargeable under this
+Act, shall furnish the information relating to payment of such sum, in such form
+and manner as may be prescribed;
+(e) in case of an office of the Government,—
+(i) where the sum deducted under this Chapter or tax referred to in
+section 392(2)(a); or
+
+[Part II—
+
+(ii) where the sum collected under section 394(1) (Table: Sl. Nos. 1 to
+5 or 9),
+has been paid to the credit of the Central Government without the production of a
+challan, the Pay and Accounts Officer or the Treasury Officer or the Cheque
+Drawing and Disbursing Officer or any other person, who is responsible for
+crediting such sum or tax to the credit of the Central Government, shall deliver or
+cause to be delivered to the prescribed authority or the person authorised by such
+authority, a statement in such form, verified in such manner, giving such
+particulars and within such time, as may be prescribed;
+(f) every person referred to in clause (b) or (e) may correct any discrepancy
+or update the information furnished, in the statement delivered under the said
+clauses, by delivering a correction statement in such form and verified in such
+manner as may be prescribed, to the prescribed authority under the said clauses,
+within two years from the end of the tax year in which such statement is required
+to be delivered under the said clauses or under section 200 of the Income-tax
+Act, 1961;
+(g)(i) any banking company or co-operative society or public company
+referred to in note 1 to section 393(1) (Table: Sl. No. 5) responsible for paying
+to a resident any income by way of interest, not exceeding the threshold limit
+mentioned in section 393(1) [Table: Sl. No. 5(ii) and (iii)], shall deliver or cause
+to be delivered to the prescribed income-tax authority or the person authorised
+by such authority, a statement in such form, verified in such manner, giving such
+particulars and within such time, as may be prescribed;
+(ii) the Board may require any person, other than the person mentioned
+in sub-clause (i), responsible for paying to a resident any income which is
+liable for deduction of tax at source under this Chapter to deliver or cause to
+be delivered to the income-tax authority or the authorised person under
+sub-clause (i), a statement in such form, verified in such manner, giving such
+particulars and within such time, as may be may be prescribed;
+(iii) the person referred to in sub-clause (i) or sub-clause (ii) may deliver a
+correction statement to correct any discrepancy or update the information
+furnished, in the statement delivered under sub-clause (i) or sub-clause (ii) in such
+form and manner of verification, as may be prescribed to the income-tax authority
+referred to in sub-clause (i);
+(h) any person responsible for collecting the tax who fails to collect the tax as
+per the provisions of section 394, shall, irrespective of such failure, be liable to pay
+the tax to the credit of the Central Government as per the provisions of clause (a).
+Consequences
+of failure to
+deduct or pay
+or, collect or
+pay.
+
+398. (1) If a person, including the principal officer of a company,––
+(a) who is required to deduct or collect any amount under this Act; or
+(b) referred to in section 392(2)(a), being an employer,
+does not deduct or pay, or does not collect or pay, or after so deducting or
+collecting fails to pay, the whole or any part of the tax, as required by or under
+this Act, then such person shall be deemed to be an assessee in default in respect
+of such tax in addition to any other consequences which that person may incur
+under this Act.
+(2) Irrespective of anything contained in sub-section (1), any person,—
+(a) including the principal officer of a company, who fails to deduct; or
+(b) responsible for collecting tax as per section 394(1) (Table: Sl.
+Nos. 1 to 5 and 9), who fails to collect,
+
+43 of 1961.
+
+the whole or any part of the tax, as required under this Chapter, on the amount paid or
+credited to the account of payee or, on the amount collected or debited to the account
+of the buyer or licensee or lessee, as the case may be, shall not be deemed to be an
+assessee in default in respect of such tax, if the payee or buyer or licensee or lessee
+has—
+(i) furnished his return of income under section 263;
+(ii) taken into account the amount for computing income in that return
+of income; and
+(iii) paid the tax due on the income declared by him in such return of
+income,
+and the person furnishes a certificate to this effect from an accountant in the form
+as may be prescribed.
+(3)(a) Without prejudice to sub-section (1), if any person, as referred to in
+that sub-section does not deduct or collect the whole or any part of the tax or
+after deducting or collecting fails to pay the tax as required under this Act, he shall
+be liable to pay simple interest—
+(i) at 1% for every month or part of a month on the amount of such tax
+from the date on which such tax was deductible or collectible to the date on
+which such tax is deducted or collected; and
+(ii) at 1.5% for every month or part of a month on the amount of such
+tax from the date on which such tax was deducted or collected to the date on
+which such tax is actually paid;
+(b) the interest referred to in clause (a) shall be paid before furnishing the
+statement as per the provisions of section 397(3)(b);
+(c) if the person referred to in sub-section (1) is not deemed to be an assessee
+in default under sub-section (2), then the interest as per clause (a)(i) is payable
+from the date on which that tax was deductible or collectible to the date of
+furnishing of return of income by the concerned payee or buyer or licensee or
+lessee, as the case may be;
+(d) when an order is made by the Assessing Officer for the default under
+sub-section (1), the interest shall be paid by the person as per such order.
+(4) Where the tax has not been paid after it is deducted or collected, the
+amount of the tax together with the amount of simple interest on it as referred to
+in sub-section (3)(a) shall be a charge upon all the assets of the person referred to
+in sub-section (1).
+(5) The order shall not be made under sub-section (1) deeming a person to
+be an assessee in default for failure to deduct or collect the whole or any part of
+the tax from any person––
+(a) after six years from the end of the tax year in which tax was
+deductible or collectible; or
+(b) after two years from the end of the tax year in which the correction
+statement is delivered under section 397(3)(f),
+whichever is later.
+(6) The provisions of sections 286(1) and 286(3) shall apply to the time limit
+specified in sub-section (5).
+(7) No penalty shall be levied under section 412 on the person mentioned in
+sub-section (1), unless the Assessing Officer is satisfied that such person, without
+good and sufficient reasons, has failed to deduct or collect and pay such tax.
+399. (1) All statements of tax deducted at source or tax collected at source
+including a correction statement shall be processed in the following manner:––
+
+Processing.
+
+[Part II—
+
+(a) the amounts deductible or collectible under this Chapter shall be
+computed after making the following adjustments:—
+(i) any arithmetical error in the statement; or
+(ii) an incorrect claim apparent from any information in the
+statement;
+(b) the interest, if any, shall be computed on the basis of the
+amounts deductible or collectible as reflected in the statement;
+(c) the fee, if any, shall be computed as per the provisions of
+section 427;
+(d)(i) the amount payable by; or
+(ii) the amount of refund due to,
+the deductor or collector shall be determined after adjustment of the amount
+computed under clauses (b) and (c) against any amount paid under section 397(3)
+or 398 or 427 and any amount paid otherwise by way of tax or interest or fee;
+(e) an intimation shall be prepared or generated and sent to the
+deductor or collector specifying the amount determined to be payable by,
+or the amount of refund due to, him under clause (d);
+(f) the amount of refund due to a deductor or collector in pursuance of the
+determination under clause (d) shall be granted to the deductor or collector.
+(2) The intimation under this section shall be sent within of one year
+from the end of the tax year in which the statement is filed.
+(3) The Board may make a scheme for centralised processing of
+statements, as required under sub-section (1).
+Power of
+Central
+Government to
+relax provisions
+of this Chapter.
+
+400. (1) The Central Government may, by notification provide that deduction
+or collection of tax shall not be made or is to be made at such lower rate, from such
+payment or receipt and in respect of such person or class of persons.
+(2) The Board may issue guidelines with the previous approval of the Central
+Government, to remove any difficulty arising in giving effect to the provisions of this
+Chapter and these guidelines shall be laid before each House of Parliament.
+(3) The Board may notify, a class of person, or cases, where the person
+responsible for paying to a non-resident, not being a company, or to a foreign
+company, any sum, whether or not chargeable under the provisions of this
+Act, to make an application in such form and manner as may be prescribed,
+to the Assessing Officer, to determine the appropriate proportion of sum
+chargeable in the manner as may be prescribed, and accordingly tax shall be
+deducted under section 393(2) (Table: Sl. No. 17) on that proportion of the
+sum which is so chargeable.
+(4) The Board may by notification, make rules specifying the cases in
+which, and the circumstances under which, an application may be made for
+grant of a certificate under section 395(1) and (3), and the conditions subject
+to which such certificate may be granted and providing for all other matters
+connected therewith.
+
+Bar against
+direct demand
+on assessee.
+
+401. Where tax is deductible at the source under this Chapter, the
+assessee shall not be called upon to pay the tax himself to the extent to which
+tax has been deducted from that income.
+
+402. For the purposes of this Chapter,––
+
+Interpretation.
+
+(1) “Administrator” shall have the same meaning as assigned to it in
+section 2(a) of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002;
+
+58 of 2002.
+
+(2) “agricultural land” means agricultural land in India,––
+(a) not being a land situated in any area referred to in section 2(22)(iii),
+for the purposes of section 393(1) [Table: Sl. No. 3(i)];
+(b) including a land situated in any area referred to in
+section 2(22)(iii), for the purposes of section 393(1) [Table: Sl. No. 3(iii)];
+(3) “an incorrect claim apparent from any information in the statement”
+shall mean a claim, on the basis of an entry, in the statement—
+(a) of an item, which is inconsistent with another entry of the same
+or some other item in such statement;
+(b) in respect of rate of deduction of tax at source or rate of collection
+of tax at source, where such rate is not as per the provisions of the Act;
+42 of 1999.
+
+(4) “authorised dealer” means a person authorised by the Reserve Bank
+of India under section 10(1) of the Foreign Exchange Management Act, 1999
+to deal in foreign exchange or foreign security;
+
+10 of 1949.
+
+(5) “banking company” means a banking company to which the Banking
+Regulation Act, 1949 applies;
+(6) “buyer” for the purposes of provisions in column B of the Table
+below means any person as specified in column C but does not include any
+person as specified in column D:—
+Table
+Sl. No.

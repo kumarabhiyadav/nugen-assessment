@@ -1,0 +1,567 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XVIII — Appeals, Revisions And Alternate Dispute Resolutions — Part A. Appeals
+
+A.—Appeals
+1.—Appeals to Joint Commissioner (Appeals) and Commissioner (Appeals)
+Appealable
+orders before
+Joint
+Commissioner
+(Appeals).
+
+356. (1) Any assessee or any deductor or any collector, aggrieved by any of
+the following orders of an Assessing Officer (below the rank of Joint Commissioner)
+may appeal to the Joint Commissioner (Appeals) against––
+(a) an order being an intimation under section 270(1) or 399(1),
+where the assessee or deductor or collector objects to the adjustments made
+therein; or
+(b) an order under section 270(10) or 271, where the assessee objects to
+the amount of income assessed, or to the amount of tax determined, or to the
+amount of loss computed, or to the status under which he is assessed; or
+(c) an order of assessment, reassessment or recomputation under
+section 279; or
+(d) an order under section 398; or
+(e) an order imposing penalty under Chapter XXI; or
+(f) an order under section 287 or 288 amending any of the orders or
+intimations mentioned in clauses (a) to (e).
+(2) No appeal shall be filed before the Joint Commissioner (Appeals) if an
+order referred to in sub-section (1) is passed by or with the prior approval of an
+income-tax authority above the rank of Deputy Commissioner.
+(3) The Board or an income-tax authority so authorised by the Board in this
+regard, may transfer—
+(a) any appeal filed against an order referred to in sub-section (1), which
+is pending before the Commissioner (Appeals), and any matter arising out of
+or connected with such appeal and which is so pending, to the Joint
+Commissioner (Appeals); or
+
+(b) any appeal which is pending before a Joint Commissioner (Appeals)
+and any matter arising out of or connected with such appeal and which is so
+pending, to the Commissioner (Appeals), regardless of anything contained in
+sub-sections (1) and (3)(a),
+who may proceed with such appeal or matter, from the stage at which it was before
+it was so transferred.
+(4) Where an appeal is transferred under sub-section (3), the appellant shall be
+given an opportunity of being reheard.
+(5) For the disposal of appeal under this section, the Central Government may
+notify a scheme, so as to dispose of appeals in an expedient manner with transparency
+and accountability, by eliminating the interface between the Joint Commissioner
+(Appeals) and the appellant, to the extent technologically feasible and direct that any of
+the provisions of this Act relating to jurisdiction and procedure for disposal of such
+appeals, shall not apply or shall apply with exceptions, modifications and adaptations.
+(6) The Board may specify that any provisions of this section shall not apply
+to any case or class of cases.
+(7) For the purposes of this section and section 357, “status” means the
+category of person as defined in section 2(77) under which the assessee is assessed.
+357. Any assessee or any deductor or any collector, aggrieved by any of the
+following orders, may appeal to the Commissioner (Appeals) against—
+(a) an order passed by a Joint Commissioner under section 231(4)(b); or
+(b) an order against the assessee where the assessee denies his liability
+to be assessed under this Act; or
+(c) an order being an intimation under section 270(1) or 399(1), where
+the assessee or the deductor or the collector objects to the adjustments made
+therein; or
+(d) any order of assessment under section 270(10), except an order
+passed in pursuance of directions of the Dispute Resolution Panel or an order
+referred to in section 274(12) or 271, where the assessee objects to the income
+assessed, or to the amount of tax determined, or to the amount of loss
+computed, or to the status under which he is assessed; or
+(e) an order of assessment, reassessment or recomputation under
+section 279 [except an order passed in pursuance of directions of the Dispute
+Resolution Panel or an order referred to in section 274(12)] or 283; or
+(f) an order made under section 169(3)(a); or
+(g) an order made under section 287 or 288 having the effect of
+enhancing the assessment or reducing a refund or an order refusing to allow
+the claim made by the assessee under either of the said sections except an order
+referred to in section 274(12); or
+(h) an order made under section 306 treating the assessee as the agent of
+a non-resident; or
+(i) an order made under section 313(2) or (4); or
+(j) an order made under section 315; or
+(k) an order made under section 398; or
+(l) an order made under section 431; or
+(m) an order made under section 434; or
+(n) an order imposing or enhancing a penalty under Chapter XXI; or
+
+Appealable
+orders before
+Commissioner
+(Appeals).
+
+[Part II—
+
+(o) an order imposing a penalty under section 412; or
+(p) an order passed under section 294(1)(c); or
+(q) an order imposing a penalty under section 298(2); or
+(r) an order made by an Assessing Officer under the provisions of this
+Act in the case of such person or class of persons, as the Board may, having
+regard to the nature of the cases, the complexities involved and other relevant
+considerations, direct.
+Form of appeal
+and limitation.
+
+358. (1) Every appeal under this Chapter shall be in such form and verified in
+such manner, as may be prescribed.
+(2) An appeal referred to in sub-section (1), made to the
+Commissioner (Appeals) or to the Joint Commissioner (Appeals), shall be
+accompanied by a fee of—
+(a) ₹ 250, where the total income of the assessee as computed by the
+Assessing Officer in the case to which the appeal relates is ₹ 100000 or less;
+(b) ₹ 500, where the total income of the assessee, computed as aforesaid,
+in the case to which the appeal relates is more than ₹ 100000 but not more
+than ₹ 200000;
+(c) ₹ 1000, where the total income of the assessee, computed as
+aforesaid, in the case to which the appeal relates is more than ₹ 200000;
+(d) ₹ 250, where the subject matter of an appeal is not covered under
+clauses (a), (b) and (c).
+(3) The appeal shall be presented within thirty days,––
+(a) from the date of service of the notice of demand where the appeal
+relates to any assessment or penalty; or
+(b) in any other case, from the date on which intimation of the order
+sought to be appealed against is served.
+(4) For the purposes of sub-section (3)(a), where an application made under
+section 440(1) is rejected, the period beginning from the date on which the
+application is made, to the date on which the order rejecting the application is served
+on the assessee, shall be excluded.
+(5) The Joint Commissioner (Appeals) or the Commissioner (Appeals) may
+admit an appeal after the expiration of the said period if he is satisfied that the
+appellant had sufficient cause for not presenting it within that period.
+(6) No appeal under this Chapter shall be admitted unless at the time of filing
+of the appeal,—
+(a) where a return has been filed by the assessee, the assessee has paid
+the tax due on the income returned by him; or
+(b) where no return has been filed by the assessee, the assessee has paid
+an amount equal to the amount of advance tax which was payable by him.
+(7) The Joint Commissioner (Appeals) or the Commissioner (Appeals) may,
+for the purposes of sub-section (6)(b) and on an application made by the appellant
+in this behalf, for reasons to be recorded in writing, exempt him from the operation
+of the provisions of that sub-section.
+
+Procedure in
+appeal.
+
+359. (1) The Joint Commissioner (Appeals) or the Commissioner (Appeals)
+shall fix a day and place for the hearing of the appeal, and shall give notice of
+the same to the appellant and to the Assessing Officer against whose order the appeal is
+preferred.
+
+(2) The following shall have the right to be heard at the hearing of the appeal:—
+(a) the appellant, either in person or by an authorised representative;
+(b) the Assessing Officer, either in person or by a representative.
+(3) The Joint Commissioner (Appeals) or the Commissioner (Appeals) may––
+(a) adjourn the hearing of the appeal; or
+(b) make such further inquiry as he thinks fit, before disposing of any
+appeal, or may direct the Assessing Officer to make further inquiry and report
+the result of the same; or
+(c) allow the appellant to go into any ground of appeal not specified in
+the grounds of appeal, if he is satisfied that the omission of that ground from
+the form of appeal was not wilful or unreasonable.
+(4) The order of the Joint Commissioner (Appeals) or the Commissioner
+(Appeals) disposing of the appeal shall be in writing and shall state the points for
+determination, the decision thereon and the reasons for the decision.
+(5) The Joint Commissioner (Appeals) or the Commissioner (Appeals), where
+it is possible, may hear and decide such appeal within one year from the end of the
+financial year in which such appeal is filed or transferred to him under
+section 356.
+(6) On the disposal of the appeal, the Joint Commissioner (Appeals) or the
+Commissioner (Appeals) shall communicate the order passed by him to the assessee
+and to the Principal Chief Commissioner or Chief Commissioner or Principal
+Commissioner or Commissioner.
+360. (1) In disposing of an appeal, the Commissioner (Appeals) or the Joint
+Commissioner (Appeals), shall have the following powers:—
+(a) in an appeal against an order of assessment, he may confirm, reduce,
+enhance or annul the assessment;
+(b) where such appeal is against an order of assessment made under
+section 271, the Commissioner (Appeals) may set aside the assessment and
+refer the case back to the Assessing Officer for making a fresh assessment;
+
+43 of 1961.
+
+(c) in an appeal against the order of assessment for which the proceeding
+before the Settlement Commission abates under section 245HA of the
+Income-tax Act 1961, the Commissioner (Appeals) may, after taking into
+consideration all the material and other information produced by the assessee
+before, or the results of the inquiry held or evidence recorded by, the
+Settlement Commission, in the course of the proceeding before it and such
+other material as may be brought on his record, confirm, reduce, enhance or
+annul the assessment;
+(d) in an appeal against an order imposing a penalty, he may confirm or
+cancel such order or vary it so as either to enhance or to reduce the penalty;
+(e) in any other case, he may pass such orders in the appeal as he
+thinks fit.
+(2) The Joint Commissioner (Appeals) or the Commissioner (Appeals), shall
+not enhance an assessment or a penalty or reduce the amount of refund, unless the
+appellant has had a reasonable opportunity of showing cause against such
+enhancement or reduction.
+
+Powers of Joint
+Commissioner
+(Appeals) or
+Commissioner
+(Appeals).
+
+[Part II—
+
+(3) The Joint Commissioner (Appeals) or the Commissioner (Appeals), may
+consider and decide any matter arising out of the proceedings in which the order
+appealed against was passed, irrespective of the fact that such matter was not raised
+before him by the appellant.
+2.—Appeals to Appellate Tribunal.
+Appellate
+Tribunal.
+
+361. (1) The Central Government shall constitute an Appellate Tribunal
+consisting of as many Judicial and Accountant Members as it thinks fit, to exercise
+the powers and discharge the functions conferred on the Appellate Tribunal by
+this Act.
+(2) Irrespective of anything contained in this Act, the qualifications,
+appointment, term of office, salaries and allowances, resignation, removal and the
+other terms and conditions of service of the President, Vice-President and other
+Members of the Appellate Tribunal appointed,––
+(a) after the commencement of the Tribunals Reforms Act, 2021, shall
+be governed by the provisions of Chapter II of the said Act;
+(b) before the commencement of Part XIV of Chapter VI of the Finance
+Act, 2017, shall be governed by the provisions of the Income-tax Act, 1961
+and the rules made thereunder, as if the provisions of section 184 of the
+Finance Act, 2017 had not come into force.
+(3) The Central Government shall appoint—
+(a) a person who is a sitting or retired Judge of a High Court and who
+has completed not less than seven years of service as a Judge in a High
+Court; or
+(b) one of the Vice-Presidents of the Appellate Tribunal,
+to be the President thereof.
+(4) The Central Government may appoint one or more members of the
+Appellate Tribunal to be the Vice-President or, Vice-Presidents thereof.
+(5) The Vice-President shall exercise such of the powers and perform such of
+the functions of the President as may be delegated to him by the President by a
+general or special order in writing.
+
+Appeals to
+Appellate
+Tribunal.
+
+362. (1) Any assessee, aggrieved by any of the following orders, may appeal
+to the Appellate Tribunal against such order—
+(a) an order passed under this Act, by a Commissioner (Appeals) or a
+Joint Commissioner (Appeals); or
+(b) an order passed by a Principal Commissioner or Commissioner
+under—
+(i) section 332(7) or (8) or (9) or 351(2)(ii) or 354(3); or
+(ii) section 377 or 439 or 465; or
+(iii) section 287 amending any order as referred to in
+sub-clause (i) and (ii);
+(c) an order passed by a Principal Chief Commissioner or Chief
+Commissioner or a Principal Director General or Director General or a
+Principal Director or Director under section 377 or 465 or an order passed
+under section 287 amending any such order; or
+
+33 of 2021.
+
+43 of 1961.
+7 of 2017.
+
+(d) an order passed by an Assessing Officer under section 270(10) or
+279, in pursuance of the directions of the Dispute Resolution Panel or an order
+passed under section 287 in respect of such order; or
+(e) an order passed by an Assessing Officer under section 270(10) or
+279, with the approval of the Principal Commissioner or Commissioner as
+referred to in section 274(12) or an order passed under section 287 or 288 in
+respect of such order; or
+(f) an order passed by an Assessing Officer under section 234(4).
+(2) The Principal Commissioner or Commissioner may, if he objects to any
+order passed by the Joint Commissioner (Appeals) or the Commissioner (Appeals)
+under this Act, direct the Assessing Officer to appeal to the Appellate Tribunal
+against the order.
+(3) Every appeal under sub-section (1) or (2) shall be filed within two months
+from the end of the month in which the order sought to be appealed against is
+communicated to the assessee or to the Principal Commissioner or Commissioner.
+(4) The Assessing Officer or the assessee, on receipt of notice that
+an appeal against an order, has been preferred under sub-section (1) or (2) by the
+other party, may, irrespective of that he may not have appealed against such order
+or any part thereof, within thirty days of the receipt of the notice, file a
+memorandum of cross-objections, verified in the manner, as may be prescribed,
+against any part of such order, and such memorandum shall be disposed of by the
+Appellate Tribunal as if it were an appeal presented within the time specified in
+sub-section (3).
+(5) The Appellate Tribunal may admit an appeal or permit the filing of a
+memorandum of cross-objections after the expiry of the relevant period referred to
+in sub-section (3) or (4), if it is satisfied that there was sufficient cause for not
+presenting it within that period.
+(6) An appeal to the Appellate Tribunal shall be in such form and verified in
+such manner, as may be prescribed and shall, be accompanied by a fee of—
+(a) ₹ 500, where the total income of the assessee as computed
+by the Assessing Officer, in the case to which the appeal relates, is
+₹ 100000 or less;
+(b) ₹ 1500, where the total income of the assessee, computed as
+aforesaid, in the case to which the appeal relates is more than ₹ 100000 but
+not more than ₹ 200000;
+(c) an amount equal to1% of the assessed income, subject to a maximum
+of ₹ 10000, where the total income of the assessee, computed as aforesaid, in
+the case to which the appeal relates is more than ₹ 200000;
+(d) ₹ 500, where the subject matter of an appeal relates to any matter,
+other than those specified in clauses (a), (b) and (c).
+(7) No fee shall be payable for an appeal referred to in sub-section (2), or a
+memorandum of cross objections referred to in sub-section (4).
+(8) An application for stay of demand shall be accompanied by a fee of ₹ 500.
+363. (1) The Appellate Tribunal may, after giving both the parties to the
+appeal, an opportunity of being heard, pass such orders thereon as it thinks fit.
+
+Orders of
+Appellate
+Tribunal.
+
+[Part II—
+
+(2) The Appellate Tribunal may amend any order passed by it under
+sub-section (1) for the rectification of any mistake apparent from record,
+within six months from the end of the month in which the order was
+passed, if the mistake is brought to its notice by the assessee or the
+Assessing Officer.
+(3) An amendment, as referred to in sub-section (2), which has the effect of
+enhancing an assessment or reducing a refund or otherwise increasing the liability
+of the assessee, shall not be made, unless the assessee has been allowed a reasonable
+opportunity of being heard.
+(4) Any application filed by the assessee under sub-section (2) shall be
+accompanied by a fee of ₹ 50.
+(5) In every appeal, the Appellate Tribunal, where it is possible, may hear and
+decide such appeal within four years from the end of the financial year in which
+such appeal is filed under section 362(1) or (2).
+(6) The Appellate Tribunal may, after considering the merits of the
+application made by the assessee, pass an order of stay in any proceedings
+relating to an appeal filed under section 362(1), for a period not exceeding one
+hundred and eighty days from the date of such order, subject to the condition
+that the assessee––
+(a) deposits not less than 20% of the amount of tax, interest, fee, penalty
+or any other sum payable under this Act; or
+(b) furnishes security of equal amount as referred to in clause (a),
+and the Appellate Tribunal shall dispose of the appeal within the said period of stay
+specified in that order.
+(7) No extension of stay, as referred to in sub-section (6), shall be granted by
+the Appellate Tribunal, where such appeal is not so disposed of within the said
+period of stay as specified in the order of stay passed under the said sub-section,
+unless––
+(a) the assessee makes an application and has complied with the
+condition referred to in sub-section (6); and
+(b) the Appellate Tribunal is satisfied that the delay in disposing of the
+appeal is not attributable to the assessee,
+so, however, that the aggregate of the period of stay originally allowed and the
+period of stay so extended shall not exceed three hundred and sixty-five days and
+the Appellate Tribunal shall dispose of the appeal within the period or periods of
+stay so extended or allowed.
+(8) The order of stay shall stand vacated if the appeal is not disposed of within
+the period allowed under sub-section (6) or (7), even if the delay in disposing of the
+appeal is not attributable to the assessee.
+(9) The cost of any appeal to the Appellate Tribunal shall be at the discretion
+of that Tribunal.
+(10) The Appellate Tribunal shall send a copy of any orders passed under this
+section to the assessee and to the Principal Commissioner or Commissioner.
+(11) Save as provided in section 365, orders passed by the Appellate Tribunal
+on appeal shall be final.
+
+364. (1) The powers and functions of the Appellate Tribunal may be exercised
+and discharged by Benches constituted by the President of the Appellate Tribunal
+from among the members thereof.
+
+Procedure of
+Appellate
+Tribunal.
+
+(2) Subject to the provisions contained in sub-section (3), a Bench shall consist
+of one Judicial Member and one accountant member.
+(3) The President, or any other member of the Appellate Tribunal authorised
+in this behalf by the Central Government, may sitting singly, dispose of any case
+allotted to the Bench, pertaining to an assessee whose total income as computed by
+the Assessing Officer in the case does not exceed fifty lakh guids.
+(4) The President of the Appellate Tribunal may, for the disposal of any
+particular case, constitute a Special Bench consisting of three or more
+members, one of whom shall necessarily be a judicial member and one an
+accountant member.
+(5) If the members of a Bench differ in opinion on any point, the point
+shall be decided according to the opinion of the majority, if there is a majority, but
+if the members are equally divided, they shall state the point or points on
+which they differ, and the case shall be referred by the President of
+the Appellate Tribunal for hearing on such point or points by one or more
+of the other members of the Appellate Tribunal, and such point or points
+shall be decided according to the opinion of the majority of the members
+of the Appellate Tribunal who have heard the case, including those who
+first heard it.
+(6) Subject to the provisions of this Act, the Appellate Tribunal shall have
+power to regulate its own procedure and the procedure of Benches thereof in all
+matters arising out of the exercise of its powers or of the discharge of its functions,
+including the places at which the Benches shall hold their sittings.
+
+45 of 2023.
+
+46 of 2023.
+
+(7) The Appellate Tribunal, for the purposes of discharging its functions,
+shall have all the powers which are vested in the income-tax authorities
+referred to in section 246, and any proceeding before the Appellate Tribunal
+shall be deemed to be a judicial proceeding within the meaning of sections 229 and
+267 and for the purposes of section 233 of the Bharatiya Nyaya Sanhita, 2023,
+and the Appellate Tribunal shall be deemed to be a Civil Court for all the purposes
+of section 215 and Chapter XXXVII of the Bharatiya Nagarik Suraksha
+Sanhita, 2023.
+3.—Appeals to High Court
+365. (1) An appeal shall lie to the High Court from every order passed in
+appeal by the Appellate Tribunal, if the High Court is satisfied that the case involves
+a substantial question of law.
+(2) The Principal Chief Commissioner or Chief Commissioner or the Principal
+Commissioner or Commissioner or an assessee aggrieved by any order passed by
+the Appellate Tribunal may file an appeal to the High Court and such appeal under
+this sub-section shall be—
+(a) filed within one hundred and twenty days from the date on which the
+order appealed against is received by the assessee or the Principal Chief
+Commissioner or Chief Commissioner or Principal Commissioner or
+Commissioner;
+(b) in the form of a memorandum of appeal precisely stating therein the
+substantial question of law involved.
+
+Appeal to High
+Court.
+
+[Part II—
+
+(3) The High Court may admit an appeal after the expiry of the period of one
+hundred and twenty days referred to in sub-section (2)(a), if it is satisfied that there
+was a sufficient cause for not filing the same within the said period.
+(4) Where the High Court is satisfied that a substantial question of law is
+involved in any case, it shall formulate that question.
+(5) The appeal shall be heard only on the question so formulated, and the
+respondents shall, at the hearing of the appeal, be allowed to argue that the case does
+not involve such question.
+(6) The provisions of sub-section (5) shall not take away or abridge the power
+of the court to hear, for reasons to be recorded, the appeal on any other substantial
+question of law not formulated by it, if it is satisfied that the case involves such
+question.
+(7) The High Court shall decide the question of law so formulated and deliver
+such judgment thereon containing the grounds on which such decision is founded
+and may award such cost as it deems fit.
+(8) The High Court may determine any issue which the Appellate Tribunal,––
+(a) has not determined; or
+(b) has wrongly determined, by reason of a decision on such question of law
+as is referred to in sub-section (1).
+(9) Save as otherwise provided in this Act, the provisions of the Code of Civil
+Procedure, 1908, relating to appeals to the High Court shall, as far as may be, apply
+in the case of appeals under this section.
+
+5 of 1908.
+
+(10) Where the High Court delivers a judgment in an appeal filed before it
+under this section, effect shall be given to such order by the Assessing Officer, on
+the basis of a certified copy of the judgment.
+Case before
+High Court to be
+heard by not less
+than two Judges.
+
+366. (1) When an appeal has been filed before the High Court under
+section 365, it shall be heard by a bench of not less than two Judges of the High
+Court, and shall be decided as per the opinion of such Judges or of the majority, if
+any, of such Judges.
+(2) Where there is no such majority, the Judges shall state the point of law
+upon which they differ and the case shall then be heard upon that point only by one
+or more of the other Judges of the High Court and such point shall be decided
+according to the opinion of the majority of the Judges who have heard the case
+including those who first heard it.
+4.—Appeals to Supreme Court
+
+Appeal to
+Supreme Court.
+
+367. An appeal shall lie to the Supreme Court from any judgment of the High
+Court delivered on an appeal made to High Court in respect of an order passed under
+section 363 in any case which the High Court certifies to be fit for appeal to the
+Supreme Court.
+
+Hearing before
+Supreme Court.
+
+368. (1) The provisions of the Code of Civil Procedure, 1908, relating to
+appeals to the Supreme Court shall, so far as may be, apply in the case of appeals
+under section 367 as they apply in the case of appeals from decrees of a High Court.
+(2) The costs of the appeal shall be at the discretion of the Supreme Court.
+(3) Where the judgment of the High Court is varied or reversed in the appeal,
+effect shall be given to the order of the Supreme Court in the manner provided in
+section 365(10) in the case of a judgment of the High Court.
+5.—General
+
+Tax to be paid
+irrespective of
+appeal, etc.
+
+369. Irrespective of the fact that an appeal has been preferred to the High Court
+or the Supreme Court, tax shall be payable as per the assessment made in the case.
+
+5 of 1908.
+
+370. The High Court may, on petition made for the execution of the order of
+the Supreme Court in respect of any costs awarded thereby, transmit the order for
+execution to any court subordinate to the High Court.
+
+Execution for
+costs awarded by
+Supreme Court.
+
+371. If as a result of an appeal under section 356 or 357 or 362, any change is
+made in the assessment of a body of individuals or an association of persons, or a
+new assessment is directed in such cases, the Joint Commissioner (Appeals) or the
+Commissioner (Appeals) or the Appellate Tribunal, shall pass an order authorising
+the Assessing Officer either to amend the assessment made on any member of the
+body or association or to make a fresh assessment on such member.
+
+Amendment of
+assessment on
+appeal.
+
+372. In computing the period of limitation prescribed for an appeal or an
+application under this Act, the day on which the order complained of was served
+and, if the assessee was not provided with a copy of the order when the notice of the
+order was served, the time required to obtain a copy of such order, shall be excluded.
+
+Exclusion of
+time taken for
+copy.
+
+373. (1) The Board may, from time to time, issue orders, instructions or
+directions to other income-tax authorities, fixing such monetary limits as it may
+deem fit, for the purpose of regulating filing of appeal by any income-tax authority
+under the provisions of this Chapter.
+
+Filing of appeal
+by income-tax
+authority.
+
+(2) Where, in pursuance of the orders, instructions or directions issued
+under sub-section (1), an income-tax authority has not filed any appeal on any
+issue in the case of an assessee for any tax year, it shall not preclude such
+authority from filing an appeal on the same issue in the case of—
+(a) the same assessee for any other tax year; or
+(b) any other assessee for the same or any other tax year.
+(3) Where no appeal has been filed by an income-tax authority pursuant to the
+orders or instructions or directions issued under sub-section (1), it shall not be lawful
+for an assessee, being a party in any appeal, to contend that the income-tax authority
+has acquiesced in the decision on the disputed issue by not filing an appeal in any
+case.
+(4) The Appellate Tribunal or Court, hearing such appeal, shall have regard to
+the orders, instructions or directions issued under sub-section (1) and the
+circumstances under which such appeal was filed or not filed in respect of any case.
+374. For the purposes of this Chapter, “High Court” means,—
+(i) for any State, the High Court for that State;
+(ii) for the Union territory of Jammu and Kashmir, the High Court of
+Jammu and Kashmir and Ladakh;
+(iii) for the Union territory of Ladakh, the High Court of Jammu and
+Kashmir and Ladakh;
+(iv) for the Union territory of the Andaman and Nicobar Islands, the
+High Court at Calcutta;
+(v) for the Union territory of Lakshadweep, the High Court of Kerala;
+(vi) for the Union territory of Chandigarh, the High Court of Punjab and
+Haryana;
+(vii) for the Union territories of Dadra and Nagar Haveli and Daman and
+Diu, the High Court at Bombay; and
+(viii) for the Union territory of Puducherry, the High Court at Madras; and
+(ix) for the National Capital Territory of Delhi, the High Court of Delhi.
+
+Interpretation of
+“High Court”.
+
+[Part II—

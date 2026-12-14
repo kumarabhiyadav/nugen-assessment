@@ -1,0 +1,1903 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER IV — Computation Of Total Income — Part D. Profits and gains of business or profession (segment 2/3)
+
+[Part II—
+
+(6) If the assessee is a person, other than a company or a co-operative society,
+no deduction shall be admissible under sub-section (1) unless,—
+(a) the accounts of the assessee for the year or years in which the
+expenditure specified in sub-section (2) is incurred have been audited by an
+accountant before the specified date referred to in section 63; and
+(b) the assessee furnishes for the first year in which the deduction under this
+section is claimed, the report of such audit by such date in such form duly signed
+and verified by such accountant and setting forth such particulars, as may be
+prescribed.
+(7) If an undertaking of Indian company entitled for deduction under
+sub-section (1) is transferred before expiry of five years specified in the said
+sub-section, in a scheme of amalgamation, to another Indian company, then—
+(a) no deduction under sub-section (1) shall be allowed to the amalgamating
+company for the tax year in which amalgamation takes place; and
+(b) all provisions of this section shall continue to apply to the
+amalgamated company as they would have applied to the amalgamating
+company, as if the amalgamation had not taken place.
+(8) If an undertaking of Indian company entitled for deduction under
+sub-section (1) is transferred before five years specified in the said sub-section, in a
+scheme of demerger to another company, then—
+(a) no deduction under sub-section (1) shall be allowed to the demerged
+company for the tax year in which demerger takes place; and
+(b) all provisions of this section shall continue to apply to the resulting
+company as they would have applied to the demerged company, as if the
+demerger had not taken place.
+(9) If a deduction under this section is claimed and allowed for any tax year in
+respect of any expenditure referred to in sub-section (2), deduction shall not be
+allowed for such expenditure under any other provision of this Act for the same or
+any other tax year.
+Expenditure on
+scientific
+research.
+
+45. (1)(a) A deduction shall be allowed for any expenditure, being in the
+nature of––
+(i) capital expenditure, but not on acquisition of land which is acquired
+as such or as part of any property; or
+(ii) revenue expenditure,
+incurred on scientific research related to the business of the assessee subject to
+provisions of this section.
+(b) A deduction shall also be allowed under this sub-section in respect of the
+aggregate of expenditure (not being in the nature of capital expenditure), related to
+business, incurred on—
+(i) salary to an employee engaged in such scientific research; or
+(ii) purchase of materials used in such scientific research,
+where such expenditure is incurred within three years immediately preceding the
+commencement of business, to the extent certified by the prescribed authority as
+incurred on such research and such expenditure shall be deemed to have been
+incurred in the tax year in which the business is commenced.
+(c) For the purposes of this sub-section, the aggregate of capital
+expenditure incurred within three years immediately preceding the
+commencement of business shall be deemed to have been incurred in the tax
+year in which the business is commenced.
+
+(2)(i) A deduction shall be allowed in respect of any expenditure on scientific
+research incurred (not being expenditure in the nature of cost of any land or
+building) by a company engaged in the business of—
+(A) bio-technology; or
+(B) manufacture or production of any article or thing, which is not
+specified in Schedule XIII,
+on in-house research and development facility as approved by the prescribed
+authority, subject to the conditions and manner, as may be prescribed.
+(ii) No deduction shall be allowed under this sub-section to a company
+approved under sub-section (3)(b)(ii).
+(iii) No deduction shall be allowed in respect of the expenditure mentioned in
+clause (i) under any other provision of this Act.
+(iv) The expenditure under clause (i) shall be allowed subject to such conditions and
+on furnishing of documents in such form and manner, as may be prescribed.
+
+39 of 1970.
+
+(v) For the purposes of this sub-section, “expenditure on scientific research”, in
+relation to drugs and pharmaceuticals, shall include expenditure incurred on clinical
+drug trial, obtaining approval from any regulatory authority under any Central Act or
+State Act or Provincial Act and filing an application for a patent under the Patents Act,
+1970.
+(3) A deduction shall be allowed for any sum, paid to—
+(a)(i) a research association having the object of undertaking scientific
+research or to a University, college or institution to be used for scientific
+research; or
+(ii) a research association having the object of undertaking research in
+social science or statistical research or to a University, college or institution to
+be used for research in social science or statistical research;
+(b) a company which is––
+(i) registered in India having the main object of scientific research
+and development; and
+(ii) approved by such authority, for the purposes of this clause in
+such manner and subject to such conditions, as may be prescribed;
+(c)(i) a national laboratory; or
+(ii) a University; or
+(iii) an Indian Institute of Technology; or
+(iv) a specified person,
+with a specific direction that the said sum shall be used for scientific research
+undertaken under a programme approved in this behalf by the prescribed authority.
+(4) For the purposes of sub-section (3),––
+(a) the expenditure shall be allowed subject to such conditions and on
+furnishing of documents in such form and manner, as may be prescribed; and
+(b) in respect of clause (a) of the said sub-section, only such association,
+University, college or other institution shall be eligible for deduction, which for
+the time being is approved in the manner and subject to such conditions, as may
+be prescribed, and is specified by the Central Government, by notification.
+(5) The deduction for any sum under sub-section (3) shall not be denied merely
+on the ground that subsequent to the payment of such sum by the assessee, the
+approval granted to such entities or the programme undertaken by entities as
+mentioned in sub-section (3)(c), has been withdrawn.
+
+Capital
+expenditure of
+specified
+business.
+
+[Part II—
+
+(6) Where a deduction is allowed for any tax year under this section in respect of
+expenditure, represented wholly or partly by an asset, no deduction shall be allowed under
+section 33(3) for the same or any other tax year in respect of that asset.
+(7) The provisions of section 33(11) in respect of depreciation shall apply
+in relation to deductions allowable for capital expenditure under sub-section (1).
+(8) No deduction in respect of the sum mentioned in sub-section (3)(c) shall be
+allowed under any other provision of this Act.
+(9) If any question arises under this section as to whether, and if so, to what extent
+any activity constitutes or constituted scientific research, or any asset is or was being
+used, for scientific research, the Board shall refer the question to—
+(a) the Central Government, when such question relates to any activity
+under sub-section (3)(a), and its decision shall be final;
+(b) the prescribed authority, when such question relates to any other activity
+other than the activity specified in clause (a), whose decision shall be final.
+(10) When an amalgamating company, in a scheme of amalgamation, sells or
+otherwise transfers to the amalgamated company (being an Indian company) any asset
+representing capital expenditure on scientific research, the provisions of this section
+shall apply to the amalgamated company as they would have applied to the
+amalgamating company if the latter had not so sold or otherwise transferred the asset.
+(11) For the purposes of this section,—
+(a) “National Laboratory” means a scientific laboratory functioning at the
+national level under the aegis of the Indian Council of Agricultural Research, the
+Indian Council of Medical Research, the Council of Scientific and Industrial
+Research, the Defence Research and Development Organisation, the Department
+of Electronics, the Department of Bio-Technology or the Department of Atomic
+Energy and which is approved as a National Laboratory by such authority and in
+such manner, as may be prescribed;
+(b) “salary” has the meaning assigned to it in section 16 read with
+section 18 subject to the following modifications:
+(i) in section 16, clauses (e) and (j) shall be omitted;
+(ii) in section 18, the references to “assessee” shall be construed as
+references to “employee of former employee” and the reference to “his
+employer or former employer” and “an employer or a former employer”
+shall be construed as reference to “the assessee”;
+(c) “specified person” means such person approved by the prescribed
+authority; and
+(d) “land”, for the purpose of sub-section (1)(a)(i), includes any interest
+in land.
+46. (1) An assessee, at his option, shall be allowed a deduction of the whole of the
+capital expenditure incurred, wholly and exclusively, for the purposes of any specified
+business carried on by him during the tax year in which such expenditure is incurred.
+(2) Where the expenditure referred to in sub-section (1) is incurred prior to the
+commencement of its operations and such expenditure is capitalised in the books of
+account as on the date of commencement of its operations, it shall be allowed during the
+tax year in which such business is commenced.
+(3) This section shall apply to the specified business fulfilling all of the following
+conditions:—
+(a) it is not set up by splitting up, or the reconstruction, of an already existing
+business;
+(b) it is not set up by the transfer of machinery or plant previously used for
+any purpose to the specified business;
+(c) if the business is of the nature referred to in sub-section (11)(d)(iii) and
+such business—
+
+(i) is owned by a company formed and registered in India under the
+Companies Act, 2013 or by a consortium of such companies or by an
+authority or a board or a corporation established or constituted under any
+Central Act or State Act;
+
+18 of 2013.
+
+(ii) has been approved by the Petroleum and Natural Gas Regulatory
+Board established under section 3(1) of the Petroleum and Natural Gas
+Regulatory Board Act, 2006 and notified by the Central Government in
+this behalf;
+
+19 of 2006.
+
+(iii) has made not less than such proportion of its total pipeline
+capacity as specified by regulations made by the Petroleum and Natural
+Gas Regulatory Board established under section 3(1) of the Petroleum
+and Natural Gas Regulatory Board Act, 2006 available for use on
+common carrier basis by any person other than the assessee or an
+associated person; and
+
+19 of 2006.
+
+(iv) fulfils any other condition as may be prescribed;
+(d) if the business is of the nature referred to in sub-section (11)(d)(xiv),
+such business,—
+(i) is owned by a company registered in India or by a consortium of
+such companies or by an authority or a board or corporation or any other
+body established or constituted under any Central Act or State Act;
+(ii) entity referred to in sub-clause (i) has entered into an agreement
+with the Central Government or a State Government or a local authority
+or any other statutory body for developing or operating and maintaining
+or developing, operating and maintaining a new infrastructure facility.
+(4) No deduction shall be allowed under the provisions of Chapter VIII-C in
+relation to such specified business for the same or any other tax year, if a deduction
+under sub-section (1) is claimed and allowed.
+(5) No deduction in respect of the expenditure referred to in sub-section (1) shall
+be allowed to the assessee under any other section in any tax year or under this
+section in any other tax year, if the deduction has been claimed and allowed to him
+under this section.
+(6) The provisions of this section shall apply to the specified business referred
+to in column B of the Table below if it commences its operations as specified in
+column C thereof.
+Table
+Sl. No.
+
+Nature of specified business
+
+Date of commencement
+of operations being on or
+after
+
+A
+
+B
+
+C
+
+1.
+
+Laying and operating a crosscountry natural gas pipeline network for
+distribution, including storage facilities
+being an integral part of such network.
+
+1st April, 2007.
+
+2.
+
+Building and operating a new hotel
+of two star or above category as classified
+by the Central Government.
+
+1st April, 2010.
+
+3.
+
+Building and operating a new
+hospital with at least 100 beds for
+patients.
+
+1st April, 2010.
+
+[Part II—
+
+A
+
+B
+
+C
+
+4.
+
+Developing and building a housing
+project under a scheme for slum
+redevelopment or rehabilitation framed
+by the Central Government or a State
+Government, and which is notified by the
+Board in this behalf in accordance with
+the guidelines as may be prescribed.
+
+1st April, 2010.
+
+5.
+
+Developing and building a housing
+project under a scheme for affordable
+housing framed by the Central
+Government or a State Government, and
+which is notified by the Board in this
+behalf in accordance with the guidelines
+as may be prescribed.
+
+1st April, 2011.
+
+6.
+
+A new plant or a newly installed
+capacity in an existing plant for
+production of fertilizer.
+
+1st April, 2011.
+
+7.
+
+Setting up and operating an inland
+container depot or a container freight
+station notified or approved under the
+Customs Act, 1962 (52 of 1962).
+
+1st April, 2012.
+
+8.
+
+Bee-keeping and production of
+honey and beeswax.
+
+1st April, 2012.
+
+9.
+
+Setting up and operating a
+warehousing facility for storage of sugar.
+
+1st April, 2012.
+
+10.
+
+Laying and operating a slurry
+pipeline for the transportation of iron ore.
+
+1st April, 2014.
+
+11.
+
+Setting up and operating a semiconductor
+wafer
+fabrication
+manufacturing unit, and which is notified
+by the Board in this behalf in accordance
+with the guidelines as may be prescribed.
+
+1st April, 2014.
+
+12.
+
+Developing, or operating and
+maintaining, or developing, operating and
+maintaining, any infrastructure facility.
+
+1st April, 2017.
+
+13.
+
+In all other cases.
+
+1st April, 2009.
+
+(7) Where the assessee builds a hotel of two star or above category as classified
+by the Central Government and subsequently, transfers the hotel operation thereof to
+another person while retaining its ownership, the assessee shall be deemed to be
+carrying on the specified business referred to in sub-section (11)(d)(iv).
+(8) The provisions contained in sections 122(6) and 140(8) and (13) shall, so far
+as may be, apply to this section in respect of goods or services or assets held for the
+purposes of the specified business.
+(9) Any asset for which a deduction is claimed and allowed under this section––
+(a) shall be used only for the specified business for a period of eight years
+beginning with the tax year in which such asset is acquired or constructed;
+
+(b) is used for the purpose other than specified business during the period
+referred to in clause (a), and is not chargeable to tax under section 26(2)(k), then
+the total amount of deduction so claimed and allowed in one or more tax years,
+as reduced by the amount of depreciation allowable under section 33, as if no
+deduction under this section was allowed, shall be deemed to be the income
+chargeable under the head “Profits and gains of business or profession” of the
+tax year in which the asset is so used.
+
+1 of 1986.
+1 of 2004.
+
+(10) The provisions of sub-section (9)(b) shall not apply to a company which
+has become a sick industrial company under section 17(1) of the Sick Industrial
+Companies (Special Provisions) Act, 1985, as it stood before its repeal by the Sick
+Industrial Companies (Special Provisions) Repeal Act, 2003 during the period
+specified in sub-section (9)(a).
+(11) For the purposes of this section,—
+(a) “associated person”, in relation to the assessee, means a person,—
+(i) who participates, directly or indirectly, or through one or more
+intermediaries in the management or control or capital of the assessee;
+(ii) who holds, directly or indirectly, shares carrying at least 26% of
+the voting power in the capital of the assessee;
+(iii) who appoints more than half of the board of directors or
+members of the governing board, or one or more executive directors or
+executive members of the governing board of the assessee; or
+(iv) who guarantees at least 10% of the total borrowings of the assessee;
+(b) “cold chain facility” means a chain of facilities for storage or transportation
+of agricultural and forest produce, meat and meat products, poultry, marine and
+dairy products, products of horticulture, floriculture and apiculture and processed
+food items under scientifically controlled conditions including refrigeration and
+other facilities necessary for the preservation of such produce;
+(c) “infrastructure facility” means—
+(i) a road including toll road, a bridge or a rail system;
+(ii) a highway project including housing or other activities being an
+integral part of the highway project;
+(iii) a water supply project, water treatment system, irrigation project,
+sanitation and sewerage system or solid waste management system;
+(iv) a port, airport, inland waterway, inland port or navigational channel
+in the sea;
+(d) “specified business” means any one or more of the following
+businesses:—
+(i) setting up and operating a cold chain facility;
+(ii) setting up and operating a warehousing facility for storage of
+agricultural produce;
+(iii) laying and operating a cross-country natural gas or crude or
+petroleum oil pipeline network for distribution, including storage facilities
+being an integral part of such network;
+(iv) building and operating, anywhere in India, a hotel of two star or
+above category as classified by the Central Government;
+(v) building and operating, anywhere in India, a hospital with at least
+100 beds for patients;
+(vi) developing and building a housing project under a scheme for
+slum redevelopment or rehabilitation framed by the Central Government
+or a State Government and which is notified by the Board in this behalf in
+accordance with the guidelines as may be prescribed;
+
+Expenditure on
+agricultural
+extension project
+and skill
+development
+project.
+
+Tea development
+account, coffee
+development
+account and rubber
+development
+account.
+
+[Part II—
+
+(vii) developing and building a housing project under a scheme for
+affordable housing framed by the Central Government or a State
+Government and which is notified by the Board in this behalf in
+accordance with the guidelines may be prescribed;
+(viii) production of fertilizer in India;
+(ix) setting up and operating an inland container depot or a container
+freight station notified or approved under the Customs Act, 1962;
+(x) bee-keeping and production of honey and beeswax;
+(xi) setting up and operating a warehousing facility for storage of sugar;
+(xii) laying and operating a slurry pipeline for the transportation of iron ore;
+(xiii) setting up and operating a semiconductor wafer fabrication
+manufacturing unit which is notified by the Board in this behalf in accordance
+with the guidelines as may be prescribed;
+(xiv) developing, or maintaining and operating, or developing,
+maintaining and operating, a new infrastructure facility;
+(e) any machinery or plant which was used outside India by any person
+other than the assessee shall not be regarded as machinery or plant previously
+used for any purpose, if—
+(i) such machinery or plant was not, at any time before the date of
+the installation by the assessee, used in India;
+(ii) such machinery or plant is imported into India; and
+(iii) no deduction of depreciation for such machinery or plant has
+been allowed or is allowable under the provisions of this Act in computing
+the total income of any person for any period before the date of installation
+of the machinery or plant by the assessee;
+(f) if any machinery or plant or its part previously used for any purpose is
+transferred to the specified business and its total value does not exceed 20% of the
+total value of the machinery or plant used in such business, then the conditions
+specified in sub-section (3)(b) shall be deemed to be complied with;
+(g) any expenditure of capital nature shall not include any expenditure––
+(i) for which the payment or aggregate of payments made to a person in
+a day, is not through specified banking or online mode, exceeds ₹ 10000
+rupees; or
+(ii) incurred on the acquisition of any land or goodwill or financial
+instrument.
+47. (1) Any expenditure (excluding cost of any land or building) incurred, on––
+(a) agricultural extension project by any assessee; or
+(b) any skill development project by a company,
+shall be allowed as a deduction, in the tax year in which such expenditure is incurred
+provided such project is notified by the Board as per the guidelines issued by it.
+(2) If a deduction under this section is claimed and allowed for any tax year in respect
+of any expenditure referred to in sub-section (1), deduction shall not be allowed for such
+expenditure under any other provision of this Act for the same or any other tax year.
+48. (1) Where an assessee is carrying on business of growing and manufacturing
+tea or coffee or rubber in India, such assessee shall be allowed a deduction on the
+basis of deposits into the special account or deposit account and computed as per the
+provisions of the Schedule IX.
+(2) Any amount withdrawn or utilised or released from the aforesaid accounts at the
+time of closure or otherwise shall be charged to tax as per the provisions of the Schedule IX.
+(3) Where any asset acquired as per the special scheme or the deposit scheme,
+as referred to in the Schedule IX, is sold or otherwise transferred in any tax year, it
+shall be charged to tax in accordance with the provisions of the said Schedule.
+
+52 of 1962.
+
+49. (1) An assessee carrying on a business of prospecting, extracting, or producing
+petroleum or natural gas, or both, in India, and who has an agreement with the Central
+Government for this business, shall be allowed a deduction on the basis of deposit to special
+account or site restoration account and computed as per the provisions of the Schedule X.
+
+Site Restoration
+Fund.
+
+(2) Any amount withdrawn or transferred from the aforesaid accounts at the time
+of closure or otherwise shall be charged to tax in the year in which the amount is
+transferred or withdrawn as per the provisions of the Schedule X.
+(3) Where any asset acquired as per the special scheme, or the deposit scheme, as
+referred to in Schedule X, is sold or otherwise transferred in any tax year, it shall be
+charged to tax in accordance with the provisions of the said Schedule.
+50. (1) Irrespective of anything to the contrary contained in this Act, if, during
+the tax year, the amount received by a specified association from its members falls
+short of the expenditure incurred by such association solely for the protection or
+advancement of common interest of its members, then the amount so falling short
+shall be allowed as deduction from the income of such association under the head
+“Profits and gains of business or profession” and the remaining amount, if any, shall
+be allowed deduction from its income under any other head.
+
+Special provision
+in case of trade,
+profession or
+similar
+association.
+
+(2) For the purposes of sub-section (1),––
+(a) “specified association” means any trade, professional or similar
+association, not covered in Schedule III (Table: Sl. No. 24), whose income or its part
+is not distributed to its members (other than as grants to any associations or
+institutions affiliated to it);
+(b) the amount received by the specified association from its members
+shall include amount by way of subscription or otherwise, and shall not include
+any remuneration received by the association for rendering any specific services
+to such members;
+(c) expenditure incurred by specified association shall not include––
+(i) expenditure deductible under any other provision of this Act; and
+(ii) any capital expenditure.
+(3) The effect of other provisions of this Act relating to carry forward and
+set off of brought forward losses or allowances shall be given before allowing
+deduction under sub-section (1).
+(4) The maximum allowable deduction under this section shall not exceed 50%
+of the total income as computed before allowing deduction under this section.
+51. (1) An assessee, being an Indian company or a person (other than a
+company) who is resident in India, who is engaged in any operations relating to
+prospecting for, or extraction or production of, any mineral, shall be allowed a
+deduction of an amount equal to one-tenth of the amount of expenditure referred to in
+sub-section (2), in each of the relevant tax years.
+(2) The expenditure referred to in sub-section (1) is the expenditure incurred by
+the assessee at any time during the year of commercial production and any one or
+more of the four tax years immediately preceding that year, wholly and exclusively
+on any operations relating to prospecting for any mineral or group of associated
+minerals specified in Part A or Part B, respectively, of the Schedule XII or on the
+development of a mine or other natural deposit of any such mineral or group of
+associated minerals.
+(3) The expenditure under sub-section (2) shall be reduced by such expenditure
+which is met directly or indirectly by any other person or authority and any sale, salvage,
+compensation or insurance moneys realised by the assessee in respect of any property
+or rights brought into existence as a result of the expenditure.
+
+Amortisation of
+expenditure for
+prospecting
+certain minerals.
+
+[Part II—
+
+(4) The following expenditure shall be excluded from the expenditure referred to in
+sub-section (2):––
+(a) any expenditure on the acquisition of the site of the source of any
+mineral or group of associated minerals referred to in the said sub-section or of
+any rights in or over such site; or
+(b) any expenditure on the acquisition of the deposits of such mineral or
+group of associated minerals or of any rights in or over such deposits; or
+(c) any expenditure of a capital nature in respect of any building,
+machinery, plant or furniture for which allowance by way of depreciation is
+admissible under section 33.
+(5) The deduction to be allowed under sub-section (1) for any relevant tax year
+shall be—
+(a) an amount equal to one-tenth of the expenditure specified in sub-section (2)
+as reduced by the expenditure mentioned in sub-sections (3) and (4) (such one-tenth
+being herein referred to as the instalment); or
+(b) such amount as is sufficient to reduce to nil the income (as computed
+before making the deduction under this section) of that tax year arising from the
+commercial exploitation [whether or not such commercial exploitation is as a
+result of the operations or development referred to in sub-sections (2) and (3)]
+of any mine or other natural deposit of the mineral or any one or more of the
+minerals in a group of associated minerals under this section in respect of which
+the expenditure was incurred,
+whichever is less.
+(6) If any part of the instalment for a relevant tax year is not fully allowed, it
+shall be carried forward to the subsequent tax year, becoming part of the instalment
+of that tax year and such carrying forward may continue for each following tax year,
+but no instalment shall be carried forward beyond the tenth tax year from the tax year
+in which commercial production began.
+(7) Where the assessee is a person other than a company or a co-operative
+society, no deduction shall be admissible under sub-section (1) unless,––
+(a) the accounts of the assessee for the tax year or years in which the
+expenditure specified in sub-section (2) are incurred have been audited by an
+accountant, before the specified date referred to in section 63; and
+(b) the assessee furnishes for the first tax year in which the deduction
+under this section is claimed, the report of such audit, by such date, in such form
+and duly signed and verified by such accountant, as may be prescribed.
+(8) If an undertaking of an Indian company, entitled for deduction under
+sub-section (1), is transferred before ten years specified in the said sub-section in a
+scheme of amalgamation or demerger, to another Indian company, then,––
+(a) no deduction shall be allowed to the amalgamating or demerged company
+for the year in which such amalgamation or demerger takes place; and
+(b) all the provisions of this section shall continue to apply to the
+amalgamated or resulting company as it would have applied to the
+amalgamating or demerged company, as if the amalgamation or demerger had
+not taken place.
+(9) If a deduction under this section is claimed and allowed for any tax year in
+respect of any expenditure referred to in sub-section (2), deduction shall not be
+allowed for such expenditure under any other provision of this Act for the same or
+any other tax year.
+
+(10) For the purposes of this section,—
+(a) “operation relating to prospecting” means any operation undertaken
+for the purposes of exploring, locating or proving deposits of any mineral and
+includes any such operation which proves to be infructuous or abortive;
+(b) “year of commercial production” means the tax year in which as a
+result of any operation relating to prospecting, commercial production of any
+mineral or any one or more of the minerals in a group of associated minerals
+specified in Part A or Part B, respectively, of Schedule XII, commences;
+(c) “relevant tax years” means the ten tax years beginning with the year of
+commercial production.
+52. (1) Where an expenditure of the nature specified in column B of the Table
+given below is incurred during the tax year, a deduction or part thereof shall be
+allowed in equal instalments in each of the successive tax years as mentioned in
+column D of the said Table, beginning from the initial tax year specified in column C
+thereof.
+Table
+Sl. No.
+
+Nature of expenditure
+
+Initial tax year
+
+Number of tax years
+over which deduction
+of expenditure is
+allowable in equal
+instalments
+
+A
+
+B
+
+C
+
+D
+
+1.
+
+Expenditure incurred by
+an Indian company, wholly
+and exclusively for the
+purposes of amalgamation
+or
+demerger
+of
+an
+undertaking.
+
+Tax year in
+which
+such
+amalgamation or
+demerger
+takes
+place.
+
+Five tax years.
+
+2.
+
+Amount paid to an
+employee in connection
+with
+his
+voluntary
+retirement as per any
+scheme
+of
+voluntary
+retirement.
+
+Tax year in
+which
+such
+payment is made.
+
+Five tax years.
+
+3.
+
+Capital
+expenditure
+incurred and actually paid
+for acquiring any right to
+use
+spectrum
+for
+telecommunication
+services (spectrum fee).
+
+Tax year
+which,—
+
+in
+
+(a)
+the
+business to
+operate
+telecom
+services is
+commenced;
+or
+(b) spectrum
+fee is actually
+paid,
+whichever is later.
+
+Number of years
+commencing from
+the initial tax year
+and ending in the tax
+year up to which the
+spectrum for which
+the fee is paid
+remains in force.
+
+Amortisation of
+expenditure for
+telecommunications
+services,
+amalgamation,
+demerger, scheme
+of voluntary
+retirement, etc.
+
+A
+
+B
+
+4.
+
+Capital
+expenditure
+incurred and actually paid
+for acquiring any right to
+operate telecommunication
+services (herein referred to
+as licence fee).
+
+C
+Tax year
+which,—
+
+[Part II—
+
+D
+in
+
+(a)
+the
+business to
+operate
+telecom
+services is
+commenced;
+or
+
+Number of years
+commencing from
+the initial tax year
+and ending in the tax
+year up to which the
+licence for which the
+fee is paid remains in
+force.
+
+(b) licence
+fee is actually
+paid,
+whichever is later.
+(2) Where the licence or spectrum referred to in sub-section (1) (Table: Sl. No.
+3 or 4)—
+(a) is transferred, and the proceeds of the transfer (so far as they consist of
+capital sums) are less than the expenditure though incurred, but remaining
+unallowed, a deduction equal to such expenditure remaining unallowed, as
+reduced by the proceeds of the transfer, shall be allowed in respect of the tax
+year in which the licence or spectrum is transferred;
+(b) is transferred, whether in whole or in part, and the proceeds of the
+transfer (so far as they consist of capital sums) exceed the amount of the
+expenditure though incurred, but remaining unallowed, so much of the excess
+as does not exceed the difference between the expenditure incurred to obtain the
+licence or spectrum and the amount of such expenditure remaining unallowed,
+shall be chargeable to income-tax as profits and gains of the business in the tax
+year in which the licence or spectrum has been transferred;
+(c) is transferred under clause (b) in a tax year in which the business is no
+longer in existence, the provisions of said clause shall apply as if the business is
+in existence in that tax year;
+(d) is transferred, whether in whole or in part, and the proceeds of the
+transfer (so far as they consist of capital sums) are equal or greater than the
+amount of expenditure incurred remaining unallowed, no deduction for such
+expenditure shall be allowed under sub-section (1) in respect of the tax year in
+which the licence or spectrum is transferred or in respect of any subsequent tax
+year or years;
+(e) is sold or otherwise transferred by the amalgamating company or
+demerged company, as the case may be, in a scheme of amalgamation or demerger,
+to the amalgamated company or resulting company, being an Indian company,—
+(i) the provisions of clauses (a), (b), (c) and (d) shall not apply to the
+amalgamating or demerged company; and
+(ii) all the provisions of this section shall continue to apply to the
+amalgamated or resulting company as it would have applied to the
+amalgamating or demerged company, as if the transfer had not taken place.
+(3)) Where a part of licence or spectrum referred to in sub-section (1)(Table: Sl.
+No. 3 or 4) is transferred in a tax year and sub-section (2)(b) and (c) does not apply,
+the deduction to be allowed under sub-section (1) for the expenditure though incurred
+but remaining unallowed shall be arrived at by—
+
+(a) subtracting the proceeds of transfer (so far as they consist of capital
+sums) from the expenditure remaining unallowed; and
+(b) dividing the remainder by the number of relevant tax years which have not
+expired at the beginning of the tax year during which the licence or spectrum is
+transferred.
+(4) No deduction shall be allowed––
+(a) for depreciation under section 33(1) to (10) in respect of expenditure
+mentioned in sub-section (1) (Table: Sl. No. 3 or 4), where deduction under this
+section is claimed and allowed for any tax year;
+(b) under any other provision of this Act in respect of the expenditure
+mentioned in sub-section (1) (Table: Sl. No. 1 or 2).
+(5) In case any deduction has been claimed and granted in respect of an
+expenditure referred to in sub-section (1) (Table: Sl. No. 3) in a tax year and
+subsequently there is failure on part of the assessee to comply with any of the
+provisions of this section, then,—
+(a) the deduction shall be deemed to have been wrongly allowed;
+(b) the Assessing Officer may, irrespective of any other provisions of this
+Act, recompute the total income of the assessee for the said tax year by making
+necessary rectification;
+(c) the provisions of section 287 shall, so far as may be, apply; and
+(d) the period of four years specified in section 287(8) shall be counted
+from the end of the tax year in which such failure takes place.
+(6) Where a specified business reorganisation takes place before the expiry of
+the period specified in sub-section (1) (Table: Sl. No. 2.D), in case of an expenditure
+referred against serial number 2 thereof, then,—
+(a) the provisions of this section, as far as may be, shall continue to apply to
+the successor entity as they would have applied to the predecessor entity if such
+reorganisation had not taken place; and
+(b) no deduction shall be allowed to the predecessor entity under this
+section for the tax year in which such reorganisation takes place.
+(7) For the purposes of this section,––
+(a) “actually paid” means the actual payment of expenditure irrespective
+of the tax year in which the liability for the expenditure was incurred according
+to the method of accounting regularly employed by the assessee or payable in
+such manner, as may be prescribed;
+(b) “equal instalments” shall be calculated by taking numerator as 1 and
+denominator as the tax years mentioned in column D of the Table in sub-section (1);
+(c) “specified business reorganisation” means––
+(i) amalgamation of an Indian company and its undertaking with
+another Indian company; or
+(ii) demerger of an undertaking of an Indian company to another
+company; or
+(iii) succession of a firm or proprietorship concern to a company
+fulfilling conditions as laid down in section 70(1)(zd); or
+
+[Part II—
+
+(iv) conversion of a private company or unlisted public company to a
+limited liability partnership fulfilling conditions laid down in section 70(1)(ze).
+Full value of
+consideration for
+transfer of assets
+other than capital
+assets in certain
+cases.
+
+53. (1) In case of transfer of an asset (other than a capital asset), being land or
+building or both, if the consideration received or accrued from such transfer is less
+than the stamp duty value, then such stamp duty value for computing profits and gains
+from transfer of such asset shall be deemed to be the full value of consideration.
+(2) The provisions of sub-section (1) shall not apply if the stamp duty value does
+not exceed 110% of the consideration received or accrued and in such a case, the
+consideration received or accrued shall be deemed to be the full value of
+consideration.
+(3) If the date of agreement fixing the value of consideration for transfer of asset
+and date of registration for transfer of such asset are different, then the stamp duty
+value as on date of agreement may be taken to be the full value of consideration under
+sub-section (1).
+(4) The provisions of sub-section (3) shall apply only in a case where the amount
+of consideration or a part thereof has been received by specified banking or online
+mode on or before the date of agreement for transfer of such asset.
+(5) For the determination of the stamp duty value under sub-section (1), the
+provisions of section 78(2) and (3) shall apply.
+
+Business of
+prospecting for
+mineral oils.
+
+54. (1) Where the assessee undertakes specified oil exploration business, then
+deduction specified in sub-sections (3) and (4) shall be allowed while computing the
+income under the head “Profits and gains of business or profession”.
+(2) For the purposes of this section, “specified oil exploration business” means
+business consisting of prospecting for or extraction or production of mineral oils where
+the following conditions are fulfilled:—
+(a) the Central Government has entered into an agreement with the assessee;
+(b) such agreement is entered for association or participation of the Central
+Government or any person authorised by it; and
+(c) such agreement is laid before each House of Parliament.
+(3) The deduction referred to in sub-section (1) shall be––
+(a) for the period before the beginning of commercial production, expenditure
+towards infructuous or abortive exploration incurred in respect of any surrendered
+area;
+(b) for the period after the commencement of commercial production,
+expenditure (whether before or after such production) in respect of drilling or
+exploration activities or services or in respect of physical assets used in that
+connection;
+(c) for the tax year of commencement of commercial production and such
+succeeding tax years as specified in the agreement, towards depletion of mineral oil
+in the mining area.
+(4) The deductions referred to in sub-section (1) shall be––
+(a) either in lieu of, or in addition to, any allowance admissible under this Act
+as specified in the agreement; and
+
+(b) computed and made in the manner specified in the agreement and the other
+provisions of this Act shall be deemed to have been modified to such extent.
+(5) Where the business or any interest therein as referred to in sub-section (1) is
+wholly or partly transferred as per the provisions of the agreement, the profit shall be
+charged to tax or deduction shall be allowed in the following manner:—
+(a) where A is less than C, then (C-A) shall be allowed as deduction in the tax
+year in which such business or interest is transferred;
+(b) where A is greater than C,––
+(i) but less than B, then (A-C) shall be the profit chargeable under the
+head “Profits and gains of business or profession” for the tax year in which
+such transfer takes place;
+(ii) in any other case, only (B-C) shall be the profit chargeable under the
+said head for the tax year in which such transfer takes place; and
+(iii) no deduction shall be allowed for the expenditure incurred
+remaining unallowed in the tax year in which such transfer takes place or any
+subsequent tax year,
+where,––
+A = proceeds of the transfer (so far as they consist of capital sums);
+B = total amount of expenditure incurred in connection with the business or
+to obtain interest therein;
+C = amount of expenditure incurred remaining unallowed.
+(6) If the business or interest therein is no longer in existence in the year of transfer,
+the provisions of sub-section (5) shall apply as if such business is in existence during the
+said year.
+(7) Where the business or interest therein is sold or otherwise transferred in a scheme
+of amalgamation or demerger and the amalgamated entity or the resulting entity being an
+Indian company, then the provisions of sub-section (5) shall—
+(a) not apply to the amalgamating or demerged company; and
+(b) continue to apply to the amalgamated or resulting company as it would
+have applied to the amalgamating or demerged company as if the transfer had
+not taken place.
+55. Irrespective of anything to the contrary contained in the provisions of this Act
+for computing income under the head “Income from house property”, “Capital gains” or
+“Income from other sources”, or in section 390(5) and (6), or in sections 26 to 54, the
+profits and gains of any business of insurance, including any such business carried on by
+a mutual insurance company or by a co-operative society, shall be computed as per the
+provisions of Schedule XIV.
+
+Insurance
+business.
+
+56. (1) Irrespective of anything to the contrary contained in this Act, the interest
+income in relation to bad or doubtful debts of a specified financial institution shall be
+chargeable to tax under the head “Profits and gains of business or profession” in the tax
+year in which such interest is—
+
+Special provision
+in case of interest
+income of
+specified
+financial
+institutions.
+
+(a) credited to the profit and loss account; or
+
+[Part II—
+
+(b) actually received,
+whichever is earlier.
+(2) For the purposes of this section,––
+(a) “specified financial institution” means––
+(i) a public financial institution; or
+(ii) a scheduled bank; or
+(iii) a co-operative bank, other than––
+(A) a primary agricultural credit society; or
+(B) a primary co-operative agricultural and rural development
+bank; or
+(iv) a State Financial Corporation; or
+(v) a State Industrial Investment Corporation; or
+(vi) any such class of non-banking financial companies, as may be
+notified by the Central Government;
+(b) “bad or doubtful debts” shall be such categories of debts, as may be
+prescribed, having regard to the guidelines issued in relation to such debts by the
+Reserve Bank of India.
+Revenue
+recognition for
+construction and
+service contracts.
+
+57. (1) The profits and gains arising from a construction contract or a contract
+for providing services, shall be determined on the basis of percentage of completion
+method, subject to provisions of sub-section (2), as per the income computation and
+disclosure standards notified under section 276(2).
+(2) For the purposes of sub-section (1), the profits and gains arising from a contract
+for providing services shall be determined—
+(a) on the basis of project completion method, if the duration of such contract
+is not more than ninety days;
+(b) on the basis of straight line method, if the contract involves indeterminate
+number of acts over a specified period of time.
+(3) For the purposes of percentage of completion method, project completion
+method or straight line method under this section,—
+(a) the contract revenue shall include retention money;
+(b) the contract costs shall not be reduced by any incidental income in the
+nature of interest, dividends or capital gains.
+
+Special provision
+for computing
+profits and gains of
+business or
+profession on
+presumptive basis
+in case of certain
+residents.
+
+58. (1) The provisions of sections 26 to 54, to the extent contrary to this section,
+shall not apply to the manner of computation of profits and gains of the specified business
+or profession in sub-section (2).
+(2) The profits and gains of any specified business or profession as
+mentioned in column B of the Table below, carried on by an assessee specified in
+column C of the said Table, having total turnover or gross receipts of business or
+profession during the tax year specified in column D and computed in the manner
+specified in column E thereof, shall be deemed to be the profits and gains of such
+business or profession chargeable to tax under the head “Profits and gains of
+business or profession”.
+
+Sl. No.
+
+Specified
+business or
+profession
+
+A
+1.
+
+B
+Any
+business other
+than
+the
+business
+specified
+against serial
+number 2.
+
+2.
+
+Business of
+plying, hiring
+or
+leasing
+goods
+carriage.
+
+Table
+Total turnover
+or, as the case
+may be, gross
+receipts
+of
+business
+or
+profession
+during tax year
+C
+D
+Eligible
+(a) Does not
+exceed
+two
+assessee.
+crore rupees; or
+(b) does not
+exceed
+three
+crore rupees,
+where
+the
+amount
+or
+aggregate
+of
+amounts
+received,
+in
+cash, does not
+exceed 5% of
+the
+total
+turnover
+or
+gross receipts.
+Assessee
+
+An
+assessee,
+who owns
+not
+more
+than
+ten
+goods
+carriages at
+any
+time
+during the
+tax year.
+
+Manner
+of
+computation
+
+E
+(A) The aggregate
+of––
+(i) 6% of total
+turnover or gross
+receipts which is
+received by specified
+banking or online
+mode during the tax
+year or before the
+due date specified in
+section 263(1) in
+respect of that tax
+year;
+(ii) 8% of total
+turnover or gross
+receipts as reduced
+by the turnover or
+gross
+receipts
+covered in (i); or
+(B) profit claimed
+to have been actually
+earned,
+whichever is higher.
+(A) The aggregate
+of income from goods
+carriage:—
+(i) being a heavy
+goods
+vehicle,
+calculated at the
+rate of ₹1000 per
+ton of gross vehicle
+weight or unladen
+weight, as the case
+may be, for each
+vehicle, for every
+month or part of a
+month
+during
+which such vehicle
+is owned by the
+assessee in the tax
+year;
+(ii) being a
+vehicle other than
+heavy
+goods
+vehicle, calculated
+at the
+
+(A)
+
+(B)
+
+(C)
+
+(D)
+
+[Part II—
+
+(E)
+rate of ₹7,500
+for each goods
+carriage
+for
+every month or
+part of a month
+during which the
+vehicle is owned
+by the assessee in
+the tax year; or
+(B)
+profit
+claimed to have been
+actually
+earned,
+whichever is higher.
+
+3.
+
+Specified
+profession
+as referred
+to in section
+62(4).
+
+Specified
+assessee.
+
+(a) Does
+not exceed fifty
+lakh rupees; or
+(b) does
+not
+exceed
+seventy-five
+lakh rupees,
+
+50% of the gross
+receipts or profit
+claimed to have been
+actually earned,
+whichever
+higher.
+
+is
+
+where
+the
+amount
+or
+aggregate
+of
+amounts
+received in cash
+does not exceed
+5% of the gross
+receipts.
+(3) Any assessee mentioned in column C of the Table in sub-section (2), who
+claims that––
+(a) the profits or gains actually earned from the specified business or
+profession are lower than the profits or gains computed in the manner
+mentioned in column E of the said Table; and
+(b) whose total income exceeds the maximum amount which is not
+chargeable to tax,
+shall be required to––
+(i) keep and maintain such books of account and other documents as
+required under section 62; and
+(ii) get the accounts audited and furnish a report of such audit as required
+under section 63.
+(4) Any loss, allowance or deduction allowable under the provisions of this Act, shall
+not be allowed against the income computed in the manner specified in sub-section (2).
+(5) For the purposes of sub-section (2) (Table: Sl. No. 2), where the assessee is a firm,
+the salary and interest paid to its partners shall be deducted from the income computed
+under sub-section (1) subject to the conditions and limits specified in section 35(e).
+
+(6) The written down value of any asset used for the purposes of specified business
+or profession shall be computed as if the assessee mentioned in column C of the Table in
+sub-section (2) had claimed and was actually allowed deduction in respect of depreciation
+thereon for each of the relevant tax years.
+(7) Where an eligible assessee declares profit for any tax year as per the provisions
+of sub-section (2) (Table: Sl. No. 1) and he declares profit for any of the five tax years
+succeeding such tax year in contravention of the provisions of sub-section (1), then he
+shall not be eligible to claim the benefit of the provisions of this section for five tax years
+subsequent to the tax year in which the profit has not been declared as per the provisions
+of the said sub-section.
+(8) Irrespective of anything contained in foregoing provision of this section, where
+provisions of sub-section (7) are applicable to an eligible assessee and his total income
+exceeds the maximum amount which is not chargeable to income-tax, he shall be required
+to keep and maintain such books of account and other documents as required under
+section 62 and get them audited and furnish a report of such audit as required under
+section 63.
+(9) For the purposes of sub-section (2) (Table: Sl. Nos. 1 and 3), the receipt of
+amount or aggregate of amounts by a cheque drawn on a bank or by a bank draft, which
+is not account payee, shall be deemed to be the receipt in cash.
+(10) The provisions of sections 62 and 63 shall not apply in so far as they relate to
+the business referred to in sub-section (2)(Table: Sl. No. 2) and in computing the monetary
+limits under those sections, the gross receipts or, as the case may be, the income from the
+said business shall be excluded.
+(11) For the purposes of this section,––
+(a) “eligible assessee” means an individual, a Hindu undivided family, or a
+firm other than a limited liability partnership, who is resident in India, and who––
+(i) has not claimed any deduction under section 144;
+(ii) has not claimed any deduction under Chapter VIII-C for the relevant
+tax year;
+(iii) does not carry on specified profession as defined in
+section 62(4);
+(iv) does not earn any income in the nature of commission or
+brokerage;
+(v) does not carry on any agency business;
+(b) “specified assessee” means an individual or a firm, other than a limited
+liability partnership, who is a resident in India;
+6 of 2009.
+
+(c) “limited liability partnership” shall have the same meaning as assigned to
+it in section 2(1)(n) of the Limited Liability Partnership Act, 2008;
+
+59 of 1988.
+
+(d) the expressions “goods carriage”, “gross vehicle weight” and “unladen
+weight” shall have the same meaning as respectively assigned to them in section 2
+of the Motor Vehicles Act, 1988;
+(e) “heavy goods vehicle” means any goods carriage, the gross vehicle weight
+of which exceeds 12,000 kilograms; and
+(f) an assessee, who is in possession of a goods carriage, whether taken on hire
+purchase or on instalments and for which the whole or part of the amount payable
+is still due, shall be deemed to be the owner of such goods carriage.
+
+Computation of
+royalty and fee
+for technical
+services in
+hands of nonresidents.
+
+[Part II—
+
+59. (1) Income in the nature of royalty or fees for technical services received
+by a specified assessee during a tax year, shall be computed under the head
+“Profits and gains of business or profession” under this Act, if the following
+conditions are satisfied:––
+(a) income is received from the Government or an Indian concern;
+(b) income is in pursuance to an agreement made by the specified
+assessee with the Government or the Indian concern;
+(c) the specified assessee carries on business in India through a
+permanent establishment, or performs professional services from a fixed
+place of profession, situated in India; and
+(d) the right, property or contract in respect of which the royalties or
+fees for technical services are paid is effectively connected with such
+permanent establishment or fixed place of profession.
+(2) No deduction shall be allowed against the income computed under
+sub-section (1) in respect of the following amounts:—
+(a) any expenditure or allowance which is not wholly and exclusively
+incurred for the business of such permanent establishment or fixed place of
+profession in India; or
+(b) amounts, if any, paid (otherwise than towards reimbursement of
+actual expenses) by the permanent establishment to its head office or to any
+of its other offices.
+(3) The provisions of section 61 in so far as it relates to business referred to
+in section 61(2) (Table: Sl. No. 5), shall not apply in respect of the income referred
+to in this section.
+(4) The specified assessee shall keep and maintain books of account and
+other documents as per the provisions of section 62, get his accounts audited on
+or before the specified date referred to in section 63 by an accountant, and furnish
+report of audit in the prescribed form, duly signed and verified by the accountant.
+(5) For the purposes of this section, the expression “specified assessee”
+means a non-resident (not being a company) or a foreign company.
+
+Deduction of
+head office
+expenditure in
+case of nonresidents.
+
+60. (1) Irrespective of anything to the contrary contained in sections 26 to 54, in
+the case of a non-resident assessee, deduction of head office expenditure incurred by
+such assessee as is attributable to his business or profession in India, shall be
+allowed in computing the income chargeable under the head “Profits and gains of
+business or profession” subject to provisions of sub-section (2).
+(2) The deduction allowable under sub-section (1) shall be restricted—
+(a) if the adjusted total income of the assessee is a loss, to an upper
+monetary limit of 5% of the average adjusted total income of the assessee; or
+(b) in any other case, to an upper monetary limit of 5% of the adjusted
+total income of the assessee.
+(3) For the purposes of this section,—
+(a) “adjusted total income” means the total income computed under this
+Act, without giving effect to the allowance referred to in this section or in
+section 33(11) or the deduction referred to in section 32(i)(A) or any loss
+carried forward under section 111(1) or 112(1) or 113(2) or 115(2) or the
+deductions under Chapter VIII;
+
+(b) “average adjusted total income” means,—
+(i) if the assessee is assessable for each of the three tax years
+immediately preceding the relevant tax year, the arithmetic mean of
+his adjusted total income over those three tax years;
+(ii) if the assessee is assessable only for two of the said three tax
+years, the arithmetic mean of his adjusted total income over those two
+tax years;
+(iii) if the assessee is assessable only for one of the said three tax
+years, his adjusted total income for that tax year;
+(c) “head office expenditure” means executive and general administration
+expenditure incurred by the assessee outside India, including expenditure
+incurred in respect of—
+(i) rent, rates, taxes, repairs or insurance of any premises outside
+India used for the business or profession;
+(ii) salary, wages, annuity, pension, fees, bonus, commission,
+gratuity, perquisites or profits in lieu of, or in addition to, salary,
+whether paid or allowed to any employee or other person employed
+in, or managing the affairs of, any office outside India;
+(iii) travelling by any employee or other person employed in, or
+managing the affairs of, any office outside India; and
+(iv) such other matters connected with executive and general
+administration, as may be prescribed.
+61. (1) The provisions of sections 26 to 54, to the extent contrary to this
+section, shall not apply to the manner of computation of profits and gains of the
+specified business in sub-section (2).
+(2) The profits and gains of any specified business as mentioned in
+column B of the Table below, carried on by a specified assessee as mentioned
+in column C of the said Table during a tax year, shall be computed in the manner
+specified in column D thereof, and shall be deemed to be the profits and gains
+of such business of such assessee chargeable to tax for the said tax year under
+the head “Profits and gains of business or profession”.
+Table
+Sl No.
+
+Specified business
+
+A
+
+B
+
+1.
+
+Business
+of
+operation of ships,
+other than cruise ships
+referred to in Serial
+number 2.
+
+Specified
+assessee
+
+Profits and gains of
+business or profession
+
+C
+Nonresident.
+
+D
+7.5% of (A+B),
+where,––
+A = sum on account of
+carriage of passengers,
+livestock, mail or goods
+shipped at any port in India,
+whether paid or payable, in
+or outside India, to the
+assessee or any other person
+on his behalf (including
+demurrage, handling or other
+similar charges);
+
+Special
+provision for
+computation of
+income on
+presumptive
+basis in respect
+of certain
+business
+activities of
+certain nonresidents.
+
+A
+
+B
+
+C
+
+[Part II—
+
+D
+B = sum on account of
+carriage of passengers,
+livestock, mail or goods
+shipped at any port outside
+India, whether received or
+deemed to be received in
+India, by the assessee or any
+other person on his behalf
+(including
+demurrage,
+handling or other similar
+charges).
+
+2.
+
+Business
+of
+operation of cruise
+ships (subject to
+the conditions as
+may
+be
+prescribed).
+
+Non-resident.
+
+20% of (A+B),
+where,––
+A = sum on account of
+carriage of passengers, paid
+or payable to the assessee or
+any other person on his
+behalf;
+B = sum on account of
+carriage
+of
+passengers
+received or deemed to be
+received by the assessee or
+any other person on his
+behalf.
+
+3.
+
+Business
+operation
+aircraft.
+
+of
+of
+
+4.
+
+Business of civil
+construction
+or
+erection or testing
+or commissioning,
+of
+plant
+or
+machinery,
+in
+connection with a
+turnkey
+power
+project, approved
+by the Central
+Government.
+
+Non-resident.
+
+Foreign
+company.
+
+5% of (A+B),
+where,––
+A = sum on account of
+carriage of passengers,
+livestock, mail or goods
+from any place in India, paid
+or payable (in or outside
+India) to the assessee or any
+other person on his behalf;
+B = sum on account of
+carriage of passengers,
+livestock, mail or goods
+from any place outside India,
+received or deemed to be
+received in India, by the
+assessee or any other person
+on his behalf.
+10% of the amount
+towards
+such
+civil
+construction,
+erection,
+testing, or commissioning,
+paid or payable, to the
+assessee or to any other
+person on his behalf,
+whether in or outside India.
+
+A
+
+B
+
+5.
+
+Business
+of
+providing services
+or
+facilities
+(including supply
+of
+plant
+and
+machinery on hire)
+for prospecting,
+extraction
+or
+production
+of
+mineral oils.
+
+C
+
+D
+
+Nonresident.
+
+10% of (A+B),
+
+where,––
+A = sum on account of
+business of providing services
+and facilities in connection
+with, or supply of plant and
+machinery on hire used, or to be
+used, in the prospecting for, or
+extraction or production of
+mineral oils in India, paid or
+payable (in or outside India), to
+the assessee or any other person
+on his behalf;
+B = sum on account of
+business of providing services
+and facilities in connection
+with, or supply of plant and
+machinery on hire used, or to be
+used, in the prospecting for, or
+extraction or production of
+mineral oils outside India,
+received or deemed to be
+received in India, by the
+assessee or any other person on
+his behalf.
+
+6.
+
+Business
+of
+providing services
+or technology in
+India, for the
+purposes of setting
+up an electronics
+manufacturing
+facility
+or
+in
+connection with
+manufacturing or
+producing
+electronic goods,
+article or thing in
+India to a resident
+company.
+
+Nonresident.
+
+25% of (A+B),
+where,––
+A = the amount paid or
+payable to the non-resident
+assessee or to any person on his
+behalf on account of providing
+services or technology;
+B = the amount received or
+deemed to be received by the
+non-resident assessee or on
+behalf of non-resident assessee
+on account of providing
+services or technology.
+
+(3) For the purposes of sub-section (2) (Table: Sl. Nos. 4 and 5) the
+specified assessee may claim that the profits actually earned from the specified
+business are lower than the business profits computed under sub-section (2),
+if,––
+(a) he keeps and maintains such books of account and other documents
+as required under section 62; and
+(b) gets his accounts audited and furnish a report of such audit as
+required under section 63.
+(4) Any loss, allowance or deduction allowable under the provisions of this
+Act shall not be allowed against the income computed in the manner specified in
+sub-section (2).
+
+[Part II—
+
+(5) The written down value of any asset used for the purposes of specified
+business or profession shall be computed, as if the assessee mentioned in
+column C of the Table in sub-section (2) had claimed and was actually allowed
+depreciation thereon for each of the relevant tax years.
+(6) For the purposes of sub-section (2) (Table: Sl. No. 5) the provisions of
+this section shall not apply where the provisions of section 54 or 59 or 207 or 527
+apply for the purposes of computing profits and gains or any other income referred
+to in the said sections.
+(7) For the purposes of sub-section (2) (Table: Sl. No. 5), “plant” includes
+ships, aircrafts, vehicles, drilling units, scientific apparatuses and equipments used
+for the purposes of the specified business.
+(8) For the purposes of sub-section (2) (Table: Sl. No. 6), resident company
+shall satisfy the following:—
+(a) it is establishing or operating electronics manufacturing facility or
+a connected facility for manufacturing or producing electronic goods, article
+or thing in India, under a scheme notified by the Central Government in the
+Ministry of Electronics and Information Technology; and
+(b) it satisfies the conditions as may be prescribed in this behalf.
+(9) The provisions of sections 59 and 207 shall not apply to amounts referred
+to in sub-section (2) (Table: Sl. No. 6).
+Maintenance of
+books of
+account.
+
+62. (1) (a) Any person carrying on specified profession; or
+(b) any person carrying on, business; or any profession [not being a
+profession referred to in clause (a)] and satisfying the conditions referred to in
+sub-section (2),
+shall keep and maintain such books of account and other documents to enable the
+Assessing Officer to compute his total income under this Act.
+(2) The conditions in respect of persons referred to in sub-section (1)(b) shall
+be the following:––
+(a) where the income from business or profession exceeds ₹ 120000 or its total
+sales, turnover or gross receipts from such business or profession exceeds ten lakh
+rupees in any one of the three years immediately preceding the tax year; or
+(b) where business or profession is newly set up in the tax year, the
+income from business or profession is likely to exceed ₹ 120000 or its total
+sales, turnover or gross receipts from such business or profession is likely to
+exceed ten lakh rupees during such tax year; or
+(c) where during the tax year, the assessee referred to in section 58(2) or
+61(2) (Table: Sl. Nos. 4 and 5), has claimed income from business or profession
+to be lower than the deemed profits as referred to in section 58(2) or section
+61(2); or
+(d) in case of an individual or Hindu undivided family, clauses (a) and
+(b) shall be modified to the extent of income from such business or
+profession exceeding ₹ 250000 and its total sales, turnover or gross receipts
+from such business or profession exceeding twenty-five lakh rupees.
+(3) For the purposes of this section, the Board may prescribe––
+(a) the books of account and other documents (including inventories,
+wherever necessary) to be kept and maintained;
+(b) particulars to be contained therein;
+(c) the form, manner and place at which they shall be kept and
+maintained; and
+
+(d) the period for which such books of account and other documents
+are to be retained.
+(4) For the purposes of this section, the expression “specified profession”
+means––
+(a) legal, medical, engineering, architectural, accountancy, technical
+consultancy, interior decoration, information technology or company secretary; or
+(b) any other profession, as may be notified by the Board in this behalf.
+63. (1) Every person, carrying on the business or profession fulfilling any of
+the conditions specified in column B of the Table below, shall get his accounts of
+the tax year audited by an accountant, before the specified date.
+Table
+Sl. No.
+Conditions for getting books of account audited
+A
+B
+1.
+Every person––
+(a) carrying on business shall, if his total sales, turnover or gross
+receipts, as the case may be, in business exceed or exceeds one crore
+rupees in any tax year, subject to the provisions of clause (b);
+(b) In case of a person whose—
+(i) aggregate of all amounts received including amount
+received for sales, turnover or gross receipts during the tax year,
+in cash, does not exceed 5% of the said amount; and
+(ii) aggregate of all payments made including amount
+incurred for expenditure, in cash, during the previous year
+does not exceed 5% of the said payment,
+clause (a) shall have effect as if for the words “one crore rupees”,
+the words “ten crore rupees” had been substituted;
+(c) carrying on profession shall, if his gross receipts in profession
+exceed fifty lakh rupees in any previous year.
+2.
+If the person is carrying on business or profession, referred to in
+section 58(2) or 61(2) (Table: Sl. No. 4 and 5) and the profits and
+gains from such business or profession are claimed to be lower than
+the deemed profits as referred to in the said sections.
+(2) The provisions of this section shall not apply where profits and gains of
+business or profession, declared by the assessee are as per section 58(2) or 61(2).
+(3) The assessee shall furnish by the specified date, the report of such audit
+in such form, duly signed and verified by the accountant and setting forth such
+particulars, as may be prescribed.
+(4) Where a person is required, by or under any other law, to get his accounts
+audited, then it shall be sufficient compliance of this section, if such person––
+(a) gets the accounts of such business or profession audited under such
+law before the specified date; and
+(b) furnishes by that specified date the report of such audit along with
+the report of the accountant in the form as may be prescribed.
+(5) For the purposes of this section,—
+(a) “specified date” in relation to the accounts of the assessee of the
+tax year, means the date one month prior to the due date for furnishing the
+return of income under section 263(1).
+(b) the payment or receipt, as the case may be, by a cheque drawn on
+a bank or by a bank draft, which is not account payee, shall be deemed to be
+the payment or receipt, as the case may be, in cash.
+
+Tax audit.
+
+Special
+provision for
+computing
+deductions in
+case of business
+reorganisation
+of co-operative
+banks.
+
+[Part II—
+
+64. (1) The deduction under section 33 or 44 or 52(1) (Table: Sl. No. 1 or 2)
+shall, in a case where business reorganisation of a co-operative bank has taken
+place during the tax year, be allowed as per provisions of this section.
+(2) The amount of deduction allowable to the predecessor co-operative bank
+or to the successor co-operative bank or to the converted banking company under
+section 33 or 44 or 52(1) (Table: Sl. No. 1 or 2) shall be determined as per the
+formula—
+(i) for predecessor co-operative bank:—
+A×B
+C
+(ii) for successor co-operative bank or converted banking company:—
+A×D
+C
+where,—
+A = the amount of deduction allowable to the predecessor
+co-operative bank, if the business reorganisation had not taken place;
+B = the number of days comprised in the period beginning with the 1st
+day of the tax year and ending on the day immediately preceding the date of
+business reorganisation; and
+C = the total number of days in the tax year in which the business
+reorganisation has taken place.
+D = the number of days comprised in the period beginning with the
+date of business reorganisation and ending on the last day of the tax year.
+(3) The provisions of section 44 or 52(1) (Table: Sl. No. 1 or 2) shall, in a case
+where an undertaking of the predecessor co-operative bank entitled to the
+deduction under the said section is transferred before the expiry of the period
+specified therein to a successor co-operative bank or to a converted banking
+company on account of business reorganisation, apply to the successor
+co-operative bank or to the converted banking company in the tax years
+subsequent to the year of business reorganisation as they would have applied to
+the predecessor co-operative bank, as if the business reorganisation had not taken
+place.
+
+Interpretation
+for purposes of
+section 64
+
+65. For the purposes of section 64,––
+(a) “amalgamation” means the merger of an amalgamating
+co-operative bank with an amalgamated co-operative bank, if—
+(i) all the assets and liabilities of the amalgamating co-operative
+bank or banks immediately before the merger (other than the assets
+transferred, by sale or distribution on winding up, to the amalgamated
+co-operative bank) become the assets and liabilities of the
+amalgamated co-operative bank;
+(ii) the members holding 75% or more voting rights in the
+amalgamating co-operative bank become members of the
+amalgamated co-operative bank; and
+(iii) the shareholders holding 75% or more in value of the shares
+in the amalgamating co-operative bank (other than the shares held by
+
+the amalgamated co-operative bank or its nominee or its subsidiary,
+immediately before the merger) become shareholders of the
+amalgamated co-operative bank;
+(b) “amalgamating co-operative bank” means—
+(i) a co-operative bank which merges with another co-operative
+bank; or
+bank;
+
+(ii) every co-operative bank merging to form a new co-operative
+
+(c) “amalgamated co-operative bank” means—
+(i) a co-operative bank with which one or more amalgamating
+co-operative banks merge; or
+(ii) a co-operative bank formed as a result of merger of two or
+more amalgamating co-operative banks;
+(d) “business reorganisation” means reorganisation of business
+involving the amalgamation or demerger of a co-operative bank or
+conversion of a primary co-operative bank;
+(e) “conversion” means transition of a primary co-operative bank to a
+banking company under the scheme of the Reserve Bank of India as may be
+notified vide its circular number DCBR. CO. LS. PCB. Cir. No.
+5/07.01.000/2018-19, dated 27th September, 2018;
+(f) “converted banking company” means a banking company formed
+as a result of conversion from primary co-operative bank;
+(g) “demerger” means the transfer by a demerged co-operative bank
+of one or more of its undertakings to any resulting co-operative bank, in
+such manner that—
+(i) all the assets and liabilities of the undertaking or undertakings
+immediately before the transfer become the assets and liabilities of the
+resulting co-operative bank;
+(ii) the assets and the liabilities are transferred to the resulting
+co-operative bank at values (other than change in the value of assets
+consequent to their revaluation) appearing in its books of account
+immediately before the transfer;
+(iii) the resulting co-operative bank issues, in consideration of
+the transfer, its membership to the members of the demerged
+co-operative bank on a proportionate basis;
+(iv) the shareholders holding 75% or more in value of the shares
+in the demerged co-operative bank (other than shares already held by
+the resulting bank or its nominee or its subsidiary immediately before
+the transfer), become shareholders of the resulting co-operative bank,
+otherwise than as a result of the acquisition of the assets of the
+demerged co-operative bank or any undertaking thereof by the
+resulting co-operative bank;
+(v) the transfer of the undertaking is on a going concern
+basis; and
+(vi) the transfer is as per the conditions specified by the Central
+Government, by notification, having regard to the necessity to ensure
+that the transfer is for genuine business purposes;
+
+[Part II—
+
+(h) “demerged co-operative bank” means the co-operative bank whose
+undertaking is transferred, pursuant to a demerger, to a resulting bank;
+(i) “predecessor co-operative bank” means the amalgamating
+co-operative bank or the demerged co-operative bank, or the primary
+co-operative bank, which has been succeeded as a result of conversion;
+(j) “primary co-operative bank” shall have the meaning assigned to it in
+clause (ccv) of section 5 of the Banking Regulation Act, 1949;

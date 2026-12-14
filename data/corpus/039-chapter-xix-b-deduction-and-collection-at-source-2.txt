@@ -1,0 +1,668 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XIX — Collection And Recovery Of Tax — Part B. Deduction and collection at source (segment 2/2)
+
+Provisions
+
+Person
+
+Person not to be included
+
+A
+
+B
+
+C
+
+D
+
+1.
+
+Purchase of
+goods referred
+to in section
+393(1) [Table:
+Sl. No. 8(ii)].
+
+A person whose
+total sales, gross
+receipts or turnover
+from the business
+carried on by him
+exceed ten crore
+rupees during the
+tax
+year
+immediately
+preceding the tax
+year in which the
+purchase of goods
+is carried out.
+
+Any person, as the Central
+Government may notify for
+this purpose, subject to
+conditions as may be
+specified therein.
+
+2.
+
+Sale of goods
+referred to in
+section 394(1)
+(Table: Sl. Nos.
+1 to 5).
+
+A person who
+obtains in any sale,
+by way of auction,
+tender or any other
+mode, goods of the
+nature
+specified
+in section 394(1)
+(Table: Sl. Nos. 1
+to 5), or the right to
+receive any such
+goods
+
+(a) A public
+company; or
+
+sector
+
+(b) the Central or a State
+Government, and an embassy,
+a High Commission, legation,
+commission, consulate and the
+trade representation, of a
+foreign State; or
+(c) a club; or
+
+A
+
+B
+
+C
+
+[Part II—
+
+D
+(d) a buyer in the retail sale
+of such goods purchased by
+him for personal consumption.
+
+3.
+
+Sale
+of
+motor vehicle
+or any other
+goods referred
+to in section
+394(1) (Table:
+Sl. No. 6).
+
+A person who
+(a) A person as specified in
+obtains in any sale, Sl. No. 2.D(b); or
+goods of the nature
+(b) a local authority as
+specified in section
+defined
+at Schedule III (Table:
+394(1) (Table: Sl.
+Sl.
+No.
+22);
+or
+No. 6).
+(c)
+a
+public
+sector
+company which is engaged
+in the business of carrying
+passengers.
+
+4.
+
+Remittance
+under
+Liberalised
+Remittance
+Scheme
+referred to in
+section 394(1)
+(Table: Sl. No. 7).
+
+A
+person
+(a) A person as per Sl. No.
+remitting
+amount 2.D(a) or Sl. No. 3.D(b);
+under the Liberalised
+(b) Any other person as the
+Remittance Scheme
+Central
+Government may
+of Reserve Bank of
+notify
+for
+this
+purpose subject
+India.
+to such conditions as may be
+specified therein.
+
+5.
+
+Sale
+of
+overseas
+tour
+programme
+package referred
+to in section
+394(1) (Table:
+Sl. No. 8).
+
+A person who
+purchases overseas
+tour
+programme
+package.
+
+A
+person
+Sl. No. 4.D.
+
+as
+
+per
+
+(7) “commission or brokerage” includes any payment received or receivable,
+directly or indirectly, by a person acting on behalf of another person,––
+(a) for services rendered (not being professional services); or
+(b) for any services in the course of buying or selling of goods; or
+(c) in relation to any transaction relating to any asset, valuable article or
+thing, not being securities;
+(8) “computer resource”, “internet” and “online game” shall have the
+meanings respectively assigned to them in section 194(2);
+(9) “consideration for transfer of any immovable property” shall include all
+charges of the nature of,—
+(a) club membership fee; or
+(b) car parking fee; or
+(c) electricity or water facility fee; or
+(d) maintenance fee; or
+(e) advance fee;
+
+(f) or any other charges of similar nature, which are incidental to transfer
+of the immovable property;
+(10) “contract” shall include sub-contract;
+(11) “designated person”, for the purposes of section 393(1) [Table: Sl.
+No. 6 (i)], means—
+(a) the Central Government or any State Government; or
+(b) any local authority; or
+(c) any corporation established by or under a Central Act or State Act or
+Provincial Act; or
+(d) any company; or
+(e) any co-operative society; or
+(f) any authority, constituted in India by or under any law, engaged either
+for the purpose of dealing with and satisfying the need for housing
+accommodation or for the purpose of planning, development or improvement
+of cities, towns and villages, or for both; or
+21 of 1860.
+
+(g) any society registered under the Societies Registration Act, 1860 or
+under any law corresponding to that Act in force in any part of India; or
+(h) any trust; or
+
+3 of 1956.
+
+(i) any University established or incorporated by or under a Central Act
+or State Act or Provincial Act and an institution declared to be a university
+under section 3 of the University Grants Commission Act, 1956; or
+(j) any Government of a foreign State or a foreign enterprise or any
+association or body established outside India; or
+(k) any firm; or
+(l) any person, being an individual or a Hindu undivided family or an
+association of persons or a body of individuals, if such person,—
+(i) does not fall under any of the preceding sub-clauses; and
+(ii) has total sales, gross receipts or turnover from business or
+profession carried on by him exceeding one crore rupees in case of
+business or fifty lakh rupees in case of profession during the tax year
+immediately preceding the tax year in which such sum is credited or paid
+to the account of the contractor;
+(12) “electronic commerce” means the supply of goods or services, or both,
+including digital products, over digital or electronic network;
+(13) “e-commerce operator” means a person who owns, operates or manages
+digital or electronic facility or platform for electronic commerce;
+(14) “e-commerce participant” means a person resident in India selling goods
+or providing services, or both, including digital products, through digital or
+electronic facility or platform for electronic commerce;
+(15) “fees for technical services” shall have the meaning as assigned to it in
+section 9(7)(b);
+(16) “foreign exchange asset” means any specified asset which the assessee
+has acquired or purchased with, or subscribed to in, convertible foreign exchange;
+
+[Part II—
+
+(17) “Foreign Institutional Investor” shall have the meaning as assigned to it
+in section 210(6)(a);
+(18) “goods carriage” shall have the meaning as assigned to it in
+section 58(11)(d);
+(19) “immovable property” means any land (other than agricultural land) or
+any building or part of a building;
+(20) “investor” shall have the meaning assigned to it in section 221(6)(a),
+for the purposes of section 393(1) [Table: Sl. No. 4(iv)] and section 393(2)
+(Table: Sl. No. 9);
+(21) “licensee or lessee” means any person, other than a public sector
+company, who has been granted a lease or a licence or entered into a contract or
+otherwise received any right or interest either in whole or in part in any parking lot
+or toll plaza or mine or quarry, from the licensor or lessor for the use of parking lot
+or toll plaza or mine or quarry for the purposes of business;
+(22) “licensor or lessor” means any person who grants a lease or a licence or
+enters into a contract or otherwise transfers any right or interest either in whole or
+in part in any parking lot or toll plaza or mine or quarry, to another person, other
+than a public sector company for the use of such parking lot or toll plaza or mine or
+quarry for the purposes of business;
+(23) “non-resident Indian” shall have the meaning assigned to it in
+section 212(d);
+(24) “Offshore Banking Unit” shall have the same meaning as assigned to it
+in section 2(u) of the Special Economic Zones Act, 2005;
+(25) “online gaming intermediary” means an intermediary who offers one or
+more online games;
+(26) “overseas tour programme package” means any tour package which
+offers visit to any country or territory outside India and includes expenses for travel
+or hotel stay or boarding or lodging or any other expenditure of similar nature or in
+relation thereto;
+(27) “person responsible for paying” means—
+(a) in the case of payments of income chargeable under the head “Salaries”,
+other than payments by the Central Government or the State Government––
+(i) the employer himself; or
+(ii) if the employer is a company, the company itself, including the
+principal officer thereof;
+(b) in the case of payments of income chargeable under the head
+“Interest on securities”, other than payments made by or on behalf of the
+Central Government or State Government, local authority, corporation or
+company, including the principal officer thereof;
+(c) in the case of any sum payable to a non-resident Indian, being any
+sum representing consideration for the transfer by him of any foreign
+exchange asset, which is not a short-term capital asset, the authorised person
+responsible––
+
+28 of 2005.
+
+(i) for remitting such sum to the non-resident Indian; or
+
+42 of 1999.
+
+(ii) for crediting such sum to his Non-resident (External) Account
+maintained as per the provisions of the Foreign Exchange Management
+Act, 1999, and any rules made thereunder;
+(d) in the case of furnishing of information relating to payment to a
+non-resident, not being a company, or to a foreign company, of any sum,
+whether or not chargeable under the provisions of this Act––
+(i) the payer himself; or
+(ii) if the payer is a company, the company itself including the
+principal officer thereof;
+(e) in the case of credit, or, as the case may be, payment of any other
+sum chargeable under the provisions of this Act––
+(i) the payer himself; or
+(ii) if the payer is a company, the company itself including the
+principal officer thereof;
+(f) in the case of credit, or as the case may be, payment of any sum
+chargeable under the provisions of this Act made by or on behalf of the Central
+Government or the State Government––
+(i) the drawing and disbursing officer; or
+(ii) any other person, by whatever name called,
+responsible for crediting, or paying such sum;
+(g) in the case of a person not resident in India––
+(i) the person himself; or
+(ii) any person authorised by such person; or
+(iii) the agent of such person in India including any person treated
+as an agent under section 306;
+(28) “professional services” means services rendered by a person in the course
+of carrying on legal, medical, engineering or architectural profession or the
+profession of accountancy or technical consultancy or interior decoration or
+advertising or such other profession as may be notified by the Board for the purposes
+of this section, or of section 62;
+(29) “rent” means any payment, by whatever name called, under any lease,
+sub-lease, tenancy or any other agreement or arrangement for the use of (either
+separately or together) any—
+(a) land; or
+(b) building (including factory building); or
+(c) land appurtenant to a building (including factory building); or
+(d) machinery; or
+(e) plant; or
+
+[Part II—
+
+(f) equipment; or
+(g) furniture; or
+(h) fittings,
+whether or not any or all of the above are owned by the payee, and for the purposes
+of section 393(1) [Table: Sl. No. 2(i)], only the payment with reference to assets
+mentioned in sub-clauses (a), (b) and (c) shall be treated as rent;
+(30) “royalty” shall have the meaning assigned to it in section 9(6)(b);
+(31) “scrap” means waste and scrap from the manufacture or mechanical
+working of materials which is definitely not usable as such because of breakage,
+cutting up, wear and other reasons;
+(32) “securities” shall have the same meaning as assigned to it in section 2(h)
+of the Securities Contracts (Regulation) Act, 1956;
+
+42 of 1956.
+
+(33) “seller” means––
+(a) for the purposes of section 394(1) (Table: Sl. Nos. 1 to 6),—
+(i) the Central Government; or
+(ii) a State Government; or
+(iii) any local authority or corporation or authority established by
+or under a Central Act or State Act or Provincial Act; or
+(iv) any company or firm or co-operative society; or
+(v) an individual or a Hindu undivided family, whose total sales,
+gross receipts or turnover from the business or profession carried on by
+him exceed one crore rupees in case of business or fifty lakh rupees in
+case of profession during the tax year immediately preceding the tax year
+in which the goods of the nature specified in such serial numbers are
+sold;
+(b) for the purposes of section 394(1) (Table: Sl. No. 8), a person who
+sells overseas tour program package;
+(34) “services” for the purposes of section 393(1) [Table: Sl. No. 8(v)],
+includes “fees for technical services” and fees for “professional services”, as defined
+in this section;
+(35) “specified bank” means a banking company as the Central Government
+may, by notification, specify;
+(36) “specified company” means for the purposes of sections 393(1) [Table:
+Sl. No. 4(i)] and 393(2) (Table: Sl. No. 10), a company as referred to in section 2(h)
+of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002;
+(37) “specified person” means––
+(a) any person, not being an individual or Hindu undivided family; or
+(b) an individual or a Hindu undivided family, whose total sales, gross
+receipts or turnover from the business or profession carried on by him exceed
+one crore rupees in case of business or fifty lakh rupees in case of profession
+during the tax year immediately preceding the tax year in which such income
+or sum is credited or paid;
+
+58 of 2002.
+
+(38) “special purpose vehicle” shall have the meaning in Schedule V (Note 2);
+(39) “specified senior citizen” means an individual, being a resident in India—
+(a) who is of the age of seventy-five years or more at any time during
+the tax year;
+(b) who is having pension income and no other income except the interest
+received or receivable from any account maintained by such individual in the
+same specified bank in which he is receiving his pension income; and
+(c) has furnished a declaration to the specified bank containing
+particulars, in such form and verified in such manner as may be prescribed;
+58 of 2002.
+
+(40) “specified undertaking” shall have the same meaning as assigned to it in
+section 2(i) of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002;
+(41) “time deposits” means deposits (including recurring deposits) repayable
+on the expiry of fixed periods;
+(42) “unit” for the purposes of section 393(1) [Table: Sl. No. 4(iii)] and
+section 393(2) (Table: Sl. No. 8) shall have the meaning assigned to it in section
+224(10)(c);
+
+58 of 2002.
+
+3 of 1956.
+
+(43) “Unit Trust of India” means the Unit Trust of India as referred to in the
+Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002;
+(44) “University”, referred in section 392(4), means a University established
+or incorporated by or under a Central, State or Provincial Act, and includes an
+institution declared under section 3 of the University Grants Commission Act, 1956,
+to be a University for the purposes of that Act;
+(45) “user” means any person who accesses or avails any computer resource
+of an online gaming intermediary;
+(46) “user account” means account of a user registered with an online gaming
+intermediary;
+(47) “work” shall include—
+(a) advertising;
+(b) broadcasting and telecasting including production of programmes for
+such broadcasting or telecasting;
+(c) carriage of goods or passengers by any mode of transport other than
+by railways;
+(d) catering;
+(e) manufacturing or supplying a product according to the requirement
+or specification of a customer by using material purchased from––
+(i) such customer; or
+(ii) its associate, being a person placed similarly in relation to such
+customer as is the person placed in relation to the assessee under the
+provisions contained in section 36(3),
+but does not include—
+(A) manufacturing or supplying a product according to the requirement
+or specification of a customer by using material purchased from a person,
+other than such customer or associate of such customer; or
+
+[Part II—
+
+(B) any sum referred to in section 393(1) [Table: Sl. No. 6(iii)].
+C.––Advance payment of tax
+Liability for
+payment of
+advance tax.
+
+403. (1) Advance tax shall be payable during any Financial year in respect of
+the current income of the assessee, as per the provisions of this Part.
+(2) For the purposes of this Part, “current income” of a tax year means the total
+income of the assessee which would be chargeable to tax for such tax year.
+(3) The provisions of sub-section (1) shall not apply to an individual resident
+in India, who––
+(a) does not have any income chargeable under the head “Profits and
+gains of business or profession”; and
+(b) is of the age of sixty years or more at any time during the tax year.
+
+Conditions of
+liability to pay
+advance tax.
+
+404. Advance tax shall be payable by the assessee during a Financial year,
+where the amount of such tax payable during that year, as computed under this Part,
+is ₹10000 or more.
+
+Computation of
+advance tax.
+
+405. (1) The amount of advance tax payable by an assessee under section 404,
+on his own accord under section 406, or in pursuance of an order of an Assessing
+Officer under section 407, in the Financial year shall, subject to the provisions of
+sub-section (2), be computed as under––
+A = B-C
+where,––
+A = the amount of advance tax payable in a Financial year;
+B = income-tax on the specified sum calculated at the rates in force
+in the Financial year, where “specified sum” shall have the meaning
+assigned to it in section 406 or 407;
+C = amount of income-tax which would be deductible or
+collectible at source during the said Financial year under any provision
+of this Act from any income subject to the following:––
+(a) such income is computed before allowing any deduction
+admissible under this Act and has been taken into account in
+computing the specified sum; and
+(b) (i) the person responsible for deducting tax has paid or
+credited such income after deduction of tax; or
+(ii) the person responsible for collecting tax has received or
+debited such income after collection of tax.
+(2) In the case of any class of assessees, where the Finance Act of the relevant
+year provides that, net agricultural income shall be taken into account for the
+purposes of computing advance tax, then,––
+(a) for the purposes of order as mentioned in section 407(1) and (4), the
+net agricultural income shall be the amount that has been taken into account
+for the purposes of charging income-tax on the specified sum as mentioned in
+sub-sections (3) and (6) of the said section; or
+(b) in any other situation, the net agricultural income as estimated by the
+assessee for the tax year.
+
+406. (1) Every person, who is liable to pay advance tax under
+section 404 (whether or not he has been previously assessed by way of
+regular assessment) shall, on his own accord, pay advance tax on the
+specified sum, calculated in the manner laid down in section 405, at the
+appropriate percentage, on or before the due date of each instalment, as specified
+in section 408.
+
+Payment of
+advance tax by
+assessee on his
+own accord.
+
+(2) A person who pays any instalment or instalments of advance tax under
+sub-section (1), may increase or reduce the amount of advance tax tax payable in
+the remaining instalment or instalments to accord with specified sum and the
+advance tax payable thereon, and make payment of the said tax in the remaining
+instalment or instalments accordingly.
+(3) For the purposes of this section, the expression “specified sum” means
+current income as estimated by the assessee.
+407. (1) Where a person has already been assessed for the total income of any
+tax year by way of regular assessment and the Assessing Officer is of the opinion
+that such person is liable to pay advance tax, he may require such person to pay
+advance tax on the specified sum, calculated in the manner laid down in
+section 405, by an order in writing, specifying the instalment or instalments in which
+such tax is to be paid, on or before the due date of each instalment specified in
+section 408.
+(2) The order referred to in sub-section (1) may be passed at any time during
+the Financial year but not later than the last day of February of such Financial year
+and it shall be followed by issuance of notice of demand under section 289.
+(3) In sub-section (1), “specified sum” means a sum, being higher of,––
+(a) the total income of the latest tax year in respect of which the assessee
+has been assessed by way of regular assessment; or
+(b) total income returned by the assessee in any return of income
+furnished by him for any subsequent tax year.
+(4) If after making of an order by the Assesing Officer under sub-section (1),—
+(a) a return of income is furnished by the assessee, under section 263 or
+in response to a notice under section 268; or
+(b) a regular assessment of the income is made in respect of a tax year,
+later than the assessment referred to in sub-section (1),
+the Assessing Officer may amend the order referred to in sub-section (1), and may
+require such assessee to pay advance tax on the specified sum, calculated in the
+manner laid down in section 405, on or before the due date of each instalment
+specified in section 408.
+(5) The order referred to in sub-section (4) may be passed at any time before
+the 1st March of that tax year and it shall be followed by issuance of a demand notice
+under section 289.
+(6) In sub-section (4), “specified sum” means the total income declared in the
+return of income or computed in regular assessment mentioned in sub-section (4)(a)
+and (b), respectively.
+(7) If the notice of demand issued under section 289, as referred in
+sub-sections (2) and (5), is served after any of the due dates specified in
+section 408, the appropriate part or, the whole of the amount of the advance tax
+specified in such notice, shall be payable on or before each of the due date falling
+after the date of service of the notice of demand.
+
+Payment of
+advance tax by
+assessee in
+pursuance of
+order of
+Assessing
+Officer.
+
+[Part II—
+
+(8) Where a person, who is served with an order referred to in sub-section (1)
+or (4), estimates the advance tax payable on his current income to be lower than the
+amount of advance tax specified in the said order, then, he may send an intimation
+in the prescribed form to the Assessing Officer to that effect, and pay such advance
+tax on the current income, calculated in the manner laid down in section 405 as
+accords with his estimate, at an appropriate percentage thereof on or before the due
+date of each instalment specified in section 408 falling after the date of such
+intimation.
+(9) Where a person, who is served with an order referred to in sub-section (1)
+or (4), estimates that advance tax payable on his current income would exceed the
+amount of advance tax specified in such order or intimated by him under
+sub-section (8), he shall pay such advance tax on the current income, calculated in
+the manner laid down in section 405 at the appropriate part or whole of such higher
+amount of advance tax as accords with his estimate, on or before the due date of the
+last instalment specified in section 408.
+Instalments of
+advance tax and
+due dates.
+
+408. (1) All the assessees who are liable to pay advance tax, other than the
+assessee referred to in sub-section (2), shall pay the same on the current income
+calculated in the manner laid down in section 405 in four instalments during each
+financial year and the due date of each instalment and the amount of such instalment
+shall be as specified in the Table below.
+Table
+Sl. No.
+
+Due date of
+instalment
+
+Amount payable
+
+A
+
+B
+
+C
+
+1.
+
+On or before
+the 15th June.
+
+2.
+
+On
+or
+before the 15th
+September.
+
+Not less than 45% of such advance tax, as
+reduced by the amount, if any, paid in the earlier
+instalment.
+
+3.
+
+On
+or
+before the 15th
+December.
+
+Not less than 75% of such advance tax, as
+reduced by the amount or amounts, if any, paid in
+the earlier instalment or instalments.
+
+4.
+
+On or before
+the 15th March.
+
+The whole amount of such advance tax, as
+reduced by the amount or amounts, if any, paid in
+the earlier instalment or instalments.
+
+Not less than 15% of such advance tax.
+
+(2) An assessee, who declares profits and gains as per the provisions of
+section 58(2) (Table: Sl. No. 1 or 3), shall pay the whole amount of advance tax on
+the current income, calculated in the manner laid down in section 405 during each
+financial year, on or before the 15th March.
+(3) Any amount paid by way of advance tax on or before the 31st March, shall
+be treated as advance tax paid during the financial year ending on that day for all
+the purposes of this Act.
+When assessee is
+deemed to be in
+default.
+
+409. A person shall be deemed to be an assessee in default, if such person—
+(a) does not pay on the date specified in section 408, any instalment of
+the advance tax that he is required to pay by an order of the Assessing Officer
+under section 407(1) and (4); or
+
+(b) does not send to the Assessing Officer an intimation under
+section 407(8) on or before the date on which any such instalment as is not
+paid becomes due; or
+(c) does not pay on the basis of his estimate of his current income, the
+advance tax payable by him under section 407(9),
+in respect of such instalment or instalments.
+410. Any sum, other than a penalty or interest, paid by or recovered from an
+assessee as advance tax in pursuance of this Part shall be treated as a payment of tax
+in respect of the income of the tax year in which it was payable, and credit therefor
+shall be given to such assessee in the regular assessment.
+
+Credit for
+advance tax.

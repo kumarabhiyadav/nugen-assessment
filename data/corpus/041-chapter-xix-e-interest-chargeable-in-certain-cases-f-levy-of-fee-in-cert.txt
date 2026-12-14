@@ -1,0 +1,583 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XIX — Collection And Recovery Of Tax — Part E. Interest chargeable in certain cases + F. LEVY OF FEE IN CERTAIN CASES
+
+E.—Interest chargeable in certain cases
+423. (1) Where the return of income for any tax year is furnished after the due
+date or is not furnished, the assessee shall be liable to pay simple interest as per the
+following formula:—
+I = 1% x A x T
+where,—
+I = the interest payable;
+A = the amount of tax on which interest is payable, as specified in
+sub-section (2);
+T = number of months comprised in the period commencing on the
+date immediately following the starting date and ending on the end date,
+both specified in sub-section (2).
+(2) For sub-section (1), in respect of the circumstances specified in column B
+of the Table below, the starting date shall be the date specified in column C, the
+ending date shall be the date as specified in column D and the amount of tax on
+which interest is payable is specified in column E.
+Table
+Sl. No.
+
+Circumstances
+
+Starting
+date
+
+Ending date
+
+The amount of tax on
+which interest is
+payable
+
+A
+
+B
+
+C
+
+D
+
+E
+
+1.
+
+Where the return is
+furnished
+under
+section 263(1), (4) or
+(6) or in response to a
+notice under section
+268(1) after the due
+date.
+
+Due
+date for
+furnishing
+the return
+of income
+under
+section
+263(1).
+
+Date of
+(a) Where a
+furnishing of regular assessment
+is not made, tax on
+the return.
+the total income as
+determined under
+section 270(1) as
+reduced by tax paid;
+
+Interest for
+defaults in
+furnishing return
+of income.
+
+A
+
+B
+
+C
+
+D
+
+[Part II—
+
+E
+(b) Where a
+regular assessment
+is made, tax on the
+total
+income
+determined under
+regular assessment
+as reduced by tax
+paid.
+
+2.
+
+Where no return
+has been furnished
+under section 263(1),
+(4) or (6) or in
+response to a notice
+under section 268(1).
+
+Due
+Date of
+date
+for completion
+the
+furnishing of
+the return assessment
+of income under
+section 271.
+under
+section
+263(1).
+
+Tax on the total
+income determined
+under
+regular
+assessment
+as
+reduced by tax
+paid.
+
+3.
+
+(a) Where return
+of income is required
+by a notice under
+section 280 issued
+after
+the
+determination
+of
+income under section
+270(1) or after the
+completion of an
+assessment
+under
+section 270(10) or
+271 or 279; and
+
+The last
+Date of
+date of time furnishing
+allowed
+the return.
+under such
+notice.
+
+Amount
+by
+which the tax on the
+total
+income
+determined on the
+basis
+of
+such
+reassessment
+or
+recomputation
+exceeds the tax on
+the total income
+determined under
+section 270(1) or on
+the basis of the
+earlier assessment
+under the section
+270(1) or 271 or
+279.
+
+(b) such return is
+furnished after the
+expiry of the time
+allowed under such
+notice.
+4.
+
+(a) Where return
+of income is required
+by a notice under
+section 280 issued
+after
+the
+determination
+of
+income
+under
+section 270(1) or
+after the completion
+of an assessment
+under section 270(10)
+or 271 or 279; and
+
+The last
+Date
+of
+Amount
+by
+date
+of completion of which the tax on the
+time
+the
+total
+income
+allowed
+reassessment determined on the
+under such or
+basis
+of
+such
+notice.
+recomputation reassessment
+or
+under section recomputation
+279.
+exceeds the tax on
+the total income
+determined under
+section 270(1) or on
+the basis of the
+earlier assessment
+(b) no return is
+under the section
+furnished.
+270(1) or 271 or
+279 .
+
+(3) Where as a result of an order under section 287 or 288 or 359 or 363 or
+365(10) or 368 or 377 or 378, the amount of tax on which interest was payable under
+sub-sections (1) and (2) has been increased or reduced, the interest shall be increased
+or reduced accordingly, and in a case—
+(a) where the interest is increased, the Assessing Officer shall serve on
+the assessee a notice of demand in such form as may be prescribed specifying
+the sum payable, and such notice of demand shall be deemed to be a notice
+under section 289 and the provisions of this Act shall apply accordingly;
+(b) where the interest is reduced, the excess interest paid, if any, shall be
+refunded.
+(4) For the purposes of this section,—
+(a) tax on total income as determined under section 270(1) shall not
+include the additional income-tax, if any, payable under section 267;
+(b) tax on the total income determined under regular assessment shall
+not include the additional income-tax payable under section 267;
+(c) interest payable under sub-section (1) shall be reduced by the interest,
+if any, paid under section 266 towards the interest chargeable;
+(d) “tax paid” means––
+(i) advance tax, if any, paid;
+(ii) any tax deducted or collected at source;
+(iii) any relief of tax allowed under section 157;
+(iv) any relief of tax allowed under section 159(1) on account of
+tax paid in a country outside India;
+(v) any relief of tax allowed under section 159(2) on account of tax
+paid in a specified territory outside India referred to in that section;
+(vi) any deduction, from the Indian income-tax payable, allowed
+under section 160, on account of tax paid in a country outside India; and
+(vii) any tax credit allowed to be set off as per sections 206(1)(m)
+to (p) and 206(2)(e) to (h).
+(5) Where for any tax year, an assessment is made for the first time under
+section 279, the assessment so made shall be regarded as a regular assessment for
+the purposes of this section.
+424. (1) Subject to the other provisions of this section, where, in any tax year,
+an assessee who is liable to pay advance tax under section 404,––
+(a) has failed to pay such tax; or
+(b) the advance tax paid by such assessee under the provisions of
+section 406 or 407 is less than 90% of the assessed tax,
+the assessee shall be liable to pay simple interest at the rate of 1% for every month
+or part of a month, for the period, beginning from the 1st April following such
+tax year––
+and
+
+(i) upto the date of determination of total income under section 270(1);
+
+(ii) upto the date of completion of regular assessment, where a regular
+assessment is made,
+
+Interest for
+defaults in
+payment of
+advance tax.
+
+[Part II—
+
+on an amount equal to the assessed tax in case where clause (a) is applicable or, on
+the amount by which the advance tax paid as aforesaid falls short of the assessed tax
+in case where clause (b) is applicable.
+(2) In sub-section (1), “assessed tax” means the tax on the total income
+determined under section 270(1) and where a regular assessment is made, the tax on
+the total income determined under such regular assessment as reduced by the
+amount of,—
+(a) any tax deducted or collected at source as per Chapter XIX-B on any
+income which is subject to such deduction or collection and which is taken
+into account in computing such total income;
+(b) any relief of tax allowed under section 157;
+(c) any relief of tax allowed under section 159(1) on account of tax paid
+in a country outside India;
+(d) any relief of tax allowed under section 159(2) on account of tax paid
+in a specified territory outside India referred to in that section;
+(e) any deduction, from the Indian income-tax payable, allowed under
+section 160, on account of tax paid in a country outside India; and
+(f) any tax credit allowed to be set off as per sections 206(1)(m) to (p)
+and 206(2)(e) to (h).
+(3) For the purposes of this section,—
+(a) where in relation to a tax year, an assessment is made for the first
+time under section 279, the assessment so made shall be regarded as a regular
+assessment;
+(b) tax on total income as determined under section 270(1) shall not include
+the additional income-tax, if any, payable under section 267;
+(c) tax on the total income determined under such regular assessment
+shall not include the additional income-tax payable under section 267.
+(4) Where, before the date of determination of total income under
+section 270(1) or completion of a regular assessment, tax is paid by the assessee
+under section 266 or otherwise,—
+(a) interest shall be calculated as per the foregoing provisions of this
+section up to the date on which the tax is so paid, and reduced by the interest,
+if any, paid under section 266 towards the interest chargeable under this
+section;
+(b) thereafter, interest shall be calculated at the rate aforesaid on the
+amount by which the tax so paid together with the advance tax paid falls short
+of the assessed tax.
+(5) Where as a result of an order of reassessment or recomputation under
+section 279, the amount on which interest was payable in respect of shortfall in
+payment of advance tax for any tax year under sub-section (1) is increased, the
+assessee shall be liable to pay simple interest at the rate of 1% for every month or
+part of a month comprised in the period commencing on the 1st April immediately
+following such tax year and ending on the date of the reassessment or recomputation
+on such amount determined as per formula below:––
+A = B-C
+where,—
+
+A = the increased amount on which interest was payable in respect of
+shortfall in payment of advance tax for any tax year as a result of
+reassessment or recomputation;
+B = tax on total income determined on the basis of reassessment or
+recomputation;
+C = tax on total income determined under section 270(1) or regular
+assessment as referred to in sub-section (1).
+(6) Where, as a result of an order under section 287 or 288 or 359 or 363 or
+365(10) or 368 or 377 or 378, the amount on which interest was payable under
+sub-section (1) or (3) has been increased or reduced, the interest shall be increased
+or reduced accordingly, and—
+(a) in a case where the interest is increased, the Assessing Officer shall serve
+on the assessee a notice of demand in such form as may be prescribed specifying
+the sum payable and such notice of demand shall be deemed to be a notice under
+section 289 and the provisions of this Act shall apply accordingly;
+(b) in a case where the interest is reduced, the excess interest paid, if any,
+shall be refunded.
+425. (1) Where in any tax year, an assessee, liable to pay advance tax under
+section 404, other than the assessee mentioned in sub-section (3), has failed to pay
+such tax, or the advance tax paid by the assessee on its current income on or before
+the date specified in column B of the Table below, is less than advance tax due on
+returned income, as specified in column C, then the assessee shall be liable to pay
+interest on the amount of Shortfall of advance tax as specified in column D, at the
+rate of interest specified in column E:—
+Table
+Sl. No. Due date of
+Instalment
+
+Advance tax due
+on returned
+income
+
+Amount of Shortfall of
+advance tax being
+advance tax due as per
+column C, as reduced by
+advance tax already paid
+on or before the date
+specified in column B
+
+Interest
+payable on
+Shortfall as
+specified in
+column D
+
+A
+
+B
+
+C
+
+D
+
+E
+
+1.
+
+15th day
+of June.
+
+15% of the tax
+due on returned
+income.
+
+Shortfall till 15th day of
+June.
+
+3%
+
+2.
+
+15th
+day
+of
+September.
+
+45% of the tax
+due on returned
+income.
+
+Shortfall till 15th day of
+September.
+
+3%
+
+3.
+
+15th day
+of
+December.
+
+75% of the tax
+due on returned
+income.
+
+Shortfall till 15th day of
+December.
+
+3%
+
+4.
+
+15th day
+of March.
+
+100% of the
+tax
+due
+on
+returned income.
+
+Shortfall till 15th day of
+March.
+
+1%
+
+Interest for
+deferment of
+advance tax.
+
+[Part II—
+
+(2) The assessee shall not be liable to pay any interest under sub-section (1),
+if the advance tax paid by the assessee on the current income,––
+(a) on or before the 15th day of June is 12% or more of the tax due on
+the returned income;
+(b) on or before the 15th day of September is 36% or more of the tax due
+on the returned income.
+(3) An assessee who declares profits and gains as per section 58(2)
+(Table: Sl. No. 1 or 3) or, who is liable to pay advance tax under section 404, has
+failed to pay such tax, or the advance tax paid by the assessee on its current income
+on or before the 15th day of March is less than the tax due on returned income, shall
+be liable to pay simple interest at the rate of 1% on the amount of shortfall from
+the tax due on returned income.
+(4) No interest shall be payable under sub-section (1) or (3) in respect of
+shortfall in the payment of tax due on returned income, where,––
+(a) the shortfall is on account of underestimation of, or failure to estimate
+the following income:––
+(i) capital gains;
+(ii) income as per section 2(49)(n);
+(iii) income under the head profits and gains of business or
+profession accruing or arising for the first time;
+(iv) dividend income; and
+(b) the assessee has paid in full, the tax payable on the said income had
+such income been part of total income, in any of the remaining instalments of
+advance tax, if any, or by the 31st day of March of the tax year.
+(5) For the purposes of this section “tax due on the returned income” means
+the tax chargeable on the total income declared in the return of income furnished by
+the assessee for the tax year in which the advance tax is paid or payable, as reduced
+by the amount of—
+(a) any tax deducted or collected at source as per the provisions of
+Chapter XIX-B on any income which is subject to such deduction or collection
+and which is taken into account in computing such total income;
+(b) any relief of tax allowed under section 157;
+(c) any relief of tax allowed under section 159(1) on account of tax paid
+in a country outside India;
+(d) any relief of tax allowed under section 159(2) on account of tax paid
+in a specified territory outside India referred to in that section;
+(e) any deduction, from the Indian income-tax payable, allowed under
+section 160, on account of tax paid in a country outside India; and
+(f) any tax credit allowed to be set off as per sections 206(1)(m) to (p)
+and 206(2)(e) to (h).
+(6) For the purposes of this sub-section, the expression “dividend” shall have
+the meaning assigned to it in section 2(40), but shall not include sub-clause (e)
+thereof.
+Interest on
+excess refund.
+
+426. (1) Subject to the other provisions of this Act, where any refund is granted
+to the assessee under section 270(1), and—
+(a) no refund is due on regular assessment; or
+
+(b) the amount refunded under section 270(1) exceeds the amount
+refundable on regular assessment,
+the assessee shall be liable to pay simple interest at the rate of 0.5% on the whole or the
+excess amount so refunded, for every month or part of a month comprised in the period
+from the date of grant of refund to the date of such regular assessment.
+(2) Where, as a result of an order under section 287 or 288 or 359 or 363 or
+365(10) or 368 or 377 or 378, the amount of refund granted under section 270(1) is
+held to be correctly allowed, either in whole or in part, then, the interest chargeable,
+if any, under sub-section (1) shall be reduced accordingly.
+(3) Where in relation to a tax year, an assessment is made for the first time
+under section 279, the assessment so made shall be regarded as a regular assessment
+for the purposes of this section.
+F.—LEVY OF FEE IN CERTAIN CASES
+427. (1) Without prejudice to the provisions of this Act, where a person fails
+to deliver or cause to be delivered a statement within the time prescribed in
+section 397(3)(b), he shall be liable to pay, by way of fee, a sum of ₹200 for every
+day during which the failure continues.
+
+Fee for default
+in furnishing
+statements.
+
+(2) The amount of fee referred to in sub-section (1) shall,––
+(a) not exceed the amount of tax deductible or collectible; and
+(b) be paid before delivering or causing to be delivered the statement, as
+per sub-section (1).
+428. Without prejudice to the provisions of this Act, where, a person required
+to furnish a return of income under section 263 fails to do so within such time as
+may be prescribed in section 263(1), he shall pay, by way of a fee,––
+(a) a sum not exceeding ₹ 1000, if the total income of such person does
+not exceed ₹ 500000;
+
+Fee for default
+in furnishing
+return of
+income.
+
+(b) a sum of ₹5000, in any other case.
+429. (1) Without prejudice to the provisions of this Act, where,—
+(a) the research association, University, college or other institution
+referred to in section 45(3)(a) or the company referred to in section 45(3)(b)
+fails to deliver or cause to be delivered the documents as may be prescribed in
+section 45(4)(a) within the time as may be prescribed therein or furnish a
+certificate as may be prescribed under section 45(4)(a); or
+
+Fee for default
+relating to
+statement or
+certificate.
+
+(b) the institution or fund fails to deliver or cause to be delivered a
+statement under section 354(1)(e), within the time as may be prescribed under
+that section, or furnish a certificate as may be prescribed under section
+354(1)(g),
+it shall be liable to pay, by way of fee, a sum of ₹200 for every day during which
+the failure continues.
+(2) The amount of fee referred to in sub-section (1) shall,—
+(a) not exceed the amount in respect of which the failure referred to
+therein has occurred;
+(b) be paid before delivering or causing to be delivered the statement or
+before furnishing the certificate referred to in sub-section (1).
+430. Without prejudice to the provisions of this Act, where a person is required
+to intimate his Aadhaar number under section 262(6) and such person fails to do so
+on or before such date as may be prescribed, he shall be liable to pay such fee, as
+may be prescribed, not exceeding ₹1000, at the time of making intimation under the
+said section after the said date.
+
+Fee for default
+relating to
+intimation of
+Aadhaar
+number.
+
+[Part II—

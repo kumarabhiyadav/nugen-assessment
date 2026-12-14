@@ -1,0 +1,191 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: CHAPTER XVIII — Appeals, Revisions And Alternate Dispute Resolutions + CHAPTER XIX (Collection And Recovery Of Tax)
+
+D.—Alternate Dispute Resolutions
+1.—Dispute Resolution Committee in certain cases
+Dispute
+Resolution
+Committee.
+
+379. (1) The Central Government shall constitute, one or more Dispute
+Resolution Committees, as per the rules made under this Act, for dispute resolution
+in the case of such persons or class of persons, as specified by the Board, who opt
+for dispute resolution under this Chapter in respect of dispute arising from any
+variation in the specified order in his case and who fulfils the specified conditions,
+as may be prescribed.
+
+(2) The Dispute Resolution Committee, subject to the conditions as may be
+prescribed, may make modifications to the variations in specified order or reduce or
+waive any penalty imposable under this Act, or grant immunity from prosecution
+for any offence punishable under this Act, in case of a person whose dispute is
+resolved under this Chapter.
+(3) Irrespective of anything contained in section 275, upon receipt of the order of
+the Dispute Resolution Committee under this section, the Assessing Officer shall,—
+(a) in a case where the specified order is a draft of the proposed order of
+assessment under section 275(1), pass an order of assessment, reassessment or
+recomputation; or
+(b) in any other case, modify the order of assessment, reassessment or
+recomputation,
+in conformity with the directions contained in the order of the Dispute Resolution
+Committee within one month from the end of the month in which such order is
+received.
+(4) For the purposes of this section, “specified order” means such order,
+including draft order, as specified by the Board, and—
+(i) the aggregate sum of variations proposed or made in such order does
+not exceed ten lakh rupees;
+(ii) such order is not based on search initiated under section 247 or
+requisition under section 248 in the case of assessee or any other person or
+survey under section 253 or information received under an agreement referred
+to in section 159(1) or (2);
+(iii) where the assessee has filed a return for the tax year relevant to such
+order, total income as per such return does not exceed fifty lakh rupees.
+2.—Advance rulings
+380. For the purposes of this Chapter,—
+(a) “advance ruling” means—
+(i) a determination by the Board for Advance Rulings in relation
+to a transaction which has been undertaken or is proposed to be
+undertaken by a non-resident applicant; or
+(ii) a determination by the Board for Advance Rulings in relation
+to the tax liability of a non-resident arising out of a transaction which
+has been undertaken or is proposed to be undertaken by a resident
+applicant with such non-resident; or
+(iii) a determination by the Board for Advance Rulings in relation
+to the tax liability of a resident applicant, arising out of a transaction
+which has been undertaken or is proposed to be undertaken by such
+applicant; and such determination shall include the determination of any
+question of law or of fact specified in the application; or
+(iv) a determination or decision by the Board for Advance Rulings
+in respect of an issue relating to computation of total income which is
+pending before any income-tax authority or the Appellate Tribunal and
+such determination or decision shall include the determination or
+decision of any question of law or of fact relating to such computation
+of total income specified in the application; or
+(v) a determination or decision by the Board for Advance Rulings
+whether an arrangement, which is proposed to be undertaken by any
+person being a resident or a non-resident, is an impermissible avoidance
+arrangement as referred to in Chapter XI or not;
+(b) “applicant” means any person who—
+(i) is a non-resident referred to in clause (a)(i); or
+(ii) is a resident referred to in clause (a)(ii); or
+
+Interpretation.
+
+Board for
+Advance
+Rulings.
+
+Vacancies, etc.,
+not to invalidate
+proceedings.
+
+Application for
+advance ruling.
+
+Procedure on
+receipt of
+application.
+
+[Part II—
+
+(iii) is a resident referred to in clause (a)(iii) falling within any such
+class or category of persons as the Central Government may, by
+notification, specify; or
+(iv) is a resident falling within any such class or category of persons
+as the Central Government may, by notification, specify in this behalf; or
+(v) is referred to in clause (a)(v),
+and makes an application under section 383(1);
+(c) “application” means an application made to the Board for Advance
+Rulings under section 383(1);
+(d) “Board for Advance Rulings” means the Board for Advance Rulings
+constituted by the Central Government under section 381;
+(e) “Member” means a Member of the Board for Advance Rulings.
+381. (1) The Central Government shall constitute one or more Boards for
+Advance Rulings, as may be necessary, for giving advance rulings under this Chapter
+on or after such date as the Central Government may, by notification, appoint.
+(2) The Board for Advance Rulings shall consist of two members, each being an
+officer not below the rank of Chief Commissioner, as may be nominated by the Board.
+382. No proceeding before, or pronouncement of advance ruling by, the Board
+for Advance Rulings, shall be questioned or shall be invalid on the ground merely
+of the existence of any vacancy or defect in the constitution of the Board for
+Advance Rulings.
+383. (1) An applicant desirous of obtaining an advance ruling under this
+Chapter, may make an application in such form and manner, as may be prescribed,
+stating the question on which the advance ruling is sought.
+(2) The application shall be accompanied by a fee, as may be prescribed.
+(3) An applicant may withdraw an application within thirty days from the date
+of the application.
+384. (1) On receipt of an application, the Board for Advance Rulings shall
+forward a copy thereof to the Principal Commissioner or Commissioner and, call
+upon him to furnish the relevant records, which shall be returned at the earliest
+opportunity.
+(2) The Board for Advance Rulings may, after examining the application and
+the records called for either allow or reject the application by an order.
+(3) For the purposes of sub-section (2), an application shall be rejected if the
+question raised therein—
+(a) is already pending before any income-tax authority or Appellate
+Tribunal except in the case of a resident applicant falling under
+section 380(b)(iii) or any court;
+(b) involves determination of fair market value of any property;
+(c) relates to a transaction or issue which is designed prima facie for the
+avoidance of income-tax except in the case of a resident applicant falling in
+section 380(b)(iii) or in the case of an applicant falling under
+section 380(b)(iv).
+(4) The application shall not be rejected under sub-section (2), unless an
+opportunity of being heard has been given to the applicant and the reasons for such
+rejection are given in the order.
+(5) A copy of every order made under sub-section (2) shall be sent to the
+applicant and to the Principal Commissioner or Commissioner.
+(6) Where an application is allowed under sub-section (2), the Board for
+Advance Rulings shall, after examining such further material as may be placed
+before it by the applicant or obtained by the Board for Advance Rulings, pronounce
+its advance ruling in writing, on the question specified in the application within six
+months of the receipt of application.
+
+5 of 1908.
+
+46 of 2023.
+45 of 2023.
+
+(7) On a request from the applicant, the Board for Advance Rulings shall,
+before pronouncing its advance ruling, provide an opportunity of being heard to the
+applicant, either in person or through a duly authorised representative.
+(8) A copy of the advance ruling pronounced by the Board for Advance
+Rulings, duly signed by the Members and certified in such manner, as may be
+prescribed shall be sent to the applicant and to the Principal Commissioner or
+Commissioner, as soon as may be, after such pronouncement.
+(9) For the purposes of this section, “authorised representative” shall have the
+meaning assigned to it in section 515(3)(a), as if the applicant were an assessee.
+385. No income-tax authority or the Appellate Tribunal shall proceed to decide
+any issue for which an application has been made by an applicant, being a resident,
+under section 383(1).
+386. (1) Where on a representation made by the Principal Commissioner or
+Commissioner or otherwise, the Board for Advance Rulings finds, that an advance
+ruling pronounced under section 384(6) has been obtained by the applicant by fraud
+or misrepresentation, then it may by order, declare such ruling to be void ab initio and
+thereupon, all the provisions of this Act shall apply (after excluding the period
+beginning with the date of such advance ruling and ending with the date of order under
+this sub-section) to the applicant as if such advance ruling had never been made.
+(2) A copy of the order made under sub-section (1) shall be sent to the
+applicant and the Principal Commissioner or Commissioner.
+387. (1) The Board for Advance Rulings shall, for the purpose of exercising
+its powers, have all the powers of a civil court under the Code of Civil
+Procedure, 1908 as are referred to in section 246 of this Act.
+(2) The Board for Advance Rulings shall be deemed to be a civil court for the
+purposes of section 215 but not for the purposes of Chapter XXVIII of the Bharatiya
+Nagarik Suraksha Sanhita, 2023 and every proceeding before the Board for Advance
+Rulings shall be deemed to be a judicial proceeding under sections 229 and 267 and
+for the purposes of section 233 of the Bharatiya Nyaya Sanhita, 2023.
+388. The Board for Advance Rulings shall, subject to the provisions of this
+Chapter, have power to regulate its own procedure in all matters arising out of the
+exercise of its powers under this Act.
+389. (1) The applicant, if aggrieved by any ruling pronounced or order passed by
+the Board for Advance Rulings or the Assessing Officer, on the directions of the
+Principal Commissioner or Commissioner, may appeal to the High Court against such
+ruling or order of the Board for Advance Rulings within sixty days from the date of the
+communication of that ruling or order, in such form and manner, as may be prescribed.
+(2) Where the High Court is satisfied, on an application made by the appellant
+in this behalf, that the appellant was prevented by sufficient cause from presenting
+the appeal within the period specified in sub-section (1), it may grant further period
+of thirty days for filing such appeal.
+CHAPTER XIX
+COLLECTION AND RECOVERY OF TAX

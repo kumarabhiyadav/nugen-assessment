@@ -1,0 +1,570 @@
+Source: Income-tax Act, 2025 (Act No. 30 of 2025), in force from 1 April 2026
+Location: SCHEDULE XI — [See Section 2(91)] + SCHEDULE XII (Part A) + SCHEDULE XIII ([See Sections 45(2)]) + SCHEDULE XIV (Insurance Business) + SCHEDULE XIV (Insurance Business) + SCHEDULE XIV (Insurance Business) + SCHEDULE XIV (Insurance Business)
+
+SCHEDULE XI
+[See section 2(91)]
+PART A
+RECOGNISED PROVIDENT FUNDS
+1. Application of Part.—This Part shall not apply to any provident fund to
+which the Provident Funds Act, 1925 (19 of 1925), applies.
+2. Definitions.—For the purposes of this Part, unless the context otherwise
+requires,—
+(a) “approving authority” means the Principal Chief Commissioner or
+Chief Commissioner or Principal Commissioner or Commissioner;
+(b) “employer” means any person who maintains a provident fund for
+the benefit of his or its employees, being—
+(i) a Hindu undivided family, company, firm or other association
+of persons, or
+(ii) an individual engaged in a business or profession, the profits
+and gains whereof are assessable to income-tax under the head “Profits
+and gains of business or profession”;
+(c) “employee” means an employee participating in a provident fund,
+excluding personal or domestic servant;
+(d) “contribution” means any sum credited by or on behalf of any
+employee out of his salary, or by an employer out of his own funds, to the
+individual account of an employee, excluding any sum credited as interest;
+(e) “balance to the credit of an employee” means the total amount to the
+credit of his individual account in a provident fund at any time;
+(f) “annual accretion”, in relation to the balance to the credit of an
+employee means the increase to such balance, in any year arising from
+contributions and interest;
+(g) “accumulated balance due to an employee” means the balance to his
+credit, or portion thereof claimable by the employee under the regulations of the
+fund, on the day he ceases to be an employee of the employer maintaining the
+fund;
+(h) “regulations of a fund” means the specific regulations governing the
+constitution and administration of a particular provident fund; and
+(i) “salary” includes dearness allowance, if provided for in the terms of
+employment, but excludes all other allowances and perquisites.
+3. Recognition to provident fund and its withdrawal.—(1) The approving
+authority may grant recognition to a provident fund, which in his opinion, satisfies
+the conditions prescribed in paragraph 4 and the rules made by the Board in this
+regard and may, at any time, withdraw such recognition if, in his opinion, the
+provident fund violates any of those conditions.
+(2) An order granting recognition shall take effect on such date specified by
+the approving authority as per any rules made or may be made by the Board in this
+behalf, such date not being later than the last day of the tax year in which the order
+is made.
+(3) An order withdrawing recognition shall take effect from the date on which it is made.
+(4) An order according recognition to a provident fund shall not, unless the
+approving authority otherwise directs, be affected by the fact that—
+
+[Part II—
+
+(a) the fund is subsequently amalgamated with another provident fund
+on the occurrence of an amalgamation of the undertakings in connection with
+which the two funds are maintained; or
+(b) the fund subsequently absorbs the whole or a part of another
+provident fund belonging to an undertaking which is wholly or in part
+transferred to or merged in the undertaking of the employer maintaining the
+first-mentioned fund.
+4. Conditions to be satisfied by recognised provident funds.—In order to
+receive and retain recognition, a provident fund, shall, subject to the provisions of
+paragraph 5, satisfy the following conditions and any other conditions as may be
+prescribed—
+(a) all employees shall be employed in India, or employed by an
+employer whose principal place of business is in India;
+(b) the contributions of an employee in any year shall be a fixed
+proportion of his salary for that year, deducted by the employer from each
+periodical payment of salary in that proportion and credited to the employee’s
+individual account in the fund;
+(c) the employer’s contributions to the employee’s account in any year
+shall not exceed the employee’s contribution in that year, and shall be credited
+to the employee’s account at intervals not exceeding one year;
+(d) the fund shall be vested in two or more trustees or the Official Trustee
+under a trust which shall not be revocable, except with the consent of all the
+beneficiaries;
+(e) the fund shall consist only of––
+(i) contributions as specified above, received by the trustees;
+(ii) accumulations thereof;
+(iii) interest credited in respect of such contributions and
+accumulations;
+(iv) securities purchased there with; and
+(v) any capital gains arising from the transfer of capital assets of
+the fund;
+(f) the fund shall be the fund of an establishment—
+(i) to which the provisions of section 1(3) of the Employees’
+Provident Funds and Miscellaneous Provisions Act, 1952
+(19 of 1952) apply; or
+(ii) notified by the Central Provident Fund Commissioner under
+section 1(4) of the said Act,
+and such establishment shall be exempted from the operation of all or any of
+the provisions of any scheme mentioned in section 17 of the said Act;
+(g) the employer, subject to clause (h), shall not be entitled to recover
+any sum from the fund, except when the employee—
+(i) is dismissed for misconduct; or
+(ii) voluntarily leaves his employment otherwise than due to
+ill-health or other unavoidable cause before the end of the term of service
+specified in the regulations of the fund;
+(h) for the purposes of clause (g), the recovery made by the employer
+shall be limited to––
+
+(i) the contributions made by him to the individual account of the
+employee;
+(ii) interest credited in respect of such contributions as per the
+regulations of the fund; and
+(iii) the accumulations thereof;
+(i) the accumulated balance due to an employee shall be payable on the day
+he ceases to be an employee of the employer maintaining the fund;
+(j) except as provided in clause (i) or as per conditions and restrictions
+prescribed, no portion of the balance to the credit of an employee shall be payable
+to him.
+5. Relaxation of conditions.—(1) Irrespective of anything contained in
+paragraph 4(a), the approving authority may, if he thinks fit and subject to such
+conditions that he thinks proper to attach to such recognition, record recognition to
+a fund which is—
+(a) maintained by an employer whose principal place of business is
+outside India; and
+(b) the proportion of employees employed outside India does not exceed 10 %.
+(2) Irrespective of anything contained in paragraph 4(b), an employee who
+retains his employment––
+(a) while serving in the armed forces of the Union; or
+(b) when taken into or employed in the national service under any law
+for the time being in force,
+may, contribute to the fund during such service in the armed forces or employment
+in the national service, a sum not exceeding the amount he would have contributed
+had he continued to serve the employer, whether he received any salary or not from
+the employer.
+(3) Irrespective of anything contained in paragraph 4(e) or (i),—
+(a) at the request made in writing by the employee who ceases to be an
+employee of the employer maintaining the fund, the trustees of the fund may
+agree to retain the whole or any part of the accumulated balance to be drawn
+by him at any time on demand;
+(b) when the accumulated balance due to such employee is retained in
+the fund as per clause (a), the fund may also include interest in respect of such
+accumulated balance; and
+(c) the fund may also consist of any amount and interest thereof
+transferred from the employee’s individual account in any recognised
+provident fund maintained by his former employer.
+(4) Subject to any rules made by the Board, the approving authority may relax
+the provisions of paragraph 4(c) for any particular fund,—
+(a) to permit the payment of larger contributions by an employer to the
+employee’s individual account whose salary does not exceed five hundred rupees
+per month; and
+(b) to permit the employers to credit the employees’ individual accounts
+with periodical bonuses or contributions of a contingent nature, when the
+calculation and payment of such bonuses or contributions is provided for on
+definite principles by the regulations of the fund.
+
+[Part II—
+
+(5) Irrespective of anything contained in paragraph 4(j), in order to allow an
+employee to pay the amount of tax assessed on his total income under
+paragraph 11(4), such employee shall be allowed to withdraw from the balance
+amount to his credit in the recognised provident fund, a sum not exceeding the
+difference between such amount and the amount to which he would have been
+assessed if the transferred balance referred to in paragraph 11(2) had not been
+included in the total income.
+6. Employer’s annual contributions, when deemed to be income received by
+employee.—The portion of the annual accretion in the tax year to the employee’s
+balance in a recognised provident fund consisting of—
+(a) contributions made by the employer exceeding 12% of the
+employee’s salary; and
+(b) interest credited on the balance to the credit of an employee in so far
+as it is allowed at a rate exceeding such rate as fixed by the Central
+Government by notification,
+shall be deemed to have been received by the employee and included in his total
+income for that tax year and shall be liable to income tax.
+7. Exemption for employee’s contributions.—An employee participating in a
+recognised provident fund shall, in respect of his own contributions to his individual
+account in the fund in the tax year, be entitled to a deduction in the computation of
+his total income of an amount determined as per section 123.
+8. Exclusion from total income of accumulated balance—(1) Subject to the
+provisions of sub-paragraph (2), the accumulated balance due and payable to an
+employee shall be excluded from the computation of his total income—
+(a) if the employee has rendered continuous service with his employer
+for five years or more; or
+(b) even if, the employee has not served continuously, the service was
+terminated due to––
+(i) the employee’s ill-health; or
+(ii) by the contraction or closure of the employer’s business; or
+(iii) other cause beyond the control of the employee;
+(c) if, on the cessation of his employment, the employee obtains
+employment with any other employer, to the extent the accumulated balance
+due and becoming payable to him is transferred to his individual account in
+any recognised provident fund maintained by such other employer; or
+(d) the entire balance standing to the employee’s credit is transferred to
+his account under a pension scheme referred to in section 124 and notified by
+the Central Government.
+(2) Where the accumulated balance due and payable to an employee includes
+any amount transferred from another recognised provident fund or funds of a
+previous employer or employers, the continuous service period for the purposes of
+sub-paragraph (1)(a) or (b) shall include the period or periods served under the
+aforesaid previous employer or employers.
+9. Tax on accumulated balance.—Where the accumulated balance due to an
+employee is included in his total income owing to the provisions of paragraph 8 not
+being applicable, then—
+(a) the Assessing Officer shall calculate the total of the various sums of
+tax which would have been payable by the employee in respect of his total
+income for each of the years concerned if the fund had not been a recognised
+provident fund; and
+
+(b) the amount by which such total exceeds the total of all sums paid by
+or on behalf of such employee by way of tax for such years shall be payable
+by the employee in addition to any other tax for which he may be liable for
+the tax year in which the accumulated balance due to him becomes payable.
+10. Deduction at source of tax payable on accumulated balance.—In cases
+where paragraph 9 applies––
+(a) the trustees of a recognised provident fund; or
+(b) any person authorised by the regulations of the fund to make payment
+of accumulated balances due to employees,
+shall deduct from the accumulated balance at the time of payment, the amount payable
+under the rule and the provisions of Chapter XIX-B shall apply as if the accumulated
+balance were income chargeable under the head “Salaries”.
+11. Treatment of balance in newly recognised provident fund.—(1) Where
+recognition is accorded to a provident fund with existing balances, an account shall
+be made of the fund up to the day immediately preceding the day on which the
+recognition takes effect,—
+(a) showing the balance to the credit of each employee on such day; and
+(b) containing such further particulars as may be prescribed.
+(2) The account shall also show in respect of balance to the credit of each employee—
+(a) the amount thereof to be transferred to the employee’s account in the
+recognised provident fund (herein referred to as transferred balance); and
+(b) such “transferred balance” shall be shown as balance to his credit in
+the recognised provident fund on the date on which the recognition takes
+effect, and sub-paragraph (4) and paragraph 5(5) shall apply accordingly.
+(3) Any part of the balance to the credit of each employee in the existing fund not
+transferred to the recognised fund shall be excluded from the recognised fund’s account
+and shall be liable to income-tax as per the provisions of this Act, other than this Part.
+(4) Subject to rules made by the Board in this behalf,—
+(a) the Assessing Officer shall calculate the aggregate of all amounts in
+the transferred balance that would have been liable to income-tax if this Part
+had been in force since the fund’s institution, without regard to any tax which
+may have been paid on any amount;
+(b) the aggregate of amounts in a transferred balance, if any, shall be
+deemed to be income received by the employee in the tax year in which the
+recognition of the fund takes effect and shall be included in the employee’s
+total income for that tax year;
+(c) for the purposes of assessment, the remainder of the transferred
+balance shall be disregarded, but no other exemption or relief, by way of
+refund or otherwise, shall be granted in respect of any sum comprised in such
+transferred balance.
+(5) In cases of serious accounting difficulty, the approving authority may, subject
+to rules, make a summary calculation of the aggregate as provided in sub-paragraph (4).
+(6) Nothing in this paragraph shall affect the rights of the persons administering
+an unrecognised provident fund or dealing with it, or with the balance to the credit of
+any individual employee prior to recognition, in any manner permitted by law.
+12. Accounts of recognised provident funds.—(1) The accounts of a
+recognised provident fund shall be maintained by the trustees of the fund in such
+form, for such period, and contain such particulars, as may be prescribed.
+
+[Part II—
+
+(2) The accounts shall be available to inspection by the income-tax authorities
+at all reasonable times, and the trustees shall provide the Assessing Officer with the
+abstracts of such accounts as may be prescribed.
+13. Appeal.—(1) An employer objecting to an order of the approving authority
+not granting recognition or withdrawing recognition from a provident fund may
+appeal to the Board, within sixty days of such order.
+(2) The appeal shall be in such form and verified in such manner, and subject
+to the payment of such fee as may be prescribed.
+14. Treatment of fund transferred by employer to trustee.—(1) When an
+employer who maintains a provident fund, whether recognised or not, for the
+benefit of his employees and has not transferred the fund or portion of it, transfers
+such fund or portion to trustees in trust for the participating employees, the
+transferred amount shall be deemed to be of the nature of capital expenditure.
+(2) When an employee receives the accumulated balance due to him from the
+fund, any portion of such balance representing the employee’s share of the amount
+transferred to the trustees (without addition of interest and exclusive of employee’s
+contributions and interest thereon) shall be deemed to be,—
+(a) employer’s expenditure under section 34;
+(b) incurred in the tax year in which the accumulated balance due to the
+employee is paid,
+provided an arrangement for deduction of tax at source has been made from the
+amount of such share by the employer.
+PART B
+APPROVED SUPERANNUATION FUNDS AND GRATUITY FUNDS
+1. Interpretation.—For the purposes of this Part, unless the context otherwise
+requires, “approving authority”, “employer”, “employee”, “contribution” and
+“salary”, in relation to superannuation funds and gratuity funds shall have, the
+meanings as assigned to those expressions in paragraph 2(a), (b), (c), (d) and (i) of
+Part A in relation to provident funds.
+2. According approval to superannuation fund and its withdrawal.—(1) The
+approving authority may grant approval to any superannuation fund or its part, or
+any gratuity fund, as the case may be, which in his opinion satisfies the conditions
+prescribed in paragraph 3, and may withdraw such approval at any time, if, in his
+opinion, the circumstances cease to warrant such approval.
+(2) The approving authority shall inform the trustees of the fund, in writing,
+the grant of approval with the date on which the approval is to take effect and the
+conditions subject to which such approval is granted, if any.
+(3) The approving authority shall inform the trustees of the fund, in writing,
+any withdrawal of approval along with the reasons and the date on which the
+withdrawal is to take effect.
+(4) The approving authority shall not refuse or withdraw any approval without
+giving the trustees a reasonable opportunity of being heard.
+3. Conditions for approval.—In order to receive and retain approval, a
+superannuation fund or a gratuity fund, as the case may be, shall satisfy the
+following conditions, and any other conditions as may be prescribed:—
+(a) the fund shall be established under an irrevocable trust in connection
+with a trade or an undertaking carried on in India, with at least 90% employees
+employed in India;
+
+(b) the sole purpose of the fund shall be the provision of annuities or
+gratuity, as the case may be, for employees in the trade or undertaking––
+(i) upon their retirement at or after a specified age;
+(ii) upon incapacitation before retirement;
+(iii) on termination of employment after a minimum period of
+service specified in the rules of the gratuity fund; or
+(iv) for the widows, children or dependants of such employees on
+their death;
+(c) the employer in the trade or undertaking shall contribute to the
+fund; and
+(d) all annuities, pensions and other benefits, granted from the fund shall
+be payable only in India.
+4. Application for approval.—(1) An application for approval of a superannuation
+fund or part of it, or any gratuity fund, as the case may be, shall be made in writing by
+the trustees to the Assessing Officer by whom the employer is assessable, and shall be
+accompanied by—
+(a) a copy of the instrument establishing the fund and two copies of the
+rules thereof; and
+(b) two copies of the accounts of the fund relating to such earlier year or
+years (not more than three years immediately preceding the year in which the
+said application is made) for which the accounts have been made up, if the
+fund has been in existence before the financial year in which the application
+for approval is made.
+(2) In addition to the documents referred to in sub-paragraph (1), the approving
+authority may require such further information to be furnished as he thinks proper.
+(3) If any alteration is made to the rules, constitution, objects or conditions of the
+fund after the date of the application for approval,––
+(a) the trustees shall immediately inform such alterations to the Assessing
+Officer mentioned in sub-paragraph (1); and
+(b) failure to inform such alterations may result in the approval given, if any,
+be deemed to be withdrawn from the date on which the alteration took effect,
+unless the approving authority orders otherwise.
+5. Gratuity deemed to be salary.—If any gratuity is paid to an employee during
+his lifetime, the gratuity shall be treated as salary paid to the employee for the purposes
+of this Act.
+6. Contributions of employee when deemed to be income of employer.—When
+contributions by an employer (including the interest, if any) are repaid to the employer,
+the amount so repaid shall be deemed for the purposes of income-tax to be the income
+of the employer of the tax year in which they are so repaid.
+7. Deduction of tax on contributions paid to an employee.—(1) When any
+contributions made by an employer to an approved superannuation fund, including
+interest are paid to an employee during his lifetime under conditions other than those
+specified in Schedule II (Table: Sl. No. 8), tax on the amounts so paid shall be deducted
+at the average rate of tax applicable to the employee—
+(a) during the previous three years; or
+(b) during the period for which the employee was a member of the fund, if
+the period is less than three years.
+
+[Part II—
+
+(2) The trustees shall pay the tax so deducted to the Central Government within
+the time and manner, as may be prescribed.
+8. Deduction from pay of and contributions on behalf of employee to be included
+in return.—When an employer deducts contributions from the emoluments of the
+employee or pays on his behalf any contributions to an approved superannuation fund,
+all such deductions or payments shall be included in the statement which is required
+under section 397(3)(b).
+9. Appeal.—(1) An employer objecting to an order of the approving authority
+refusing to grant approval to a superannuation fund, or a gratuity fund, as the case may
+be, or withdrawing such approval may appeal to the Board within sixty days of such
+order.
+(2) The appeal shall be in such form and verified in such manner and subject to
+the payment of such fee, as may be prescribed.
+10. Liability of trustees on cessation of approval of superannuation fund.—If a
+fund or a part of a fund for any reason ceases to be an approved superannuation fund,
+the trustees of the fund shall nevertheless remain liable to tax on any sum paid on
+account of returned contributions (including interest on contributions, if any), in so far
+as the sum so paid is in respect of contributions made before the fund or part of the
+fund ceased to be an approved superannuation fund under the provisions of this Part.
+11. Liabilities of trustees on cessation of approval of gratuity fund.—If a gratuity
+fund for any reason ceases to be an approved gratuity fund, the trustees shall
+nevertheless remain liable to tax on any gratuity paid to any employee.
+12. Particulars to be furnished.—The trustees of an approved superannuation
+fund or an approved gratuity fund and any employer who contributes to such a fund
+shall furnish such returns, statement, particulars or information, as required by notice
+from the Assessing Officer within the specified period, not being less than twenty-one
+days from the date of the notice.
+PART C
+POWER TO MAKE RULES FOR PROVIDENT FUNDS, SUPERANNUATION FUNDS AND
+GRATUITY FUNDS
+
+1. Power of Board to make rules for fund.—In addition to powers granted by
+Part A and Part B of this Schedule, the Board may make rules for a fund (provident
+fund or superannuation fund or gratuity fund) in respect of the following:—
+(a) to provide for the statements and information to be submitted along
+with an application for approval or recognition for a fund;
+(b) to provide for the returns, statements, particulars, or information which
+the Assessing Officer may require from the trustees of an approved
+superannuation fund or from the employer;
+(c) to limit the ordinary annual and other contributions of an employer to
+the gratuity fund or an approved superannuation fund;
+(d) to limit the contributions to a recognised provident fund by employees
+who are shareholders in the company;
+(e) to regulate investment or deposit of the moneys of a recognised or an
+approved fund, subject to the condition that no rule shall require more than 50%
+of the fund’s money to be invested in Government securities as defined in
+section 2(f) of the Government Securities Act, 2006 (38 of 2006);
+
+(f) to provide for the assessment by way of penalty of any consideration
+received by an employee for an assignment of, or creation of a charge upon, his
+beneficial interest in a recognised or an approved fund;
+(g) to determine the extent and manner of exemption from payment of tax
+on contributions and interest credited to the individual account of the employee
+in a provident fund from which recognition has been withdrawn;
+(h) to determine the extent and manner of exemption from payment of tax
+on any payment made from a superannuation fund from which approval has
+been withdrawn;
+(i) to provide for the withdrawal of the approval of a superannuation
+fund or gratuity fund, which ceases to satisfy the requirements of this Part or
+the rules made thereunder; and
+(j) to carry out any other the purpose of this Part and to secure such
+further control over the recognition or approval of the funds and the
+administration of such funds as it may deem requisite.
+2. All rules made under this Part shall be subject to section 534.
+
+[Part II—
+
+SCHEDULE XII
+(See section 51)
+PART A
+MINERALS
+1. Aluminium ores.
+2. Apatite and phosphatic ores.
+3. Beryl.
+4. Chrome ore.
+5. Coal and lignite.
+6. Columbite, Samarskite and other minerals of the “rare earths” group.
+7. Copper.
+8. Gold.
+9. Gypsum.
+10. Iron ore.
+11. Lead.
+12. Manganese ore.
+13. Molybdenum.
+14. Nickel ores.
+15. Platinum and other precious metals and their ores.
+16. Pitchblende and other uranium ores.
+17. Precious stones.
+18. Rutile.
+19. Silver.
+20. Sulphur and its ores.
+21. Tin.
+22. Tungsten ores.
+23. Uraniferous allanite, monazite and other thorium minerals.
+24. Uranium bearing tailings left over from ores after extraction of copper and
+gold, ilmenite and other titanium ores.
+25. Vanadium ores.
+26. Zinc.
+27. Zircon.
+PART B
+GROUPS OF ASSOCIATED MINERALS
+1. Apatite, Beryl, Cassiterite, Columbite, Emerald, Felspar, Lepidolite, Mica,
+Pitchblende, Quartz, Samarskite, Scheelite, Topaz, Tantalite, Tourmaline.
+2. Iron, Manganese, Titanium, Vanadium and Nickel minerals.
+
+3. Lead, Zinc, Copper, Cadmium, Arsenic, Antimony, Bismuth, Cobalt,
+Nickel, Molybdenum, and Uranium minerals, and Gold and Silver, Arsenopyrite,
+Chalcopyrite, Pyrite, Pyrrhotite and Pentlandite.
+4. Chromium, Osmiridium, Platinum and Nickel minerals.
+5. Kyanite, Sillimanite, Corundum, Dumortierite and Topaz.
+6. Gold, Silver, Tellurium, Selenium and Pyrite.
+7. Barytes, Fluorite, Chalcocite, Selenium, and minerals of Zinc, Lead and
+Silver.
+8. Tin and Tungsten minerals.
+9. Limestone, Dolomite and Magnesite.
+10. Ilmenite, Monazite, Zircon, Rutile, Garnet and Sillimanite.
+11. Sulphides of Copper and Iron.
+12. Coal, Fire clay and Shale.
+13. Magnetite and Apatite.
+14. Magnesite and Chromite.
+15. Talc (Soapstone and Steatite) and Dolomite.
+16. Bauxite, Laterite, Aluminous Clays, Lithomarge, Titanium, Vanadium,
+Gallium and Columbium minerals.
+
+[Part II—
+
+SCHEDULE XIII
+[See sections 45(2)]
+LIST OF ARTICLES OR THINGS
+1. Beer, wine and other alcoholic spirits.
+2. Tobacco and tobacco preparations, such as, cigars and cheroots, cigarettes,
+biris, smoking mixtures for pipes and cigarettes, chewing tobacco and snuff.
+3. Cosmetics and toilet preparations.
+4. Tooth paste, dental cream, tooth powder and soap.
+5. Aerated waters in the manufacture of which blended flavouring
+concentrates (including synthetic essence) in any form are used.
+6. Confectionery and chocolates.
+7. Gramophones, including record players, and gramophone records.
+8. Projectors.
+9. Photographic apparatus and goods.
+10. Office machines and apparatus such as typewriters, calculating machines,
+cash registering machines, cheque writing machines, intercom machines and
+teleprinters including all machines and apparatus used in offices, shops, factories,
+workshops, educational institutions, railway stations, hotels and restaurants for
+doing office work and for data processing including calculating machines and
+calculating devices not being computers.
+11. Steel furniture, whether made partly or wholly of steel.
+12. Safes, strong boxes, cash and deed boxes and strong room doors.
+13. Latex foam sponge and polyurethane foam.
+14. Crown corks, or other fittings of cork, rubber, polyethylene or any other
+material.
+15. Pilfer-proof caps for packaging or other fittings of cork, rubber,
+polyethylene or any other material.
+
+SCHEDULE XIV
+(See section 55)
+INSURANCE BUSINESS
+A.—Life insurance business
+1. Profits of life insurance business to be computed separately.—If a person is
+engaged in life insurance business during the tax year, the profits and gains of such
+business shall be computed separately from profits and gains of any other business.
+2. Computation of profits of life insurance business.—(1) The profits and gains
+life insurance business shall be the annual average of the surplus after adjusting the
+surplus or deficit disclosed by the actuarial valuation made as per the Insurance Act,
+1938 (4 of 1938) for the last inter-valuation period ending before the commencement
+of tax year, so as to exclude from it any surplus or deficit from any earlier intervaluation period.
+(2) Any expenditure which is inadmissible under section 34 in computing the
+profits and gains of a business, shall be added to such profits and gains of life
+insurance business.
+3. Adjustment of tax paid by deduction at source.—When an assessment of
+the life insurance business profits is made based on the annual average of a surplus
+disclosed by a valuation for an inter-valuation period exceeding twelve months,
+then, in computing the income-tax, payable for that year credit shall––
+(a) not be given as per section 390 for the income-tax paid in the
+preceding tax year;
+(b) be given for the annual average of the income-tax paid by deduction
+at source from interest on securities or otherwise during such period.
+B.—Other insurance business
+4. Computation of profits and gains of other insurance business.—(1) The
+profits and gains of any insurance business other than life insurance shall be the
+profit before tax and appropriations as disclosed in the profit and loss account
+prepared as per the Insurance Act, 1938 (4 of 1938) or the rules made thereunder or
+the Insurance Regulatory and Development Authority Act, 1999 (4 of 1999) or the
+regulations made subject to the following adjustments:––
+(a) subject to the other provision of this rule, any expenditure or allowance
+including any amount debited to profit and loss account either by way of a
+provision for any tax, dividend, reserve, or any other provision as may be
+prescribed, which is inadmissible under sections 28 to 54 shall be added back;
+(b) any gain or loss from realisation of investments shall be added or
+deducted, as the case may be, if not already credited or debited to the profit
+and loss account;
+(c) any provision for diminution in investment value debited to the profit
+and loss account, shall be added back; and
+(d) such amount carried over to a reserve for unexpired risks as may be
+prescribed shall be allowed as a deduction.
+(2) The amount payable under section 37, which is added under
+sub-paragraph (1)(a) shall be allowed as deduction in the tax year in which it is actually
+paid.
+C.—Other provisions
+5. Profits and gains of non-resident person.—(1) The profits and gains of a
+person not-resident in India who is engaged in the insurance business through its
+branches in India may, in the absence of more reliable data, be deemed to be that
+proportion of his global income which corresponds to the proportion which his
+premium income derived from India bears to his total premium income.
+
+[Part II—
+
+(2) In this paragraph, the global income in relation to life insurance business
+of a person not resident in India shall be computed as per this Act for computing
+the profits and gains of life Insurance business carried on in India.
+.
+
+6. Interpretation.—(1) For the purposes of this schedule,––
+(a) “investments” include securities, stocks and shares;
+(b) “life insurance business” means life insurance business as defined
+in section 2(11) of the Insurance Act, 1938 (4 of 1938).
+(2) References to the Insurance Act, 1938 (4 of 1938) in this Schedule
+regarding the Life Insurance Corporation of India shall be treated as references to
+that Act or section 43 of the Life Insurance Corporation Act, 1956 (31 of 1956).
