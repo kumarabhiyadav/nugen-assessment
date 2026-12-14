@@ -60,15 +60,18 @@ class TaxQA:
 
     async def retrieve(self, question: str) -> list[Passage]:
         candidates = self.index.search(question, k=self.recall_k)
+        pinned = self.index.pinned(question)[: self.top_k]
         try:
             ranked = await self.client.rerank(
                 self.model_id, question, [p.text for p in candidates], top_n=self.top_k
             )
-            return [candidates[r.index] for r in ranked.results[: self.top_k]]
-        except (TimeoutError, NugenAPIError) as exc:
+            reranked = [candidates[r.index] for r in ranked.results]
+        except (NugenAPIError, TimeoutError) as exc:
             # Rerank is an optimisation, not a dependency: degrade to BM25 order.
             log.warning("rerank.fallback", error=str(exc))
-            return candidates[: self.top_k]
+            reranked = candidates
+        # Sections the user named explicitly always survive reranking.
+        return list(dict.fromkeys([*pinned, *reranked]))[: self.top_k]
 
     def _messages(self, question: str, passages: list[Passage]) -> list[dict[str, Any]]:
         if not passages:

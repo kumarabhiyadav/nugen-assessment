@@ -28,8 +28,8 @@ class Passage:
 
     @property
     def citation(self) -> str:
-        sec = f"s.{self.section}" if self.section else "preamble"
-        return f"Income-tax Act, 2025 {sec} ({self.location})"
+        sec = f" s.{self.section}" if self.section else ""
+        return f"Income-tax Act, 2025{sec} ({self.location})"
 
 
 def tokenize(text: str) -> list[str]:
@@ -43,14 +43,28 @@ def _windows(words: list[str]) -> list[str]:
     return [" ".join(words[i : i + _MAX_WORDS]) for i in range(0, len(words) - 50, step)]
 
 
-def split_file(path: Path) -> list[Passage]:
+_MAX_SECTION_GAP = 15
+
+
+def split_file(path: Path, after: int = 0) -> list[Passage]:
+    """Split one corpus file at section starts.
+
+    `after` is the last section number seen in earlier files. Sections run 1..536 in order,
+    so a candidate is only accepted if it moves forward by a small step; this rejects table
+    rows ("8. Nil") and Schedule item numbers that also look like "NNN. ".
+    """
     raw = path.read_text(encoding="utf-8")
     header, _, body = raw.partition("\n\n")
     location = next(
         (ln.split(": ", 1)[1] for ln in header.splitlines() if ln.startswith("Location:")),
         path.stem,
     )
-    starts = [(m.start(), m.group(1)) for m in _SECTION_START.finditer(body)]
+    starts: list[tuple[int, str]] = []
+    for m in _SECTION_START.finditer(body):
+        n = int(m.group(1))
+        if (after == 0 and not starts) or after < n <= after + _MAX_SECTION_GAP:
+            starts.append((m.start(), m.group(1)))
+            after = n
     spans: list[tuple[int, str | None]] = [(0, None), *starts]
     passages: list[Passage] = []
     for idx, (start, sec) in enumerate(spans):
@@ -76,16 +90,22 @@ class ActIndex:
 
     @classmethod
     def from_dir(cls, corpus_dir: Path) -> ActIndex:
-        return cls([p for f in sorted(corpus_dir.glob("*.txt")) for p in split_file(f)])
+        passages: list[Passage] = []
+        last = 0
+        for f in sorted(corpus_dir.glob("*.txt")):
+            file_passages = split_file(f, after=last)
+            passages.extend(file_passages)
+            last = max([last, *(int(p.section) for p in file_passages if p.section)])
+        return cls(passages)
+
+    def pinned(self, query: str) -> list[Passage]:
+        """Passages for sections the query names explicitly ("section 156", "s. 123")."""
+        found = re.findall(r"\b(?:section|sec\.?|s\.)\s*(\d{1,3})\b", query, re.I)
+        return list(dict.fromkeys(p for n in found for p in self._by_section.get(n, [])[:2]))
 
     def search(self, query: str, k: int = 20) -> list[Passage]:
         scores = self._bm25.get_scores(tokenize(query))
-        # Explicit "section 156" / "s. 156" mentions are pinned to the top.
-        pinned = [
-            p
-            for n in re.findall(r"\b(?:section|sec\.?|s\.)\s*(\d{1,3})\b", query, re.I)
-            for p in self._by_section.get(n, [])[:2]
-        ]
+        pinned = self.pinned(query)
         ranked = sorted(range(len(scores)), key=scores.__getitem__, reverse=True)
         out = list(dict.fromkeys(pinned))
         for i in ranked:
