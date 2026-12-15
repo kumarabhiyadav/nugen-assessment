@@ -41,12 +41,19 @@ SAMPLING: dict[str, Any] = {"temperature": 0.4, "top_p": 0.9, "prompt_truncate_l
 _SENTENCE = re.compile(r"(?<=[.!?])\s+")
 # Symbol stutter such as "—?—?—?—?—?"; must start with punctuation so "₹2400000" is safe.
 _STUTTER = re.compile(r"([^\w\s][^\n]{0,7}?)\1{4,}")
+_WINDOW = 40  # chars; normal prose and tables are >= ~60% letters/digits
 
 
 def trim_repetition(text: str) -> str:
-    """Cut degenerate output: a short pattern stuttering 5+ times, or a repeated sentence."""
+    """Cut degenerate output: symbol stutter, a run that is mostly punctuation, or a
+    repeated sentence. Small aligned models sometimes collapse into "— (A)— (B)— (B)?"."""
     if m := _STUTTER.search(text):
         text = text[: m.start()]
+    for i in range(0, max(0, len(text) - _WINDOW), 5):
+        window = text[i : i + _WINDOW]
+        if sum(c.isalnum() for c in window) / _WINDOW < 0.35:
+            text = text[:i].rstrip(" -(?:;,\u2013\u2014")  # incl. en/em dashes
+            break
     seen: set[str] = set()
     kept: list[str] = []
     for sentence in _SENTENCE.split(text.strip()):

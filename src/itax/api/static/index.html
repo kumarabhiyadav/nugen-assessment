@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income-tax Act 2025 Copilot</title>
+<meta name="description" content="Ask questions about India's Income-tax Act, 2025, with section-level citations. Built on a Nugen domain-aligned model.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f7f5; --panel: #ffffff; --ink: #1c1c1a; --muted: #6b6b66; --line: #e4e3df;
+  --accent: #1f5f4a; --accent-ink: #ffffff; --accent-soft: #e6f0ec;
+  --warn: #9a5b00; --warn-soft: #fff4e0; --bad: #a3271f; --bad-soft: #fdeceb;
+  --good: #1f6b3a; --good-soft: #e7f4ea; --radius: 12px;
+  --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121311; --panel: #1b1c1a; --ink: #ecebe6; --muted: #a09f98; --line: #2d2e2b;
+    --accent: #5fb592; --accent-ink: #0d1f18; --accent-soft: #1d2b25;
+    --warn: #f0b45a; --warn-soft: #2e2617; --bad: #f08a82; --bad-soft: #2e1b19;
+    --good: #7fcf98; --good-soft: #1a2a1f; --shadow: none;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 Inter, system-ui, -apple-system, Segoe UI, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 16px 48px; }
+header { padding: 28px 0 8px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+h1 { font-size: 22px; margin: 0; letter-spacing: -.01em; }
+.sub { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+.badge { display: inline-flex; gap: 6px; align-items: center; font: 500 12px/1 "JetBrains Mono", monospace; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; background: var(--panel); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.dot.ok { background: #2fa36b; } .dot.down { background: #d04a3f; }
+nav { display: flex; gap: 4px; margin: 18px 0 16px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+nav button { appearance: none; border: 0; background: none; color: var(--muted); font: 500 14px Inter, sans-serif; padding: 10px 14px; cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px; }
+section[hidden] { display: none; }
+label { display: block; font-weight: 500; font-size: 13px; margin: 0 0 6px; }
+select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; }
+textarea, input[type=number] { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+textarea { min-height: 84px; resize: vertical; }
+textarea:focus, input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+.btn { appearance: none; border: 0; background: var(--accent); color: var(--accent-ink); font: 600 14px Inter, sans-serif; padding: 10px 16px; border-radius: 10px; cursor: pointer; }
+.btn[disabled] { opacity: .55; cursor: progress; }
+.btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }
+.thread { display: flex; flex-direction: column; gap: 14px; margin-top: 18px; }
+.q { align-self: flex-end; max-width: 85%; background: var(--accent); color: var(--accent-ink); padding: 10px 14px; border-radius: 14px 14px 4px 14px; white-space: pre-wrap; }
+.a { background: var(--panel); border: 1px solid var(--line); border-radius: 14px 14px 14px 4px; padding: 14px 16px; }
+.a .text { white-space: pre-wrap; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+.conf { display: inline-flex; align-items: center; gap: 8px; }
+.bar { width: 80px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--accent); }
+.pill { font-weight: 600; font-size: 11.5px; padding: 2px 8px; border-radius: 999px; }
+.pill.low { color: var(--bad); background: var(--bad-soft); } .pill.mid { color: var(--warn); background: var(--warn-soft); } .pill.high { color: var(--good); background: var(--good-soft); }
+details.src { margin-top: 10px; font-size: 13px; }
+details.src summary { cursor: pointer; color: var(--muted); }
+details.src li { margin: 6px 0; }
+details.src .ex { color: var(--muted); font-size: 12.5px; display: block; margin-top: 2px; }
+.cursor::after { content: "▍"; animation: blink 1s steps(1) infinite; color: var(--accent); }
+@keyframes blink { 50% { opacity: 0; } }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.hint { color: var(--muted); font-size: 12px; margin-top: 4px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.win { background: var(--good-soft); }
+.callout { border-radius: 10px; padding: 12px 14px; background: var(--accent-soft); margin-top: 14px; }
+.kv { display: grid; grid-template-columns: 180px 1fr; gap: 8px 16px; }
+@media (max-width: 560px) { .kv { grid-template-columns: 1fr; } }
+.kv dt { color: var(--muted); font-size: 13px; } .kv dd { margin: 0; }
+.hist-item { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.hist-item:last-child { border-bottom: 0; }
+.hist-kind { font: 500 11px "JetBrains Mono", monospace; text-transform: uppercase; color: var(--muted); }
+.empty { color: var(--muted); text-align: center; padding: 28px 0; }
+.toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; max-width: calc(100% - 32px); z-index: 10; }
+.toast[hidden] { display: none; }
+footer { color: var(--muted); font-size: 12.5px; margin-top: 28px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Income-tax Act 2025 Copilot</h1>
+      <div class="sub">Answers grounded in the Gazette text of the Act (in force from 1 April 2026), with section citations.</div>
+    </div>
+    <span class="badge" id="status"><span class="dot"></span><span>checking model…</span></span>
+  </header>
+
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" data-tab="ask">Ask</button>
+    <button role="tab" aria-selected="false" data-tab="notice">Explain a notice</button>
+    <button role="tab" aria-selected="false" data-tab="compare">Old vs new regime</button>
+    <button role="tab" aria-selected="false" data-tab="history">History</button>
+  </nav>
+
+  <section id="tab-ask">
+    <div class="panel">
+      <label for="question">Your question</label>
+      <textarea id="question" placeholder="e.g. What replaced section 80C, and what is the limit?"></textarea>
+      <div class="row">
+        <button class="btn" id="ask-btn">Ask</button>
+        <select id="model" aria-label="Model">
+          <option value="aligned" selected>Nugen aligned model</option>
+          <option value="base">Base Llama-3.2-3B (compare)</option>
+        </select>
+        <span class="hint">Enter to send · Shift+Enter for a new line</span>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="thread" id="thread"></div>
+  </section>
+
+  <section id="tab-notice" hidden>
+    <div class="panel">
+      <label for="notice">Paste the text of an income-tax notice or intimation</label>
+      <textarea id="notice" style="min-height:140px" placeholder="Paste the notice text here…"></textarea>
+      <div class="row">
+        <button class="btn" id="notice-btn">Explain</button>
+        <button class="btn ghost" id="notice-sample">Use a sample notice</button>
+      </div>
+    </div>
+    <div id="notice-out"></div>
+  </section>
+
+  <section id="tab-compare" hidden>
+    <div class="panel">
+      <div class="grid">
+        <div><label for="c-salary">Gross salary (₹)</label><input type="number" id="c-salary" value="1800000" min="0"></div>
+        <div><label for="c-other">Other income (₹)</label><input type="number" id="c-other" value="0" min="0"></div>
+        <div><label for="c-123">s.123 investments (old 80C) (₹)</label><input type="number" id="c-123" value="150000" min="0"><div class="hint">Capped at ₹1,50,000</div></div>
+        <div><label for="c-126">s.126 health insurance (old 80D) (₹)</label><input type="number" id="c-126" value="25000" min="0"></div>
+        <div><label for="c-hl">Home-loan interest, self-occupied (₹)</label><input type="number" id="c-hl" value="200000" min="0"><div class="hint">Capped at ₹2,00,000 (s.22(2))</div></div>
+        <div><label for="c-pt">Professional tax (₹)</label><input type="number" id="c-pt" value="2500" min="0" max="2500"></div>
+      </div>
+      <div class="row"><button class="btn" id="compare-btn">Compare</button>
+        <span class="hint">Calculated by deterministic code; the model only explains the numbers.</span></div>
+    </div>
+    <div id="compare-out"></div>
+  </section>
+
+  <section id="tab-history" hidden>
+    <div class="panel">
+      <div class="row" style="margin-top:0;justify-content:space-between">
+        <span class="hint" style="margin:0">Saved for this browser only. Kept for 90 days.</span>
+        <button class="btn ghost" id="clear-btn">Clear history</button>
+      </div>
+      <div id="history-out"></div>
+    </div>
+  </section>
+
+  <footer>
+    Built on a <a href="https://nugen.in" target="_blank" rel="noopener">Nugen</a> domain-aligned Llama-3.2-3B model, with retrieval over all 536 sections of the Income-tax Act, 2025.
+    Rate limited to 20 requests per minute. <strong>Not tax advice.</strong> Verify against the Act, the Income-tax Rules 2026 and later Finance Acts.
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
+
+  let session = null;
+  try { session = localStorage.getItem("itax-session"); } catch {}
+  if (!session) {
+    session = (crypto.randomUUID && crypto.randomUUID()) || String(Date.now()) + Math.random().toString(16).slice(2);
+    try { localStorage.setItem("itax-session", session); } catch {}
+  }
+  const headers = { "content-type": "application/json", "x-session-id": session };
+
+  let toastTimer;
+  function toast(msg) {
+    const t = $("#toast"); t.textContent = msg; t.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => (t.hidden = true), 5000);
+  }
+
+  async function api(path, opts = {}) {
+    const res = await fetch(path, { ...opts, headers: { ...headers, ...(opts.headers || {}) } });
+    if (res.status === 429) {
+      const body = await res.json().catch(() => ({}));
+      throw new Error(body.detail || "Too many requests. Please wait a minute.");
+    }
+    if (!res.ok) {
+      const body = await res.json().catch(() => ({}));
+      throw new Error(typeof body.detail === "string" ? body.detail : `Request failed (${res.status})`);
+    }
+    return res;
+  }
+
+  // ---------- tabs
+  document.querySelectorAll("nav button").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll("nav button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+    document.querySelectorAll("section[id^=tab-]").forEach((s) => (s.hidden = s.id !== "tab-" + b.dataset.tab));
+    if (b.dataset.tab === "history") loadHistory();
+  }));
+
+  // ---------- status
+  fetch("/readyz").then((r) => r.json()).then((d) => {
+    $("#status").innerHTML = `<span class="dot ${d.ready ? "ok" : "down"}"></span><span>${d.ready ? "aligned model online" : "model offline"}</span>`;
+  }).catch(() => {});
+
+  // ---------- confidence + sources rendering
+  function confHtml(c) {
+    if (c == null) return "";
+    const v = Math.max(0, Math.min(100, Number(c)));
+    const cls = v >= 70 ? "high" : v >= 50 ? "mid" : "low";
+    const word = v >= 70 ? "high" : v >= 50 ? "medium" : "low — verify";
+    return `<span class="conf">confidence <span class="bar"><i style="width:${v}%"></i></span> ${v.toFixed(0)} <span class="pill ${cls}">${word}</span></span>`;
+  }
+  function sourcesHtml(sources) {
+    if (!sources || !sources.length) return "";
+    const items = sources.map((s) => `<li><strong>${esc(s.citation)}</strong>${s.excerpt ? `<span class="ex">${esc(s.excerpt)}…</span>` : ""}</li>`).join("");
+    return `<details class="src"><summary>${sources.length} source${sources.length > 1 ? "s" : ""} from the Act</summary><ol>${items}</ol></details>`;
+  }
+
+  // ---------- ask (streaming)
+  const suggestions = [
+    "What replaced section 80C, and what is the limit?",
+    "What are the slab rates under the new tax regime?",
+    "Is income up to ₹12 lakh tax-free under the new regime?",
+    "What standard deduction does a salaried person get?",
+    "What is the due date to file a return for a salaried individual?",
+    "How much home-loan interest can I deduct for a self-occupied house?",
+  ];
+  $("#chips").innerHTML = suggestions.map((s) => `<button class="chip">${esc(s)}</button>`).join("");
+  $("#chips").addEventListener("click", (e) => {
+    if (e.target.classList.contains("chip")) { $("#question").value = e.target.textContent; ask(); }
+  });
+  $("#question").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); }
+  });
+  $("#ask-btn").addEventListener("click", ask);
+
+  async function ask() {
+    const q = $("#question").value.trim();
+    if (q.length < 3) return toast("Please type a question.");
+    const btn = $("#ask-btn"); btn.disabled = true;
+    const thread = $("#thread");
+    const model = $("#model").value;
+    const modelLabel = model === "base" ? "base Llama-3.2-3B" : "Nugen aligned";
+    const qEl = document.createElement("div"); qEl.className = "q"; qEl.textContent = q;
+    const aEl = document.createElement("div"); aEl.className = "a";
+    aEl.innerHTML = `<div class="text cursor"></div><div class="meta"></div><div class="srcs"></div>`;
+    thread.prepend(aEl); thread.prepend(qEl);
+    $("#question").value = "";
+    const textEl = aEl.querySelector(".text");
+    let text = "", sources = [], conf = null;
+    const started = performance.now();
+    try {
+      const res = await api("/v1/ask", { method: "POST", body: JSON.stringify({ question: q, stream: true, model }) });
+      const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
+      while (true) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += dec.decode(value, { stream: true });
+        let i;
+        while ((i = buf.indexOf("\n\n")) >= 0) {
+          const line = buf.slice(0, i).trim(); buf = buf.slice(i + 2);
+          if (!line.startsWith("data:")) continue;
+          const ev = JSON.parse(line.slice(5));
+          if (ev.type === "token") { text += ev.text; textEl.textContent = cleanup(text); }
+          else if (ev.type === "sources") sources = ev.sources;
+          else if (ev.type === "confidence") conf = ev.confidence_score ?? conf;
+        }
+      }
+      textEl.textContent = cleanup(text) || "(no answer returned)";
+      aEl.querySelector(".srcs").innerHTML = sourcesHtml(sources);
+      aEl.querySelector(".meta").innerHTML = `${confHtml(conf)}<span>${esc(modelLabel)}</span><span>${((performance.now() - started) / 1000).toFixed(1)}s</span>`;
+    } catch (err) {
+      textEl.textContent = "⚠ " + err.message;
+      toast(err.message);
+    } finally {
+      textEl.classList.remove("cursor"); btn.disabled = false;
+    }
+  }
+  // Mirror of the server's repetition guard, so streamed text doesn't show degenerate tails.
+  function cleanup(t) {
+    const m = t.match(/([^\w\s][^\n]{0,7}?)\1{4,}/);
+    if (m) t = t.slice(0, m.index);
+    for (let i = 0; i + 40 < t.length; i += 5) {
+      const w = t.slice(i, i + 40);
+      if ((w.match(/[\p{L}\p{N}]/gu) || []).length / 40 < 0.35) { t = t.slice(0, i).replace(/[\s\-(?:;,\u2013\u2014]+$/, ""); break; }
+    }
+    const seen = new Set(), out = [];
+    for (const s of t.split(/(?<=[.!?])\s+/)) {
+      const k = s.toLowerCase().replace(/\W+/g, " ").trim();
+      if (k && seen.has(k)) break;
+      seen.add(k); out.push(s);
+    }
+    return out.join(" ");
+  }
+
+  // ---------- notice
+  const SAMPLE_NOTICE = "Communication of proposed adjustment. On processing of your return for tax year 2026-27, the deduction claimed under Chapter VIII-C is proposed to be disallowed as the return was furnished after the due date specified under section 263(1). You may submit your response within 30 days of this communication, failing which the adjustment will be made and an intimation will be issued.";
+  $("#notice-sample").addEventListener("click", () => ($("#notice").value = SAMPLE_NOTICE));
+  $("#notice-btn").addEventListener("click", async () => {
+    const text = $("#notice").value.trim();
+    if (text.length < 20) return toast("Paste at least a few lines of the notice.");
+    const btn = $("#notice-btn"); btn.disabled = true;
+    const out = $("#notice-out");
+    out.innerHTML = `<div class="panel" style="margin-top:14px"><span class="cursor">Reading the notice against the Act</span></div>`;
+    try {
+      const d = await (await api("/v1/notices/explain", { method: "POST", body: JSON.stringify({ notice_text: text }) })).json();
+      const list = (xs) => xs && xs.length ? `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "—";
+      const body = d.raw
+        ? `<div class="text" style="white-space:pre-wrap">${esc(d.raw)}</div>`
+        : `<dl class="kv">
+            <dt>Type of notice</dt><dd>${esc(d.notice_type) || "—"}</dd>
+            <dt>Governing section</dt><dd>${esc(d.governing_section) || "—"}</dd>
+            <dt>What it means</dt><dd>${esc(d.plain_english_summary) || "—"}</dd>
+            <dt>Deadline</dt><dd>${esc(d.response_deadline) || "—"}</dd>
+            <dt>Documents needed</dt><dd>${list(d.documents_needed)}</dd>
+            <dt>Next steps</dt><dd>${list(d.next_steps)}</dd>
+          </dl>`;
+      out.innerHTML = `<div class="panel" style="margin-top:14px">${body}<div class="meta">${confHtml(d.confidence)}</div>${sourcesHtml(d.sources)}</div>`;
+    } catch (err) {
+      out.innerHTML = ""; toast(err.message);
+    } finally { btn.disabled = false; }
+  });
+
+  // ---------- compare
+  $("#compare-btn").addEventListener("click", async () => {
+    const num = (id) => Math.max(0, Number($(id).value) || 0);
+    const payload = {
+      salary: num("#c-salary"), other_income: num("#c-other"),
+      sec123_investments: num("#c-123"), sec126_health_insurance: num("#c-126"),
+      home_loan_interest_self_occupied: num("#c-hl"), professional_tax: Math.min(2500, num("#c-pt")),
+      explain: true,
+    };
+    const btn = $("#compare-btn"); btn.disabled = true;
+    const out = $("#compare-out");
+    out.innerHTML = `<div class="panel" style="margin-top:14px"><span class="cursor">Calculating</span></div>`;
+    try {
+      const d = await (await api("/v1/tax/compare", { method: "POST", body: JSON.stringify(payload) })).json();
+      const n = d.new_regime, o = d.old_regime, newWins = d.recommended === "new";
+      const dedRows = (r) => Object.entries(r.deductions).map(([k, v]) => `${esc(k)}: ${inr(v)}`).join("<br>") || "—";
+      const row = (label, a, b, fmt = inr) => `<tr><td>${label}</td><td class="num ${newWins ? "win" : ""}">${fmt(a)}</td><td class="num ${!newWins ? "win" : ""}">${fmt(b)}</td></tr>`;
+      out.innerHTML = `<div class="panel" style="margin-top:14px">
+        <table>
+          <thead><tr><th></th><th class="num">New regime (s.202(1))</th><th class="num">Old regime</th></tr></thead>
+          <tbody>
+            ${row("Gross income", n.gross_income, o.gross_income)}
+            <tr><td>Deductions</td><td class="num">${dedRows(n)}</td><td class="num">${dedRows(o)}</td></tr>
+            ${row("Taxable income", n.taxable_income, o.taxable_income)}
+            ${row("Tax on slabs", n.tax_on_slabs, o.tax_on_slabs)}
+            ${row("Rebate (s.156)", n.rebate_s156, o.rebate_s156)}
+            ${row("Surcharge", n.surcharge, o.surcharge)}
+            ${row("Health & education cess", n.cess, o.cess)}
+            <tr><th>Total tax</th><th class="num ${newWins ? "win" : ""}">${inr(n.total_tax)}</th><th class="num ${!newWins ? "win" : ""}">${inr(o.total_tax)}</th></tr>
+          </tbody>
+        </table>
+        <div class="callout"><strong>${newWins ? "New" : "Old"} regime saves ${inr(d.savings)}.</strong>
+        ${d.explanation ? `<div style="margin-top:8px;white-space:pre-wrap">${esc(cleanup(d.explanation))}</div>` : ""}</div>
+        <div class="hint" style="margin-top:10px">Resident individual under 60. Old-regime slabs, surcharge and cess follow the Finance Act and may change each budget.</div>
+      </div>`;
+    } catch (err) {
+      out.innerHTML = ""; toast(err.message);
+    } finally { btn.disabled = false; }
+  });
+
+  // ---------- history
+  async function loadHistory() {
+    const out = $("#history-out");
+    out.innerHTML = `<div class="empty">Loading…</div>`;
+    try {
+      const { items } = await (await api("/v1/history?limit=50")).json();
+      if (!items.length) { out.innerHTML = `<div class="empty">No history yet. Ask something first.</div>`; return; }
+      out.innerHTML = items.map((it) => {
+        const when = new Date(it.created_at).toLocaleString();
+        let q = "", a = "";
+        if (it.kind === "ask") { q = it.request.question + (it.request.model === "base" ? "  · base model" : ""); a = it.response.answer; }
+        else if (it.kind === "notice") { q = it.request.notice_text; a = it.response.plain_english_summary || it.response.raw || ""; }
+        else if (it.kind === "compare") { q = `Salary ${inr(it.request.salary || 0)}`; a = `Recommended: ${it.response.recommended} regime (saves ${inr(it.response.savings || 0)})`; }
+        return `<div class="hist-item"><div class="hist-kind">${esc(it.kind)} · ${esc(when)}</div>
+          <div style="font-weight:500;margin:4px 0">${esc(q.slice(0, 240))}</div>
+          <div style="white-space:pre-wrap;color:var(--muted)">${esc(String(a).slice(0, 600))}</div>
+          <div class="meta">${confHtml(it.response.confidence)}</div></div>`;
+      }).join("");
+    } catch (err) { out.innerHTML = ""; toast(err.message); }
+  }
+  $("#clear-btn").addEventListener("click", async () => {
+    if (!confirm("Delete this browser's history?")) return;
+    try { await api("/v1/history", { method: "DELETE" }); loadHistory(); } catch (err) { toast(err.message); }
+  });
+})();
+</script>
+</body>
+</html>

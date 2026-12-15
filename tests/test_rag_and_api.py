@@ -45,6 +45,7 @@ def test_ask_endpoint_end_to_end(corpus: Path, monkeypatch: pytest.MonkeyPatch) 
     monkeypatch.setenv("NUGEN_API_KEY", "k")
     monkeypatch.setenv("NUGEN_BASE_URL", "https://api.test")
     monkeypatch.setenv("ITAX_MODEL_ID", "model_test")
+    monkeypatch.setenv("MONGODB_URI", "")  # never touch a real database from tests
     from itax import config
 
     config.get_settings.cache_clear()
@@ -93,6 +94,7 @@ def test_upstream_rate_limit_maps_to_429(corpus: Path, monkeypatch: pytest.Monke
     monkeypatch.setenv("NUGEN_API_KEY", "k")
     monkeypatch.setenv("NUGEN_BASE_URL", "https://api.test")
     monkeypatch.setenv("ITAX_MODEL_ID", "model_test")
+    monkeypatch.setenv("MONGODB_URI", "")  # never touch a real database from tests
     from itax import config
 
     config.get_settings.cache_clear()
@@ -116,6 +118,14 @@ def test_trim_repetition_cuts_loops() -> None:
     looped = "Rebate is ₹60,000. The answer is A. The answer is A. The answer is A."
     assert trim_repetition(looped) == "Rebate is ₹60,000. The answer is A."
     assert trim_repetition("One. Two. Three.") == "One. Two. Three."
+    junk = "Replaced by section 123, for— (a)— (i) the— (A)— (A)? (B)— (B)— (B)? (C)— (C)? (D— (D—"
+    cleaned = trim_repetition(junk)
+    assert cleaned.startswith("Replaced by section 123")
+    assert "(A)" not in cleaned
+    slabs = (
+        "1. Upto ₹400,000: 0 2. From ₹400,001 to ₹800,000: 5% 3. From ₹800,001 to ₹1,200,000: 10%"
+    )
+    assert trim_repetition(slabs) == slabs
     assert (
         trim_repetition("Above ₹2400000 — 30. Not— 25—?—?—?—?—?—?")
         == "Above ₹2400000 — 30. Not— 25"
@@ -126,3 +136,10 @@ def test_old_1961_section_numbers_map_to_2025_sections(corpus: Path) -> None:
     ix = ActIndex.from_dir(corpus)
     assert [p.section for p in ix.pinned("Is the 87A rebate still available?")] == ["156"]
     assert ix.pinned("what about section 157?")[0].section == "157"
+
+
+def test_query_expansion_speaks_the_acts_language() -> None:
+    from itax.rag.index import expand_query
+
+    q = expand_query("Is income up to 12 lakh tax-free?")
+    assert "1200000" in q and "twelve lakh" in q and "rebate" in q

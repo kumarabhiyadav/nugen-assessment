@@ -74,8 +74,55 @@ def tokenize(text: str) -> list[str]:
     return _TOKEN.findall(text.lower().replace("₹", " rs "))
 
 
+_NUM_WORDS = [
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "eleven",
+    "twelve",
+    "thirteen",
+    "fourteen",
+    "fifteen",
+    "sixteen",
+    "seventeen",
+    "eighteen",
+    "nineteen",
+    "twenty",
+]
+# Lay phrasing -> the Act's vocabulary.
+_SYNONYMS = {
+    r"\btax[- ]?free\b|\bno tax\b|\bzero tax\b": "rebate",
+    r"\bhome[- ]?loan\b|\bhousing loan\b": "borrowed capital interest",
+    r"\bitr\b": "return of income",
+    r"\bmediclaim\b": "health insurance",
+}
+
+
+def expand_query(text: str) -> str:
+    """'12 lakh' -> also 'twelve lakh 1200000' (the Act writes both); lay terms -> statute terms."""
+    extra: list[str] = []
+    for num in re.findall(r"(\d+(?:\.\d+)?)\s*(?:lakh|lac|l)\b", text, re.I):
+        n = float(num)
+        extra.append(str(int(n * 100_000)))
+        if n.is_integer() and int(n) < len(_NUM_WORDS):
+            extra.append(f"{_NUM_WORDS[int(n)]} lakh")
+    for pattern, replacement in _SYNONYMS.items():
+        if re.search(pattern, text, re.I):
+            extra.append(replacement)
+    return " ".join([text, *extra])
+
+
 def query_tokens(text: str) -> list[str]:
-    return [t for t in tokenize(text) if t not in QUERY_STOPWORDS] or tokenize(text)
+    toks = tokenize(expand_query(text))
+    return [t for t in toks if t not in QUERY_STOPWORDS] or toks
 
 
 def _windows(words: list[str]) -> list[str]:

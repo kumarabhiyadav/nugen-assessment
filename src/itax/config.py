@@ -18,6 +18,9 @@ class Settings(BaseSettings):
     base_model_id: str = Field("meta-llama/Llama-3.2-3B-Instruct", alias="ITAX_BASE_MODEL_ID")
     model_id: str | None = Field(None, alias="ITAX_MODEL_ID")
     log_level: str = Field("INFO", alias="ITAX_LOG_LEVEL")
+    mongodb_uri: SecretStr | None = None
+    mongodb_db: str = "itax"
+    rate_limit_per_min: int = Field(20, alias="ITAX_RATE_LIMIT_PER_MIN")
 
     data_dir: Path = ROOT / "data"
     state_file: Path = ROOT / ".state" / "pipeline.json"
