@@ -39,10 +39,14 @@ the extracts show it.
 # nucleus sampling plus a hard cap on answer length keeps them on track.
 SAMPLING: dict[str, Any] = {"temperature": 0.4, "top_p": 0.9, "prompt_truncate_len": 6000}
 _SENTENCE = re.compile(r"(?<=[.!?])\s+")
+# Symbol stutter such as "—?—?—?—?—?"; must start with punctuation so "₹2400000" is safe.
+_STUTTER = re.compile(r"([^\w\s][^\n]{0,7}?)\1{4,}")
 
 
 def trim_repetition(text: str) -> str:
-    """Cut the answer at the first sentence that repeats an earlier one."""
+    """Cut degenerate output: a short pattern stuttering 5+ times, or a repeated sentence."""
+    if m := _STUTTER.search(text):
+        text = text[: m.start()]
     seen: set[str] = set()
     kept: list[str] = []
     for sentence in _SENTENCE.split(text.strip()):

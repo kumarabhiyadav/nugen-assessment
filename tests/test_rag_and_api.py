@@ -116,6 +116,10 @@ def test_trim_repetition_cuts_loops() -> None:
     looped = "Rebate is ₹60,000. The answer is A. The answer is A. The answer is A."
     assert trim_repetition(looped) == "Rebate is ₹60,000. The answer is A."
     assert trim_repetition("One. Two. Three.") == "One. Two. Three."
+    assert (
+        trim_repetition("Above ₹2400000 — 30. Not— 25—?—?—?—?—?—?")
+        == "Above ₹2400000 — 30. Not— 25"
+    )
 
 
 def test_old_1961_section_numbers_map_to_2025_sections(corpus: Path) -> None:
