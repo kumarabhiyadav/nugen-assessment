@@ -1,0 +1,30 @@
+{
+	servers {
+		# Only Cloudflare may tell us who the client is.
+		trusted_proxies static {$CLOUDFLARE_IPS}  # filled by deploy.sh from cloudflare.com/ips-v4 + ips-v6
+		client_ip_headers CF-Connecting-IP X-Forwarded-For
+	}
+}
+
+# Both schemes, no forced redirect: works with any Cloudflare SSL mode, no redirect loops.
+http://nugen.webtiera.com, https://nugen.webtiera.com {
+	encode gzip
+	log {
+		output file /var/log/caddy/itax.log
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	reverse_proxy 127.0.0.1:8000 {
+		flush_interval -1
+		header_up X-Real-IP {client_ip}
+	}
+}
+
+# Anything else hitting the raw IP gets nothing.
+:80 {
+	respond 404
+}

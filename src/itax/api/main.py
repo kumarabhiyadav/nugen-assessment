@@ -141,6 +141,7 @@ async def request_context(
             "http",
             method=request.method,
             path=request.url.path,
+            client=client_ip(request),
             ms=round((time.perf_counter() - start) * 1000),
         )
         structlog.contextvars.clear_contextvars()

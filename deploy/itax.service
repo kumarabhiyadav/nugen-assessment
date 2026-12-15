@@ -1,0 +1,19 @@
+[Unit]
+Description=itax-copilot (Income-tax Act 2025 expert on Nugen)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/itax-copilot
+ExecStart=/home/ubuntu/itax-copilot/.venv/bin/uvicorn itax.api.main:app --host 127.0.0.1 --port 8000 --workers 1 --no-proxy-headers
+Restart=always
+RestartSec=3
+MemoryMax=450M
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/home/ubuntu/itax-copilot/.state
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

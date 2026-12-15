@@ -97,7 +97,9 @@ class TaxQA:
         """
         candidates = self.index.search(question, k=self.recall_k)
         pinned = self.index.pinned(question)[: self.top_k]
-        fused = {i: 1 / (60 + i) for i in range(len(candidates))}
+        # BM25 gets double weight: measured on the curated set, the aligned model's reranker
+        # is noisy and was displacing exact statutory hits (e.g. s.156 for "12 lakh").
+        fused = {i: 2 / (60 + i) for i in range(len(candidates))}
         try:
             ranked = await self.client.rerank(
                 self.model_id, question, [p.text for p in candidates], top_n=len(candidates)

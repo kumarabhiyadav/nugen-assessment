@@ -81,3 +81,17 @@ def test_history_is_saved_per_session_and_clearable(app_client: TestClient) -> N
 
     assert app_client.request("DELETE", "/v1/history", headers=me).json() == {"deleted": 1}
     assert app_client.get("/", headers=me).status_code == 200  # frontend is served
+
+
+def test_client_ip_trusts_headers_only_from_local_proxy() -> None:
+    from starlette.requests import Request
+
+    from itax.ratelimit import client_ip
+
+    def req(peer: str, headers: dict[str, str]) -> Request:
+        raw = [(k.lower().encode(), v.encode()) for k, v in headers.items()]
+        return Request({"type": "http", "client": (peer, 1234), "headers": raw})
+
+    assert client_ip(req("127.0.0.1", {"X-Real-IP": "103.59.212.70"})) == "103.59.212.70"
+    assert client_ip(req("127.0.0.1", {"X-Forwarded-For": "1.2.3.4, 172.70.1.1"})) == "1.2.3.4"
+    assert client_ip(req("9.9.9.9", {"X-Real-IP": "1.1.1.1"})) == "9.9.9.9"  # spoof ignored

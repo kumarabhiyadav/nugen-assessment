@@ -40,9 +40,18 @@ TRUSTED_PROXIES = {"127.0.0.1", "::1"}
 
 
 def client_ip(request: Request) -> str:
-    """Real client IP; X-Forwarded-For is trusted only when the peer is our local proxy."""
+    """Real client IP, trusting proxy headers only when the TCP peer is our local Caddy.
+
+    Caddy resolves the client itself (it trusts CF-Connecting-IP only from Cloudflare's
+    published ranges) and passes the result as X-Real-IP. X-Forwarded-For is the fallback,
+    and its first hop is the original client. Anyone reaching the app directly is judged
+    by their socket address, so spoofed headers don't help them.
+    """
     peer = request.client.host if request.client else "unknown"
-    forwarded = request.headers.get("x-forwarded-for")
-    if forwarded and peer in TRUSTED_PROXIES:
+    if peer not in TRUSTED_PROXIES:
+        return peer
+    if real := request.headers.get("x-real-ip"):
+        return real.strip()
+    if forwarded := request.headers.get("x-forwarded-for"):
         return forwarded.split(",")[0].strip()
     return peer

@@ -2,6 +2,8 @@
 
 **A domain-aligned expert on India's Income-tax Act, 2025, built on the Nugen API.**
 
+**Live demo: https://nugen.webtiera.com.** You can ask a question, paste a notice, or compare the old and new regimes. There is an *aligned vs base model* switch so you can compare the two models yourself. It is rate limited to 20 requests per minute per visitor.
+
 The Income-tax Act, 2025 replaced the 1961 Act on 1 April 2026. It renumbered roughly 700 sections into 536, collapsed "previous year/assessment year" into a single *tax year*, and moved most thresholds into tables and schedules. General-purpose LLMs were trained on the 1961 Act, so they confidently cite sections that no longer exist (80C, 143(1), 87A). This project aligns an open-weight model on the **full Gazette text of the new Act** and serves it behind a small, production-shaped API.
 
 ```mermaid
@@ -46,6 +48,21 @@ uv run itax status              # live status of every remote resource
 uv run itax ask "What replaced section 80C and what is the limit?"
 make serve && make demo         # or: docker compose up --build
 ```
+
+## Deployment
+
+`deploy/deploy.sh <ssh-host>` deploys to a single 1 GB OCI VM (Ubuntu 20.04) in about a minute. The request path is:
+
+```
+browser → Cloudflare (proxied DNS) → Caddy (Let's Encrypt TLS, :80/:443) → uvicorn 127.0.0.1:8000 (systemd)
+                                                                              ├─ Nugen API (aligned model)
+                                                                              └─ MongoDB Atlas (chat history)
+```
+
+- **Real client IPs behind Cloudflare.** Caddy trusts `CF-Connecting-IP` only from Cloudflare's published ranges and passes the result as `X-Real-IP`. The app trusts that header only from loopback, and uvicorn runs with `--no-proxy-headers`. That flag matters because uvicorn's default proxy handling silently replaced the client with the Cloudflare edge IP, so every request looked like a new visitor and the 20/min limit never fired. Verified live: 20 × `200`, then `429` with `Retry-After`.
+- **Why the limiter is in-process.** There is one async worker per VM, so Redis would be an extra moving part with no benefit. `SlidingWindowLimiter` has a small interface so it can be swapped out if the service is ever scaled horizontally.
+- **Chat history.** One MongoDB document per exchange, keyed by an anonymous browser session ID. Client IPs are stored only as truncated SHA-256 hashes, and a TTL index deletes documents after 90 days. History writes can never fail an answer.
+- **Hardening.** The app binds to loopback only. systemd runs it with `ProtectSystem=strict`, `NoNewPrivileges` and `MemoryMax=450M`. Secrets live in `~/itax-copilot/.env` (mode 600) and never in the repo. Requests to the bare IP return 404. (Within minutes of the certificate being issued, scanners were probing for `/service_account_key.json` and `/wp-login.php`; all of them got 404s.)
 
 ## Design decisions
 
